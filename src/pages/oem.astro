@@ -1,91 +1,419 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import oem from '../data/oem.json';
-
-const icons = {
-  flask: '<path d="M10 2v6L4 18v2h16v-2l-6-10V2"/>',
-  package: '<path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/>',
-  'file-text': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',
-  globe: '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
-  'shield-check': '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
-  user: '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
-};
 
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'Service',
-  name: 'OEM & Private Label Peptide Manufacturing',
-  provider: { '@type': 'Organization', name: 'Shandong Shengyuan Peptide Technology Co., Ltd.' },
-  description: oem.intro,
+  '@type': 'Article',
+  headline: 'OEM and Private Label Peptide Manufacturing',
+  description:
+    'How OEM and private label peptide programs are specified, transferred, packaged and documented, including the responsibility split between manufacturer and brand.',
+  author: { '@type': 'Organization', name: 'Shandong Shengyuan Peptide Technology Co., Ltd.' },
+  publisher: { '@type': 'Organization', name: 'Shandong Shengyuan Peptide Technology Co., Ltd.' },
+  datePublished: '2026-11-16',
+  dateModified: '2026-11-16',
 };
 ---
 
 <BaseLayout
-  title="OEM Peptide Manufacturing | Shengyuan Peptide"
-  description="One-stop OEM peptide solutions for brands, distributors, and research institutions — custom formulation, private label packaging, registration dossiers, and global logistics."
+  title="OEM Peptide Manufacturing & Private Label | Shengyuan"
+  description="How OEM and private label peptide programs work: specification, pilot batches, packaging, labels, quality agreements and the responsibility split."
   jsonLd={jsonLd}
 >
-  <div class="wrap">
-    <h1>OEM Private Label Services</h1>
-    <p class="lede">{oem.intro}</p>
-
-    <img src="/images/oem-facility.webp" alt="Peptide manufacturing and filling line" width="1400" height="1738"
-      style="max-width:520px; border-radius:var(--radius); border:1px solid var(--border); margin:1rem 0;" loading="lazy" />
-
-    <div class="grid">
-      {oem.services.map((s) => (
-        <div class="card">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" set:html={icons[s.icon] || icons.flask} />
-          <strong class="card-title">{s.title}</strong>
-          <span class="meta">{s.description}</span>
-        </div>
-      ))}
+  <div class="wrap article-shell">
+    <div class="article-header">
+      <h1>OEM and Private Label Peptide Manufacturing</h1>
+      <p class="lede">
+        An OEM program is not a label applied to a catalogue vial. It is a defined specification, a
+        controlled batch record, an approved artwork file and a written allocation of responsibility.
+      </p>
     </div>
 
-    <h2>OEM Collaboration Process</h2>
-    <p class="lede">A five-step workflow that takes your project from first contact to delivered, labeled product.</p>
-    <ol class="steps">
-      {oem.process.map((step) => (
-        <li>
-          <strong>{step.title}</strong>
-          <p class="meta" style="margin:0.2rem 0 0;">{step.description}</p>
-        </li>
-      ))}
-    </ol>
+    <article>
+      <p>
+        Brands, distributors and research suppliers often ask a peptide manufacturer to produce
+        material under their own name. The commercial request is simple; the operating model is not.
+        Someone must own the sequence and specification, someone must approve the analytical release,
+        someone must sign off the label, and someone must answer when a batch or a shipment does not
+        match. If those responsibilities are left implicit, the program usually discovers them at the
+        worst possible moment.
+      </p>
+      <p>
+        This guide describes how OEM and private label peptide manufacturing works from a buyer's
+        perspective: what the two models mean, how a specification is fixed before artwork, how pilot
+        batches and technology transfer are handled, what packaging and label decisions must be made,
+        and how a quality agreement keeps the batch record connected to the brand. It is written for
+        procurement, product and quality teams evaluating a research-peptide supply program.
+      </p>
 
-    <div class="notice" style="display:flex; flex-wrap:wrap; align-items:center; gap:1rem; justify-content:space-between;">
-      <div>
-        <strong>Ready to start your OEM project?</strong>
-        <p style="margin:0.3rem 0 0;">{oem.cta}</p>
-      </div>
-      <a class="btn" href="/contact/">Contact OEM Specialists</a>
+      <h2 id="definitions">What OEM and Private Label Mean in Peptide Supply</h2>
+      <p>
+        The terms overlap in practice. <strong>OEM</strong> (original equipment manufacturer) normally
+        means the manufacturer produces to the buyer's specification, which may include a custom
+        sequence, a modified peptide, a defined salt form, a specific fill mass and the buyer's
+        packaging. <strong>Private label</strong> usually means the buyer takes an existing,
+        manufacturer-defined product and sells it under its own brand, often with limited changes to
+        the formulation.
+      </p>
+      <p>
+        In peptide supply the boundary is rarely clean. A private label buyer may still ask for a
+        different counterion, a larger fill, a new vial size or a revised analytical limit. Each of
+        those changes moves the project toward OEM. The useful question is not which label applies,
+        but which decisions the buyer controls and which the manufacturer controls.
+      </p>
+      <p>
+        Neither model transfers regulatory responsibility for the brand's claims or its market access.
+        An OEM manufacturer can produce material and supply documentation; it does not turn a research
+        peptide into a medicine, and it does not authorize therapeutic, diagnostic or human-use claims.
+        The brand remains responsible for how the product is described and where it is offered.
+      </p>
+
+      <h2 id="when-it-fits">When a Private Label Program Makes Sense</h2>
+      <p>
+        A private label or OEM program tends to fit organizations that already have a route to market,
+        a technical reviewer who can evaluate documentation, and enough forecast stability to support a
+        production batch. It fits less well when the buyer needs a sequence that has never been made,
+        when volumes are too small to support a batch, or when the destination market requires
+        registrations the buyer has not obtained.
+      </p>
+      <p>
+        A practical test is to ask four questions before requesting a quotation:
+      </p>
+      <ul>
+        <li>Can we state the specification precisely enough that two batches could be compared against it?</li>
+        <li>Who on our side will approve the artwork, the COA and any deviation?</li>
+        <li>What documentation does the destination market actually require from us, not from the manufacturer?</li>
+        <li>Can we forecast a volume that justifies a batch, a pilot and a retained sample?</li>
+      </ul>
+      <p>
+        If the answer to the first two questions is unclear, the project is not ready for production.
+        It is ready for specification work. That sequence matters: artwork and purchase orders move
+        faster than analytical methods, and a program that starts with packaging usually revisits the
+        specification later at higher cost.
+      </p>
+
+      <h2 id="responsibility">The Responsibility Split: Manufacturer vs Brand</h2>
+      <p>
+        The most common OEM failure is not a manufacturing defect. It is an unassigned decision. A
+        label says “99% purity” because nobody agreed who owned the claim; a batch is held because the
+        buyer assumed the manufacturer would handle import documentation; a deviation is discovered
+        after the cartons are printed.
+      </p>
+      <p>
+        Put the split in writing before the first purchase order. The table below is a starting point,
+        not a substitute for a quality agreement reviewed against the destination market.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Area</th><th>Manufacturer</th><th>Brand / buyer</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Product specification</td><td>Drafts against process capability; confirms feasibility and analytical limits</td><td>Approves the final specification in writing</td></tr>
+          <tr><td>Sequence and intellectual property</td><td>Confirms it can manufacture; flags third-party IP concerns it is aware of</td><td>Owns the right to use the sequence and any licence</td></tr>
+          <tr><td>Analytical release</td><td>Runs the agreed panel; records methods and results; QA release decision</td><td>May require additional tests or independent verification</td></tr>
+          <tr><td>Artwork and label content</td><td>Prints to the approved file; checks legibility and variable data</td><td>Owns the claims, warnings and final approval</td></tr>
+          <tr><td>Destination compliance</td><td>Provides product and manufacturing documentation in the agreed format</td><td>Owns import, registration and market-specific labelling obligations</td></tr>
+          <tr><td>Storage and distribution</td><td>Packs and ships to the agreed conditions with tracking</td><td>Maintains conditions after receipt; handles local distribution</td></tr>
+          <tr><td>Complaints and recalls</td><td>Investigates batch-related issues; supports traceability</td><td>Owns customer communication and recall execution in its market</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Two rows deserve emphasis. First, the brand owns label content even when the manufacturer
+        supplies a template. Second, the manufacturer's documentation supports the brand's regulatory
+        work; it does not replace the brand's own assessment or authorization. A supplier that
+        promises “full registration” without knowing the destination market is describing a document
+        package, not an approval.
+      </p>
+
+      <h2 id="specification">Specification Development Before Packaging Artwork</h2>
+      <p>
+        Packaging is visible and urgent; specification is abstract and easy to defer. That is exactly
+        why the specification must be fixed first. A vial label carries a fill mass, a product name and
+        often a purity claim. If the analytical method, the salt form or the peptide content is still
+        moving, the label will either be reprinted or become inaccurate.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Specification field</th><th>Why it must be fixed before artwork</th><th>Decision to record</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Identity and sequence</td><td>Determines the product name, molecular weight and label identifier</td><td>Sequence, modifications, expected mass</td></tr>
+          <tr><td>Salt form and counterion</td><td>Changes mass, appearance and the statement of composition</td><td>Acetate, TFA or another agreed form</td></tr>
+          <tr><td>Purity method and limit</td><td>The number on the label must match the release method</td><td>HPLC method summary and acceptance limit</td></tr>
+          <tr><td>Peptide content</td><td>Fill mass is not the same as peptide mass</td><td>Net peptide content basis and test method</td></tr>
+          <tr><td>Fill mass and tolerance</td><td>Drives vial size, fill line and label quantity</td><td>Nominal fill, lower and upper limits</td></tr>
+          <tr><td>Appearance and form</td><td>Lyophilised cake, powder or solution changes handling and packaging</td><td>Description and acceptance criteria</td></tr>
+          <tr><td>Packaging configuration</td><td>Determines carton dimensions, inserts and shipping format</td><td>Vial, closure, carton and kit contents</td></tr>
+        </tbody>
+      </table>
+      <p>
+        The distinction between fill mass and peptide content is often lost in OEM discussions. A vial
+        filled with 10 mg of powder does not contain 10 mg of peptide if the powder includes water and
+        counterions. If the brand's label states a peptide quantity, the specification should say
+        whether that quantity is net peptide or total powder mass, and the COA should report the basis.
+        The <a href="/knowledge-base/peptide-product-specification/">product specification guide</a>
+        covers the analytical fields in more detail.
+      </p>
+
+      <h2 id="pilot">Pilot Batches, Samples and Technology Transfer</h2>
+      <p>
+        Most OEM programs use three batch stages. A <strong>development batch</strong> confirms that the
+        sequence and process are feasible at small scale. A <strong>pilot batch</strong> runs at a scale
+        representative of production, with the intended specification and packaging, and is used for
+        buyer approval. A <strong>commercial batch</strong> is produced against the approved
+        specification, batch record and quality agreement.
+      </p>
+      <p>
+        A pilot batch is not a guarantee of commercial performance. It can reveal analytical method
+        suitability, filling behaviour, cake appearance and label adhesion. It cannot, on its own,
+        establish long-term stability, prove that every future batch will match, or validate a
+        distribution route. Ask what the pilot is intended to demonstrate and which results will be
+        carried forward as acceptance criteria.
+      </p>
+      <p>
+        When a brand moves an existing product to a new manufacturer, the project is a technology
+        transfer rather than a new development. The buyer should provide the current specification,
+        analytical methods, batch history, stability data, artwork and complaint history. The
+        manufacturer should compare its process against those inputs and document any difference
+        before the first commercial batch. A transfer that starts from a product name and a purity
+        number is not a transfer; it is a redevelopment with a familiar label.
+      </p>
+
+      <h2 id="packaging">Fill, Packaging and Kit Configurations</h2>
+      <p>
+        Packaging decisions are quality decisions when they affect the product's exposure to moisture,
+        light, oxygen and physical damage. They are also commercial decisions, because vial size,
+        closure type and carton format drive tooling, freight and minimum order quantities.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Configuration</th><th>Typical use</th><th>Trade-offs to discuss</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Small vial with lyophilised cake</td><td>Research samples and low-volume SKUs</td><td>More vials per gram; higher filling and labelling cost per unit</td></tr>
+          <tr><td>Larger vial with increased fill</td><td>Laboratory projects needing a larger unit</td><td>Longer reconstitution time and greater exposure after opening</td></tr>
+          <tr><td>Amber glass or light-protective secondary pack</td><td>Materials sensitive to light</td><td>Higher unit cost; inspection of the cake is harder</td></tr>
+          <tr><td>Multi-component kit</td><td>A defined laboratory set with accessories</td><td>More SKUs, more assembly checks and more label fields</td></tr>
+          <tr><td>Carton with printed insert</td><td>Brand presentation and handling instructions</td><td>Artwork version control and market-specific text</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Closure choice deserves its own review. A crimped vial, a flip-off cap and a screw-thread
+        closure behave differently during shipping and in storage. The buyer should confirm the
+        closure drawing, the intended opening method and whether the selected format has been tested
+        for container closure integrity where the specification requires it. “Standard vial” is not a
+        specification.
+      </p>
+      <p>
+        The cluster guide on
+        <a href="/knowledge-base/oem-packaging-labels-responsibility-split/">OEM packaging, labels and
+        the responsibility split</a> walks through the artwork approval and receiving checks in more
+        detail.
+      </p>
+
+      <h2 id="labels">Label Content and Market-Specific Compliance</h2>
+      <p>
+        A label is a controlled document. It should be approved by the brand, versioned, and linked to
+        the batch record. The manufacturer's job is to print the approved file and verify the variable
+        data; the brand's job is to decide what the label says.
+      </p>
+      <p>
+        For research peptides, a label normally carries the product name, sequence or identifier,
+        batch number, quantity, storage conditions, manufacturer or distributor identity, country of
+        origin where required, and a clear research-use-only statement. Market-specific requirements
+        vary, and the brand should confirm them for each destination rather than assuming a single
+        template works everywhere.
+      </p>
+      <p>
+        Claims need particular discipline. A label should not imply that a research peptide is a
+        medicine, a treatment or a diagnostic. It should not say “sterile” unless the product is
+        supplied under a validated sterile process and the claim is supported by the specification. It
+        should not say “GMP certified” unless a certificate with a defined scope exists. Where the
+        manufacturing system is described, “quality-managed and aligned with GMP principles” is a
+        defensible description; an unqualified certification claim is not.
+      </p>
+      <p>
+        Purity claims should be tied to the release method and the batch. “99%” on a label without a
+        method, specification and batch link is a marketing number. The
+        <a href="/knowledge-base/batch-specific-coa-fields-buyers-should-check/">batch-specific COA
+        field guide</a> shows how the certificate should carry the supporting detail.
+      </p>
+
+      <h2 id="quality-agreement">Quality Agreement and Batch Documentation</h2>
+      <p>
+        A quality agreement translates the responsibility table into operating rules. It should define
+        the specification, the analytical methods, the release authority, the deviation and
+        out-of-specification process, change control, record retention, audit access and the process
+        for a recall or market withdrawal.
+      </p>
+      <p>
+        For each commercial batch, the buyer should expect a batch-specific certificate of analysis and
+        the records needed to connect it to the material received. A practical document set includes:
+      </p>
+      <ul>
+        <li>batch number and manufacture date, matched to the vial label and packing list;</li>
+        <li>identity result with the method and observed value;</li>
+        <li>purity result with the HPLC method summary and integration basis;</li>
+        <li>peptide content, water content and counterion where applicable;</li>
+        <li>any additional release test required by the specification;</li>
+        <li>the release decision and the responsible quality function;</li>
+        <li>storage conditions and retest or expiry basis;</li>
+        <li>deviation or change records that affect the batch.</li>
+      </ul>
+      <p>
+        The <a href="/quality/">quality and batch traceability guide</a> explains how these fields fit
+        together. The <a href="/coa/">COA page</a> describes the certificate fields used for Shengyuan
+        batches. A certificate that cannot be tied to the batch in hand is not a release document,
+        regardless of how professional it looks.
+      </p>
+
+      <h2 id="change-control">Change Control, Stability and Post-Launch Changes</h2>
+      <p>
+        An OEM product changes after launch more often than buyers expect. A supplier changes a raw
+        material source; a filling line is upgraded; a closure is discontinued; a label claim is
+        revised; a batch scale increases. Each change can affect the product even when the sequence
+        has not moved.
+      </p>
+      <p>
+        The quality agreement should define which changes require prior written approval and which can
+        be notified after implementation. Material changes to the manufacturing process, the
+        lyophilisation cycle, the container closure system or the analytical method should normally
+        require buyer approval before the next commercial batch. The manufacturer should supply the
+        supporting data, and the brand should assess whether its own label, registration or customer
+        commitments are affected.
+      </p>
+      <p>
+        Stability belongs in the same conversation. A stability protocol should state the batches,
+        time points, storage conditions and tests, and it should distinguish supporting data from a
+        shelf-life claim. Do not accept a verbal assurance that “the product is stable” as a substitute
+        for a protocol and results. Where the brand relies on the manufacturer's data, the quality
+        agreement should say who retains the raw data and who can access it.
+      </p>
+
+      <h2 id="cost">MOQ, Lead Time and Cost Drivers</h2>
+      <p>
+        OEM quotations are difficult to compare because they rarely describe the same scope. One quote
+        may include a pilot batch, artwork proofing and a full analytical panel; another may price only
+        the commercial fill. Before comparing numbers, align the specification, the batch size, the
+        packaging configuration and the documentation package.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Cost driver</th><th>Why it moves the price</th><th>Buyer lever</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Sequence length and modifications</td><td>More coupling steps, lower yield and more analytical work</td><td>Challenge unnecessary modifications; confirm the minimal viable sequence</td></tr>
+          <tr><td>Purity target</td><td>Higher purification reduces yield and increases chromatography time</td><td>Set the limit from the research use, not from a marketing preference</td></tr>
+          <tr><td>Batch size</td><td>Fixed setup, cleaning and QC costs are spread across the batch</td><td>Forecast realistically; avoid a batch that cannot be sold before retest</td></tr>
+          <tr><td>Fill and packaging format</td><td>More units, custom tooling, manual assembly or special closures</td><td>Use a standard format where the brand does not need a differentiator</td></tr>
+          <tr><td>Analytical panel</td><td>Additional methods add laboratory time and may add method development</td><td>Tie the panel to the specification and the destination requirement</td></tr>
+          <tr><td>Documentation and artwork</td><td>Translation, market-specific text, proof cycles and version control</td><td>Approve one master label and a defined variant list</td></tr>
+          <tr><td>Forecast accuracy</td><td>Small or irregular orders raise changeover and inventory risk</td><td>Share a rolling forecast and a firm order window</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Lead time should be quoted by stage, not as one number: specification and artwork approval,
+        pilot batch, analytical release, commercial production, packaging and shipping. That breakdown
+        shows where the buyer controls the schedule. It also prevents a late artwork approval from
+        being mistaken for a manufacturing delay.
+      </p>
+      <p>
+        The <a href="/knowledge-base/moq-lead-time-specification-tradeoffs/">MOQ and lead-time
+        guide</a> covers the trade-offs between batch size, specification and delivery. For custom
+        sequences, the <a href="/custom-peptide-synthesis/">custom peptide synthesis service</a>
+        describes the development path before an OEM program begins.
+      </p>
+
+      <h2 id="qualification">How to Qualify an OEM Partner</h2>
+      <p>
+        Qualification should answer whether the manufacturer can reproduce the specification, not
+        whether its website looks credible. A practical sequence is:
+      </p>
+      <ol>
+        <li>Request a specification template and a sample batch-specific COA, then check whether the fields are complete.</li>
+        <li>Ask how the manufacturer handles a specification it cannot meet, and who approves the compromise.</li>
+        <li>Review the deviation, change-control and complaint processes before the first order.</li>
+        <li>Confirm the packaging and labelling workflow, including who approves artwork and who checks variable data.</li>
+        <li>Clarify record retention, audit access and the documents available after a batch is released.</li>
+        <li>Run a pilot batch and compare the result with the approved specification and the agreed artwork.</li>
+        <li>Document the acceptance decision and the conditions attached to it.</li>
+      </ol>
+      <p>
+        The <a href="/knowledge-base/supplier-quality-documentation-checklist/">supplier quality
+        documentation checklist</a> provides a document-level view of the same assessment. A
+        manufacturer that answers these questions directly is easier to work with than one that
+        responds with certificates unrelated to the batch.
+      </p>
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <h3>Is OEM the same as private label?</h3>
+      <p>
+        Not exactly. OEM usually involves manufacturing to the buyer's specification, which may include
+        a custom sequence or modified product. Private label usually applies the buyer's brand to an
+        existing product. In practice, many projects combine both elements.
+      </p>
+      <h3>Who owns the product specification?</h3>
+      <p>
+        The buyer approves it; the manufacturer drafts it against process capability. Ownership of the
+        document should be stated in the quality agreement, along with who may change it and how
+        changes are approved.
+      </p>
+      <h3>Can the manufacturer provide a registration dossier?</h3>
+      <p>
+        A manufacturer can provide product, manufacturing and analytical documentation in an agreed
+        format. It cannot transfer its own market authorization to the brand, and it does not replace
+        the brand's regulatory assessment for the destination market.
+      </p>
+      <h3>Who is responsible for label compliance?</h3>
+      <p>
+        The brand owns the claims, warnings and final label content. The manufacturer is responsible
+        for printing the approved artwork and verifying variable data such as batch number and fill
+        quantity.
+      </p>
+      <h3>What is the minimum order quantity?</h3>
+      <p>
+        It depends on the sequence, the batch size, the filling format and the analytical panel. There
+        is no single number that applies to every peptide. Ask for the MOQ to be quoted against a
+        defined specification and packaging configuration.
+      </p>
+      <h3>Can an existing product be transferred to a new manufacturer?</h3>
+      <p>
+        Yes, as a technology transfer. The buyer should provide the current specification, methods,
+        batch history, stability data and artwork, and the manufacturer should document any process
+        difference before the first commercial batch.
+      </p>
+      <h3>How long does an OEM program take?</h3>
+      <p>
+        The timeline is driven by specification and artwork approval, pilot production, analytical
+        release and shipping. Ask for a stage-by-stage schedule rather than a single lead-time figure,
+        and treat the pilot result as a decision point.
+      </p>
+      <h3>What documents should accompany each batch?</h3>
+      <p>
+        At minimum, a batch-specific COA with methods and results, the release decision, storage
+        conditions and the batch identifier. Depending on the agreement, the buyer may also request
+        deviation records, change records and access to the underlying batch record.
+      </p>
+
+      <p>
+        <strong>Next step.</strong> Start with the specification and the responsibility split, then compare packaging and label
+        options against the destination market. The
+        <a href="/knowledge-base/oem-packaging-labels-responsibility-split/">OEM packaging and label
+        guide</a> covers the artwork and receiving checks in detail. For a program-specific review,
+        <a href="/contact/">contact the technical team</a> with the sequence, intended presentation and
+        target market.
+      </p>
+      <p>
+        Related reading: <a href="/quality/">peptide quality and batch traceability</a>,
+        <a href="/coa/">certificate of analysis fields</a>, and
+        <a href="/knowledge-base/peptide-product-specification/">peptide product specification</a>.
+      </p>
+    </article>
+
+    <div class="notice">
+      <strong>Research use only.</strong> Peptides supplied by Shandong Shengyuan Peptide Technology
+      Co., Ltd. are research materials. They are not medicines and are not intended for human or
+      veterinary use. OEM programs do not change that status or authorize therapeutic, diagnostic or
+      human-use claims.
     </div>
-
-    <h2>Quality Agreement &amp; Responsibility Split</h2>
-    <p>
-      For every OEM program, responsibilities are defined before production starts, not discovered
-      after delivery.
-    </p>
-    <table>
-      <thead><tr><th>Item</th><th>Shandong Shengyuan</th><th>Brand / Buyer</th></tr></thead>
-      <tbody>
-        <tr><td>Specification &amp; acceptance criteria</td><td>Drafts against analytical capabilities; confirms feasibility</td><td>Approves final specification in writing</td></tr>
-        <tr><td>Manufacturing &amp; batch records</td><td>Executes; retains complete batch records</td><td>Right to audit summary records on request</td></tr>
-        <tr><td>QC testing &amp; release</td><td>Runs full analytical panel; QA-gated release</td><td>May commission independent third-party testing</td></tr>
-        <tr><td>Label &amp; packaging compliance</td><td>Manufactures to approved artwork</td><td>Owns label content and destination-country compliance</td></tr>
-        <tr><td>Change control &amp; deviations</td><td>Notifies and documents any change or deviation</td><td>Approves material changes before implementation</td></tr>
-      </tbody>
-    </table>
-
-    <h2>Batch Definitions</h2>
-    <ul>
-      <li><strong>Development batch</strong> — small-scale synthesis to confirm sequence, purity profile, and process feasibility before commitment.</li>
-      <li><strong>Pilot batch</strong> — process-representative scale with the final specification and packaging configuration; shipped for buyer approval.</li>
-      <li><strong>Commercial batch</strong> — full production against the approved specification, batch record, and quality agreement.</li>
-    </ul>
-    <p class="faint">
-      The process steps below describe a typical program. Projects are quoted individually; lead
-      times and scope are confirmed in the quotation, not from marketing text.
-    </p>
   </div>
 </BaseLayout>
