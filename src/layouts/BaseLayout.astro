@@ -94,6 +94,18 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       }
       .skip:focus { left: 0; }
 
+      /* ---------- Fraud warning ---------- */
+      .fraud-alert {
+        background: #000;
+        color: #fff;
+        text-align: center;
+        font-size: 0.88rem;
+        line-height: 1.5;
+        padding: 0.7rem 1.25rem;
+      }
+      .fraud-alert .wrap { padding: 0; }
+      .fraud-alert strong { color: #fff; font-weight: 700; }
+
       /* ---------- Header ---------- */
       header.site {
         position: sticky; top: 0; z-index: 50;
@@ -355,6 +367,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <div class="fraud-alert" role="note" aria-label="Fraud warning">
+      <div class="wrap">
+        <strong>Fraud warning:</strong> Our company information has recently been misused for scams.
+        Please verify who you are dealing with. We do not use a +852 WhatsApp number for business contact.
+      </div>
+    </div>
     <header class="site">
       <div class="wrap site-inner">
         <a class="brand" href="/">
