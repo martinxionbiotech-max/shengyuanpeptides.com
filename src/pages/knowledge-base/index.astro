@@ -91,7 +91,7 @@ function mdToHtml(md) {
           <span class="badge">Pillar guide</span>
           <strong class="card-title" style="font-size:1.15rem;">{pillar.title}</strong>
           <span class="meta">{pillar.description}</span>
-          <span class="faint">Start here · {cluster.length} chapters</span>
+          <span class="faint">Start here · {cluster.length} {cluster.length === 1 ? 'chapter' : 'chapters'}</span>
         </a>
         {cluster.length > 0 && (
           <ol style="margin:1rem 0 0 1.2rem;line-height:1.8;">

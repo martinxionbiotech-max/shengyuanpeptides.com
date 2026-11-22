@@ -9,7 +9,7 @@ An audit answers the question that documentation alone cannot: does the supplier
 
 Not every purchase needs an audit. The depth should match the risk: the material, the intended application, the regulatory obligations, the volume, and the consequences of failure. A noncritical research reagent may justify a document review and a remote conversation; a critical material for regulated manufacturing may justify an on-site audit with follow-up. Peptides are laboratory research materials, and audit depth should be proportionate — a research-use reagent does not require pharmaceutical-scale auditing, while raw-material procurement for regulated use may.
 
-This guide covers the four stages of a practical supplier audit: document review, remote audit, on-site audit, and corrective action with requalification. It sits inside the larger framework of [supplier evaluation](/knowledge-base/how-to-evaluate-a-peptide-supplier/) and pairs with the [due diligence checklist](/knowledge-base/peptide-supplier-due-diligence-checklist/) you run before committing to an audit at all.
+This guide covers the four stages of a practical supplier audit: document review, remote audit, on-site audit, and corrective action with requalification. It sits inside the larger framework of [supplier evaluation](/knowledge-base/how-to-evaluate-a-peptide-supplier/) and pairs with the [due diligence checklist](/knowledge-base/peptide-supplier-due-diligence-checklist/) you run before committing to an audit at all. For the records to request at each stage, use the [supplier audit checklist](/knowledge-base/supplier-audit-checklist/).
 
 ## Stage 1: Document Review — The Audit Before the Audit
 
