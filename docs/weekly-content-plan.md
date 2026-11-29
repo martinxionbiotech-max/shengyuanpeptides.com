@@ -24,8 +24,8 @@ Checkpoint: `docs/weekly-progress.md`
 | 2026-11-09 | Peptide Quality, COA & Batch Traceability | Batch-Specific COA: Fields Buyers Should Check | ✅ edbb5ec |
 | 2026-11-16 | OEM & Private Label Peptide Manufacturing | OEM Packaging, Labels and Responsibility Split | ✅ 8ba9d70 |
 | 2026-11-30 | Sourcing Peptides from China: Supplier Due Diligence | Supplier Audit Checklist | ✅ b8ba71e |
-| 2026-12-07 | GH Axis Peptides category hub | Product selection / specification guide | next |
-| 2026-12-14 | Healing & Recovery category hub | Product selection / specification guide | pending |
+| 2026-12-07 | GH Axis Peptides category hub | Product selection / specification guide | ✅ e26d9de |
+| 2026-12-14 | Healing & Recovery category hub | Product selection / specification guide | next |
 | 2026-12-21 | Longevity & Cellular Health category hub | Product selection / specification guide | pending |
 | 2026-12-28 | GLP-1 & Metabolic Research category hub | Product selection / specification guide | pending |
 | 2027-01-04 | Melanocortin Peptides category hub | Product selection / specification guide | pending |
