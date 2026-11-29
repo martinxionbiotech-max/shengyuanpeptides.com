@@ -50,6 +50,12 @@ const jsonLd = {
     {categories.map((cat) => (
       <section data-cat-section={cat}>
         <h2 id={cat.toLowerCase().replace(/[^a-z0-9]+/g, '-')}>{cat}</h2>
+        {cat === 'GH Axis Peptides' && (
+          <p class="faint" style="margin:-0.2rem 0 0.9rem;">
+            New to this category? Read the <a href="/gh-axis-peptides/">GH axis peptide category guide</a>
+            for receptor targets, specification fields and batch documentation.
+          </p>
+        )}
         <div class="grid">
           {products
             .filter((p) => p.category === cat)

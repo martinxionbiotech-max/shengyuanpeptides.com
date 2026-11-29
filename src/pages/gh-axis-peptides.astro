@@ -1,0 +1,368 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'GH Axis Peptides — Research Peptide Category',
+  description:
+    'A category guide to GH axis research peptides: GHRH analogues, ghrelin-receptor secretagogues, IGF-1 variants, specifications and batch documentation.',
+  url: 'https://shengyuanpeptides.com/gh-axis-peptides/',
+  isPartOf: { '@type': 'WebSite', name: 'Shandong Shengyuan Peptide', url: 'https://shengyuanpeptides.com' },
+};
+---
+
+<BaseLayout
+  title="GH Axis Peptides | Research Peptide Guide"
+  description="GH axis research peptides: GHRH analogues, ghrelin-receptor secretagogues and IGF-1 LR3, with batch COA, HPLC method and specification guidance."
+  jsonLd={jsonLd}
+>
+  <div class="wrap article-shell">
+    <div class="article-header">
+      <h1>GH Axis Peptides: A Research Category Guide</h1>
+      <p class="lede">
+        Growth hormone signalling is a chain of receptors, not a single target. The peptides in this
+        category act at different points on that chain, and the differences decide what an experiment
+        can and cannot show.
+      </p>
+    </div>
+
+    <article>
+      <p>
+        The growth hormone (GH) axis runs from hypothalamic release signals to pituitary secretion, then
+        to hepatic and peripheral growth-factor output. Research peptides are used to interrogate each
+        link separately: GHRH analogues at the somatotroph, ghrelin-receptor secretagogues at a distinct
+        pituitary receptor, and IGF-1 variants downstream of GH itself. Because these tools sit on the
+        same axis, they are often discussed as interchangeable. They are not.
+      </p>
+      <p>
+        This page is a category map for procurement and study design. It covers what each peptide class
+        does in a research setting, which specification fields actually change a result, how purity is
+        reported, and what batch documentation should accompany a shipment. It does not provide dosing,
+        administration or clinical guidance, and nothing here is a statement about human use.
+      </p>
+
+      <p>
+        The axis has three practical layers for laboratory work:
+      </p>
+      <ul>
+        <li><strong>Hypothalamic control</strong> — GHRH stimulates and somatostatin inhibits GH release from pituitary somatotrophs.</li>
+        <li><strong>Pituitary release</strong> — somatotrophs integrate GHRH receptor and ghrelin receptor (GHS-R1a) signals and secrete GH in pulses.</li>
+        <li><strong>Peripheral output</strong> — GH acts on the liver and other tissues to drive IGF-1 production, which feeds back to the hypothalamus and pituitary.</li>
+      </ul>
+      <p>
+        A peptide that acts at layer one or two changes GH release. A peptide that acts at layer three
+        bypasses pituitary control entirely. That distinction matters more than the compound name when
+        you are choosing a tool for a study, because it determines which downstream markers can be
+        attributed to the peptide and which are confounded by feedback.
+      </p>
+
+      <h2 id="receptor-entry-points">Three Receptor Entry Points</h2>
+      <p>
+        Most catalog peptides marketed under a GH label engage one of three receptors. Confusing them is
+        the most common category error in study design.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Entry point</th><th>Receptor</th><th>Representative peptides</th><th>What it tests</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>GHRH signalling</td>
+            <td>GHRH receptor (GHRHR) on somatotrophs</td>
+            <td>Tesamorelin, sermorelin, CJC-1295 with and without DAC</td>
+            <td>Receptor-mediated GH release and the effect of N-terminal stability on response duration</td>
+          </tr>
+          <tr>
+            <td>Ghrelin signalling</td>
+            <td>GHS-R1a</td>
+            <td>Ipamorelin</td>
+            <td>Secretagogue activity through a receptor distinct from GHRHR</td>
+          </tr>
+          <tr>
+            <td>Growth-factor signalling</td>
+            <td>IGF-1 receptor, with altered IGFBP interaction</td>
+            <td>IGF-1 LR3</td>
+            <td>Downstream IGF-1 axis effects without pituitary involvement</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        A fourth category — GH itself — is a recombinant protein rather than a synthetic peptide and sits
+        outside this catalog. If a study needs the native ligand, a peptide analogue is not a substitute.
+      </p>
+
+      <h2 id="ghrh-analogues">GHRH Analogues: Tesamorelin, Sermorelin and CJC-1295</h2>
+      <p>
+        GHRH is a 44-amino-acid hypothalamic peptide. Its biological activity survives truncation to the
+        first 29 residues, which is why several research analogues are built on that fragment. The
+        analogues differ in length, N-terminal modification and whether they carry an albumin-binding
+        moiety.
+      </p>
+      <p>
+        <strong><a href="/products/tesamorelin/">Tesamorelin</a></strong> corresponds to GRF(1–44) with a
+        trans-3-hexenoyl group at the N-terminus. The modification protects the N-terminus from rapid
+        enzymatic degradation, which makes the analogue more stable in experimental systems than the
+        unmodified fragment. Its length retains the full GHRH sequence context, which matters when a
+        study compares full-length and truncated analogues at the same receptor.
+      </p>
+      <p>
+        <strong><a href="/products/sermorelin-acetate/">Sermorelin acetate</a></strong> is GHRH(1–29)
+        amide, the minimal fragment generally used as a reference GHRH agonist. It is the cleaner choice
+        when the question is receptor activation itself rather than duration, because it carries no
+        albumin-binding component and no extended tail.
+      </p>
+      <p>
+        <strong><a href="/products/cjc-1295-with-dac/">CJC-1295 with DAC</a></strong> and
+        <strong><a href="/products/cjc-1295-no-dac/">CJC-1295 without DAC</a></strong> share a modified
+        GRF(1–29) backbone with substitutions that resist enzymatic cleavage. The DAC version adds a
+        maleimide group that forms a covalent bond with serum albumin in experimental systems, extending
+        the circulation time of the peptide. The no-DAC version behaves as a short-acting analogue. Both
+        are supplied as separate catalog items, and the distinction should be explicit on the label, the
+        COA and the order record — a substitution here changes the exposure profile of the study.
+      </p>
+      <p>
+        None of these peptides is interchangeable on a molar basis without accounting for acetate or TFA
+        content, water content and the mass difference introduced by the modification. The
+        <a href="/knowledge-base/hplc-purity-vs-peptide-content/">purity versus peptide content guide</a>
+        explains how to convert a weighed quantity into peptide mass.
+      </p>
+
+      <h2 id="ghrelin-secretagogues">Ghrelin-Receptor Secretagogues: Ipamorelin</h2>
+      <p>
+        <a href="/products/ipamorelin/">Ipamorelin</a> is a synthetic pentapeptide that acts as a
+        selective agonist at GHS-R1a, the receptor through which ghrelin signals. It is structurally
+        unrelated to GHRH and does not act at the GHRH receptor, which makes it useful for separating
+        GHRHR-dependent and GHS-R1a-dependent effects in the same model.
+      </p>
+      <p>
+        The selectivity of ipamorelin is the reason it appears in combination studies. A GH secretagogue
+        that also triggers corticotroph or lactotroph release confounds endocrine readouts; a selective
+        GHS-R1a agonist reduces that ambiguity, at least at the receptor level. Selectivity does not
+        remove the need for controls, because downstream GH release still feeds back into the axis.
+      </p>
+      <p>
+        As a short peptide, ipamorelin is sensitive to aggregate formation and to residual counterion
+        carryover. Its high reported purity in catalog listings is an area percentage from a defined
+        HPLC method, not a guarantee of peptide content. Buyers should read both numbers.
+      </p>
+
+      <h2 id="igf1-lr3">IGF-1 LR3: Downstream Growth-Factor Signalling</h2>
+      <p>
+        <a href="/products/igf-1-lr3/">IGF-1 LR3</a> is an 83-amino-acid analogue of insulin-like growth
+        factor 1. It carries a 13-residue N-terminal extension and an arginine substitution at position
+        3, changes that reduce its binding to IGF-binding proteins in experimental systems and extend its
+        presence relative to native IGF-1.
+      </p>
+      <p>
+        Because it acts at the IGF-1 receptor rather than the pituitary, IGF-1 LR3 is used when the
+        research question concerns downstream growth-factor signalling — proliferation, survival
+        pathways, anabolic signalling in cell and tissue models — rather than GH release. Results from
+        IGF-1 LR3 should not be read as evidence about GHRH or ghrelin receptor activity. The compound
+        bypasses those steps.
+      </p>
+      <p>
+        IGF-1 LR3 is also the most aggregation-prone item in this category. A 9.1 kDa peptide with
+        multiple cysteine residues demands careful handling, and a COA that reports only HPLC purity
+        without aggregate or content data leaves an important question open. Ask for the full release
+        panel where the study is sensitive to aggregation.
+      </p>
+
+      <h2 id="catalog-matrix">What the Catalog Contains</h2>
+      <p>
+        The current GH axis range covers seven catalog items. Purity figures below are the batch
+        specification values published in the catalog; the result for your batch is the one printed on
+        its certificate, measured by the method stated there.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Catalog item</th><th>Class</th><th>CAS</th><th>Molecular weight</th><th>Catalog purity spec</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="/products/tesamorelin/">Tesamorelin</a></td><td>GHRH analogue, GRF(1–44)</td><td>218949-48-5</td><td>5135.9 Da</td><td>≥99.2% by RP-HPLC</td></tr>
+          <tr><td><a href="/products/sermorelin-acetate/">Sermorelin acetate</a></td><td>GHRH(1–29) amide</td><td>86168-78-7</td><td>3357.9 Da</td><td>≥99.3% by RP-HPLC</td></tr>
+          <tr><td><a href="/products/cjc-1295-with-dac/">CJC-1295 with DAC</a></td><td>Long-acting GRF(1–29) analogue</td><td>863288-34-0</td><td>3647.2 Da</td><td>≥99.4% by RP-HPLC</td></tr>
+          <tr><td><a href="/products/cjc-1295-no-dac/">CJC-1295 without DAC</a></td><td>Modified GRF(1–29)</td><td>863288-34-0</td><td>3368.0 Da</td><td>≥99.7% by RP-HPLC</td></tr>
+          <tr><td><a href="/products/ipamorelin/">Ipamorelin</a></td><td>GHS-R1a agonist pentapeptide</td><td>170851-70-4</td><td>711.9 Da</td><td>≥99.8% by RP-HPLC</td></tr>
+          <tr><td><a href="/products/igf-1-lr3/">IGF-1 LR3</a></td><td>IGF-1 analogue</td><td>946870-92-4</td><td>9117.5 Da</td><td>≥99.2% by RP-HPLC</td></tr>
+          <tr><td><a href="/products/cjc-1295-no-dac-plus-ipamorelin/">CJC-1295 no DAC + Ipamorelin</a></td><td>Two-component research blend</td><td>Not applicable</td><td>4079.8 Da combined</td><td>≥99.3% by RP-HPLC, per component</td></tr>
+        </tbody>
+      </table>
+      <p>
+        The blend is a separate item, not a convenience pack of two vials. Its certificate should
+        identify both components, their individual purity results and the ratio used, because a combined
+        molecular weight figure says nothing about homogeneity.
+      </p>
+
+      <h2 id="purity-numbers">Purity Numbers and What They Hide</h2>
+      <p>
+        Every purity value in this category is an area percentage from reversed-phase HPLC. Area
+        percentage answers a narrow question: of the UV-absorbing material that eluted and was
+        integrated, what share belonged to the target peak? It does not measure mass, biological
+        activity or the presence of non-UV-absorbing contaminants.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Reported figure</th><th>What it is</th><th>What it does not tell you</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Purity, area % by RP-HPLC</td><td>Share of integrated peak area assigned to the target</td><td>Peptide mass in the vial; identity; aggregate content</td></tr>
+          <tr><td>Peptide content, % by weight</td><td>Peptide mass after correcting for water and counterions</td><td>Chromatographic purity or impurity profile</td></tr>
+          <tr><td>Identity by LC-MS</td><td>Observed mass consistent with the expected structure</td><td>Sequence fidelity at every residue; purity</td></tr>
+          <tr><td>Water by Karl Fischer</td><td>Residual moisture in the lyophilised powder</td><td>Whether the peptide is degraded, only how much water is present</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Method details move the number. A shallow gradient separates more closely eluting impurities and
+        can lower a reported purity; detection at 214 nm captures peptide bonds that 280 nm misses;
+        integration thresholds decide whether small shoulders count. A certificate that states “≥99%”
+        without column, gradient, wavelength and integration basis is not reproducible, and a buyer
+        cannot tell whether two suppliers are reporting the same thing.
+      </p>
+      <p>
+        For GH axis peptides the impurity profile matters in specific ways. Oxidation of methionine
+        residues in GHRH analogues, deamidation of asparagine, and truncation at the N-terminus all
+        produce species that can differ in receptor potency while remaining close in mass. Purity is a
+        release parameter, but the impurity profile is what a technical reviewer should read.
+      </p>
+
+      <h2 id="specification-fields">Specification Fields to Agree Before an Order</h2>
+      <p>
+        A purchase order that names only the peptide and a purity target leaves the important variables
+        open. The specification should state, at minimum:
+      </p>
+      <ul>
+        <li><strong>Identity</strong> — sequence or structural identifier, expected mass, and the method used to confirm it.</li>
+        <li><strong>Purity</strong> — method, column chemistry, mobile phase, gradient, wavelength and integration rule.</li>
+        <li><strong>Peptide content</strong> — net content basis and the assay used, reported separately from purity.</li>
+        <li><strong>Counterion</strong> — acetate, TFA or other, with the residual level where the assay is sensitive to it.</li>
+        <li><strong>Water content</strong> — method and limit, because it affects weighing and stability.</li>
+        <li><strong>Appearance</strong> — a batch-specific observation rather than a generic description.</li>
+        <li><strong>Endotoxin</strong> — only where the research system requires a stated limit; the method and unit must be explicit.</li>
+        <li><strong>Packaging and fill</strong> — vial size, fill mass, closure and label content.</li>
+      </ul>
+      <p>
+        Two further fields belong in the agreement even though they are not analytical results: the
+        retest period and the change-control obligation. If a supplier changes a purification step or a
+        lyophilisation cycle between orders, the batch may still meet the same specification while
+        behaving differently in a sensitive assay.
+      </p>
+
+      <h2 id="handling">Handling, Storage and Reconstitution in the Lab</h2>
+      <p>
+        GH axis peptides are supplied lyophilised. The handling rules that matter are physical and
+        chemical, not clinical:
+      </p>
+      <ul>
+        <li>Store sealed vials at −20 °C, desiccated and protected from light.</li>
+        <li>Equilibrate a vial to room temperature before opening to prevent condensation on the powder.</li>
+        <li>Reconstitute in the solvent appropriate to the assay system and the peptide's solubility; document the solvent and concentration used.</li>
+        <li>Avoid repeated freeze–thaw cycles of working solutions; aliquot where the study design allows.</li>
+        <li>Inspect for undissolved material or particulates before use, and record the observation.</li>
+      </ul>
+      <p>
+        Solubility differs across the category. The short, highly charged ipamorelin pentapeptide and the
+        9.1 kDa IGF-1 LR3 analogue do not behave the same way in the same buffer, and a protocol
+        transferred between them without re-checking solubility will produce artefacts that look like
+        biological results. Where a study is sensitive to aggregation, size-exclusion or dynamic light
+        scattering data on the reconstituted solution is more informative than a purity number.
+      </p>
+
+      <h2 id="documentation">Batch Documentation and Traceability</h2>
+      <p>
+        Each shipment should be accompanied by a batch-specific certificate that ties the vial to the
+        analytical results. The minimum check is straightforward: the batch number on the label matches
+        the certificate, the certificate names the methods used, and the results are compared with a
+        stated specification rather than presented as raw numbers.
+      </p>
+      <p>
+        Beyond the certificate, a traceability package should let a buyer connect the purchase order,
+        the batch record, the analytical raw data, the release decision and any deviation that affected
+        the lot. The <a href="/knowledge-base/batch-specific-coa-fields-buyers-should-check/">batch-specific
+        COA field guide</a> lists the fields to read in order, and the
+        <a href="/quality/">quality and traceability page</a> explains how the records fit together.
+      </p>
+      <p>
+        Where a study will be defended — a publication, a regulatory submission, a partner audit — the
+        certificate alone is rarely enough. Request the chromatogram and the mass spectrum for the batch,
+        not a representative image from a catalog.
+      </p>
+
+      <h2 id="single-vs-blend">Choosing Between Single Vials and Blends</h2>
+      <p>
+        A blend is a formulation decision, not only a purchasing convenience. When two peptides are
+        supplied in one vial, the experiment loses the ability to attribute an effect to either
+        component. That is acceptable when the blend itself is the object of study and unacceptable when
+        the goal is to establish which receptor pathway produced a result.
+      </p>
+      <p>
+        Blends also add specification work: identity of both components, individual purity, the ratio,
+        homogeneity of the mixed powder, and a certificate that reports each result separately. A single
+        combined purity figure for a two-component blend is not a meaningful release criterion.
+      </p>
+      <p>
+        For early-stage work, separate vials cost more in handling but preserve attribution. For
+        reformulation or comparability studies where the combination is fixed, a documented blend is the
+        more efficient unit — provided the certificate is written per component.
+      </p>
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <h3>Are all GH axis peptides the same class of compound?</h3>
+      <p>
+        No. GHRH analogues act at the GHRH receptor, ipamorelin acts at GHS-R1a, and IGF-1 LR3 acts at
+        the IGF-1 receptor downstream of GH. They are grouped by the biological axis they probe, not by
+        mechanism.
+      </p>
+      <h3>What is the difference between CJC-1295 with DAC and without DAC?</h3>
+      <p>
+        The DAC version carries a maleimide group that binds serum albumin in experimental systems,
+        extending circulation time. The no-DAC version is a short-acting modified GRF(1–29). They are
+        separate catalog items with different handling and specification implications.
+      </p>
+      <h3>Does a ≥99% HPLC result mean the vial contains 99% peptide?</h3>
+      <p>
+        No. HPLC purity is an area percentage of detected material. Peptide content by weight is lower
+        once water and counterions are accounted for, and it is reported separately on a complete
+        certificate.
+      </p>
+      <h3>Why do two suppliers report different purity for the same peptide?</h3>
+      <p>
+        Different columns, gradients, wavelengths and integration rules produce different area
+        percentages. Without the method, the numbers are not comparable.
+      </p>
+      <h3>Is IGF-1 LR3 a GH secretagogue?</h3>
+      <p>
+        No. It acts at the IGF-1 receptor and bypasses pituitary GH release. Results from IGF-1 LR3
+        should not be interpreted as evidence of GHRH or ghrelin receptor activity.
+      </p>
+      <h3>Can I request a custom GH axis peptide or a different salt form?</h3>
+      <p>
+        Yes. Custom sequence, modification and salt-form work is handled through
+        <a href="/custom-peptide-synthesis/">custom peptide synthesis</a>, with the specification agreed
+        before the batch is scheduled.
+      </p>
+      <h3>What documentation should arrive with a GH axis peptide order?</h3>
+      <p>
+        A batch-specific COA with identity, purity method and result, peptide content, water and
+        counterion data, plus the batch number matching the vial. Raw chromatogram and mass spectrum are
+        available on request where the study requires them.
+      </p>
+
+      <h2 id="next-step">Selecting a Peptide for a Study</h2>
+      <p>
+        Start with the receptor question, then the exposure question, then the specification. The
+        <a href="/knowledge-base/gh-axis-peptide-selection-and-specification/">GH axis product selection
+        and specification guide</a> walks through that sequence with a comparison table and a
+        pre-order checklist. For batch documents, see the <a href="/coa/">COA page</a>; for a specific
+        study requirement, <a href="/contact/">contact the technical team</a> with the receptor target,
+        assay system and quantity.
+      </p>
+    </article>
+
+    <div class="notice">
+      <strong>Research use only.</strong> Peptides supplied by Shandong Shengyuan Peptide Technology
+      Co., Ltd. are research materials. They are not medicines and are not intended for human or
+      veterinary use. Nothing on this page is dosing, diagnostic or therapeutic guidance.
+    </div>
+  </div>
+</BaseLayout>
