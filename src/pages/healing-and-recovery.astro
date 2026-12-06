@@ -1,0 +1,456 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Healing & Recovery Peptides — Research Peptide Category',
+  description:
+    'A category guide to healing and recovery research peptides: BPC-157, TB-500, KPV, GHK-Cu and fixed-ratio blends, with purity, COA and specification guidance.',
+  url: 'https://shengyuanpeptides.com/healing-and-recovery/',
+  isPartOf: { '@type': 'WebSite', name: 'Shandong Shengyuan Peptide', url: 'https://shengyuanpeptides.com' },
+};
+---
+
+<BaseLayout
+  title="Healing & Recovery Peptides: A Research Category Guide"
+  description="Healing and recovery research peptides: BPC-157, TB-500, KPV and GHK-Cu, with research themes, batch COA, purity and specification guidance."
+  jsonLd={jsonLd}
+>
+  <div class="wrap article-shell">
+    <div class="article-header">
+      <h1>Healing &amp; Recovery Peptides: A Research Category Guide</h1>
+      <p class="lede">
+        “Healing and recovery” is a procurement label, not a mechanism. The peptides grouped here are
+        used in laboratory models that measure migration, matrix deposition, vessel formation, barrier
+        integrity or inflammatory signalling — endpoints that overlap, but do not share a receptor.
+      </p>
+    </div>
+
+    <article>
+      <p>
+        A category page is useful only if it helps a researcher choose a tool and a buyer specify one.
+        That requires separating three things that are often mixed together: what a peptide is, what a
+        laboratory model can measure, and what a certificate of analysis can prove. The first is
+        chemistry, the second is experimental design, and the third is documentation. None of them is
+        a statement about human use.
+      </p>
+      <p>
+        This guide covers the healing and recovery range in the Shengyuan catalog: BPC-157, TB-500, KPV,
+        GHK-Cu and the fixed-ratio blends built from them. It explains the research themes the category
+        draws on, the analytical weak points of short peptides and copper complexes, the specification
+        fields that should be fixed before an order, and the batch documents that should arrive with a
+        shipment. It does not provide dosing, administration or clinical guidance, and nothing here is
+        a therapeutic or diagnostic claim.
+      </p>
+
+      <h2 id="research-question">A Category Defined by the Research Question</h2>
+      <p>
+        The items in this category are not variations on one molecule. BPC-157 is a synthetic
+        pentadecapeptide, TB-500 is a thymosin beta-4-derived peptide, KPV is a tripeptide fragment of
+        alpha-MSH, and GHK-Cu is a tripeptide coordinated with copper. What they share is a research
+        context: laboratories use them when the readout is a repair process rather than a single receptor
+        event.
+      </p>
+      <p>
+        Four themes recur in that literature. They are useful for sorting a study design, not for
+        assuming that two peptides will behave the same way.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Research theme</th><th>Representative items</th><th>Common readout</th><th>What the readout does not show</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cytoskeletal dynamics and cell migration</td>
+            <td>TB-500, BPC-157</td>
+            <td>Scratch closure, transwell migration, actin staining</td>
+            <td>Whether the effect is receptor-mediated or a downstream consequence of altered adhesion</td>
+          </tr>
+          <tr>
+            <td>Angiogenesis and vascular remodelling</td>
+            <td>BPC-157, GHK-Cu, TB-500</td>
+            <td>Endothelial tube formation, migration, VEGF-pathway markers</td>
+            <td>Whether vessels are stable, perfused or functionally competent in vivo</td>
+          </tr>
+          <tr>
+            <td>Matrix and collagen biology</td>
+            <td>GHK-Cu, BPC-157</td>
+            <td>Collagen staining, hydroxyproline, matrix gene expression</td>
+            <td>Whether deposited matrix is organised or mechanically adequate</td>
+          </tr>
+          <tr>
+            <td>Inflammatory signalling and barrier function</td>
+            <td>KPV, BPC-157</td>
+            <td>Cytokine release, NF-κB reporter activity, TEER, permeability</td>
+            <td>Whether a cell-culture response translates to a whole-organism outcome</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        The themes overlap on purpose. A wound-closure assay measures migration, but the cells may also
+        be laying down matrix and releasing inflammatory mediators. That is why a single readout rarely
+        supports a mechanistic conclusion, and why a peptide that changes one endpoint should not be
+        assumed to change the others.
+      </p>
+      <p>
+        Catalog categories add a second layer of ambiguity. GHK-Cu sits under Longevity &amp; Cellular
+        Health in the product index because its copper and matrix biology overlaps that range, yet it is
+        routinely used in tissue-remodelling experiments and belongs in any discussion of this category.
+        The category label is a procurement convenience. The research question is what determines whether
+        an item is appropriate.
+      </p>
+
+      <h2 id="bpc-157">BPC-157: A Proline-Rich Pentadecapeptide</h2>
+      <p>
+        <a href="/products/bpc-157/">BPC-157</a> is a synthetic 15-amino-acid peptide with the sequence
+        Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val, a molecular weight of 1,419.6 Da
+        and CAS 137525-51-0. It corresponds to a sequence fragment originally described in a protein
+        isolated from gastric juice, and the catalog item is produced by solid-phase synthesis rather
+        than extracted from biological material.
+      </p>
+      <p>
+        In research settings it appears in migration and tube-formation assays, in tendon and ligament
+        injury models, and in studies of gastrointestinal mucosal integrity. Those are different
+        experimental systems with different controls, and a result in one does not automatically
+        transfer to another. A cell-migration assay, for example, can be influenced by serum lot,
+        extracellular matrix coating and passage number before any peptide effect is considered.
+      </p>
+      <p>
+        The sequence is analytically awkward in two specific ways. First, the run of proline and glycine
+        residues makes deletion peptides and diketopiperazine formation more likely during synthesis, and
+        those impurities can be close in retention time to the target. Second, the peptide contains no
+        aromatic residue, so absorbance at 280 nm is a poor detection and quantification wavelength;
+        RP-HPLC is normally run at 214 nm, and peptide content is better supported by nitrogen
+        determination or amino acid analysis than by a nominal “protein” assay. A certificate that
+        reports only a 214 nm area percentage leaves the content question open.
+      </p>
+
+      <h2 id="tb-500">TB-500: The Thymosin Beta-4 Fragment</h2>
+      <p>
+        <a href="/products/tb-500/">TB-500</a> is listed as a thymosin beta-4-derived peptide with a
+        molecular weight of 4,963.5 Da and CAS 77591-33-4. Thymosin beta-4 is an actin-sequestering
+        protein, and the actin-binding region is the part most often used in cytoskeletal research. The
+        name “TB-500” has been applied commercially to products of different lengths, including
+        full-length thymosin beta-4 and shorter actin-binding fragments. Those are not the same molecule,
+        and they are not interchangeable on a molar basis.
+      </p>
+      <p>
+        Before ordering, confirm the exact sequence and expected mass rather than relying on the trade
+        name. The batch certificate should state both. If a study compares a fragment with the full
+        protein, the difference in length is part of the experimental variable, not a sourcing detail.
+      </p>
+      <p>
+        Research applications include actin polymerisation assays, endothelial and fibroblast migration,
+        tube formation and wound-closure models. The common thread is the cytoskeleton: changes in actin
+        organisation can alter adhesion, protrusion and movement, and those effects are measured with
+        imaging and migration assays rather than with a single biochemical readout.
+      </p>
+      <p>
+        Handling is dominated by surface behaviour rather than by gross instability. Hydrophilic peptides
+        at low concentration can adsorb to plastic and to filter membranes, so the labware and the
+        carrier protein in a dilution buffer are part of the method. A loss of signal after transfer to a
+        new tube type is a handling artefact until proven otherwise. Counterion content and water content
+        also matter when a weighed quantity is converted into a molar concentration.
+      </p>
+
+      <h2 id="kpv">KPV: The Minimal Alpha-MSH Tripeptide</h2>
+      <p>
+        <a href="/products/kpv/">KPV</a> is the C-terminal tripeptide of alpha-melanocyte-stimulating
+        hormone, with the sequence Lys-Pro-Val, a molecular weight of 342.4 Da and CAS 67727-97-3. It is
+        small even by peptide standards, which makes it attractive for cell-based work and demanding for
+        analytical control.
+      </p>
+      <p>
+        The research literature around KPV focuses on epithelial barrier function, cytokine release and
+        inflammatory signalling in intestinal and immune cell models. It does not carry the full
+        melanocortin receptor profile of the parent hormone, so results obtained with KPV should not be
+        used as evidence about alpha-MSH receptor pharmacology. The short sequence also means that
+        structure-activity questions are sharp: remove one residue and the molecule is a different
+        compound.
+      </p>
+      <p>
+        Two deletion products, Lys-Pro and Pro-Val, are the obvious synthesis impurities, and their
+        presence is exactly the kind of detail a single purity percentage can hide. The peptide has no
+        aromatic chromophore, so content assays based on A280 are unsuitable; nitrogen determination or
+        amino acid analysis is the more defensible basis. Residual trifluoroacetate is a practical
+        concern in cell culture, because TFA can affect membrane and viability readouts at concentrations
+        that are irrelevant to the peptide itself. Where the assay is sensitive, specify an acetate salt
+        and a residual TFA limit.
+      </p>
+      <p>
+        The small molecular weight amplifies weighing error. A 1 mg difference on a balance is a much
+        larger relative error at 342 Da than at 5 kDa, and the error propagates directly into molar
+        concentration. A documented dilution scheme and a calibrated balance are part of the experiment.
+      </p>
+
+      <h2 id="ghk-cu">GHK-Cu: A Copper Complex, Not Only a Peptide</h2>
+      <p>
+        <a href="/products/ghk-cu/">GHK-Cu</a> is the copper(II) complex of the tripeptide
+        glycyl-L-histidyl-L-lysine, with a molecular weight of 403.9 Da for the complex and CAS
+        49557-75-7. The copper is chelated by the peptide, and that coordination geometry is central to
+        how the material behaves in cell-based experiments.
+      </p>
+      <p>
+        Research applications include dermal and connective-tissue remodelling, collagen and
+        glycosaminoglycan synthesis, angiogenesis-related signalling and copper homeostasis. The last of
+        those is often overlooked: GHK-Cu is also a way of delivering copper in a defined complex rather
+        than as a free salt, and the difference between complexed and free copper can determine whether a
+        cell-culture result reflects the peptide, the metal or both.
+      </p>
+      <p>
+        Quality control therefore needs two assays, not one. A peptide purity result by RP-HPLC describes
+        the peptide backbone; it does not confirm that the copper is present at the intended
+        stoichiometry, nor that excess free copper is absent. Copper content is measured by ICP-OES,
+        ICP-MS or a validated colorimetric method, and the result should be reported against the peptide
+        content so that the molar ratio can be calculated. A certificate that reports “GHK-Cu 99.5%” with
+        no copper result is incomplete for any study that depends on the complex.
+      </p>
+      <p>
+        The powder is hygroscopic and the complex is sensitive to prolonged light exposure. Store it
+        sealed, dry and protected from light, and reseal promptly after weighing. In solution, avoid
+        mixing with strong chelators or with phosphate buffers that can alter copper speciation; the
+        buffer is part of the experiment.
+      </p>
+
+      <h2 id="blends">Fixed-Ratio Blends and the Attribution Problem</h2>
+      <p>
+        The catalog includes three blends: <a href="/products/bbkg80/">BBKG80</a>, a four-component
+        combination of BPC-157, GHK-Cu, TB-500 and KPV; a
+        <a href="/products/bpc-157-ghk-cu-tb500-blend/">BPC-157, GHK-Cu and TB-500 blend</a> in a
+        10:50:10 milligram ratio; and a <a href="/products/bpc-157-tb500-blend/">BPC-157 and TB-500
+        blend</a> in equal milligram amounts.
+      </p>
+      <p>
+        A blend is a formulation decision. Once two or more peptides are in one vial, an observed effect
+        cannot be assigned to a single component, and a dose-response curve describes the mixture rather
+        than any one molecule. That is acceptable when the combination itself is the object of study —
+        a comparability question, a formulation study, a fixed-ratio preclinical protocol — and
+        inappropriate when the goal is to identify which pathway produced a result.
+      </p>
+      <p>
+        Blend documentation has to be written per component. The certificate should identify each peptide,
+        report an individual purity result, state the ratio and confirm homogeneity of the mixed powder.
+        A single combined purity figure for a multi-component blend is not a meaningful release criterion,
+        because it cannot distinguish a correct ratio from a compensated impurity. Where GHK-Cu is one of
+        the components, the copper result belongs on the certificate as well.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Blend</th><th>Components</th><th>Ratio</th><th>Certificate must show</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="/products/bbkg80/">BBKG80</a></td>
+            <td>BPC-157, GHK-Cu, TB-500, KPV</td>
+            <td>Stated on label</td>
+            <td>Identity of all four, individual purity, ratio, copper content, homogeneity</td>
+          </tr>
+          <tr>
+            <td><a href="/products/bpc-157-ghk-cu-tb500-blend/">BPC-157 + GHK-Cu + TB-500</a></td>
+            <td>BPC-157, GHK-Cu, TB-500</td>
+            <td>10:50:10 mg</td>
+            <td>Identity and purity per component, copper content, ratio confirmation</td>
+          </tr>
+          <tr>
+            <td><a href="/products/bpc-157-tb500-blend/">BPC-157 + TB-500</a></td>
+            <td>BPC-157, TB-500</td>
+            <td>1:1 mg</td>
+            <td>Identity and purity per component, ratio confirmation, moisture</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Co-lyophilisation adds physical variables. The components differ in solubility, hygroscopicity and
+        particle behaviour, and a mixed powder can be less homogeneous than the analytical sample taken
+        from it. Ask how the blend is sampled for release testing, and whether the ratio is verified on
+        the finished blend or only on the starting components.
+      </p>
+
+      <h2 id="catalog">What the Catalog Contains</h2>
+      <p>
+        The table below lists the items discussed on this page, including GHK-Cu, which is catalogued
+        under Longevity &amp; Cellular Health. Purity values are the catalog release specifications by
+        RP-HPLC; the result for a specific lot is the one printed on its batch certificate, measured by
+        the method stated there.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Catalog item</th><th>Catalog category</th><th>Composition</th><th>CAS</th><th>Molecular weight</th><th>Catalog purity spec</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="/products/bpc-157/">BPC-157</a></td><td>Healing &amp; Recovery</td><td>15-residue synthetic peptide</td><td>137525-51-0</td><td>1,419.6 Da</td><td>≥99.4% by RP-HPLC</td></tr>
+          <tr><td><a href="/products/tb-500/">TB-500</a></td><td>Healing &amp; Recovery</td><td>Thymosin beta-4-derived peptide</td><td>77591-33-4</td><td>4,963.5 Da</td><td>≥99.3% by RP-HPLC</td></tr>
+          <tr><td><a href="/products/kpv/">KPV</a></td><td>Healing &amp; Recovery</td><td>Lys-Pro-Val tripeptide</td><td>67727-97-3</td><td>342.4 Da</td><td>≥99.3% by RP-HPLC</td></tr>
+          <tr><td><a href="/products/ghk-cu/">GHK-Cu</a></td><td>Longevity &amp; Cellular Health</td><td>Gly-His-Lys copper(II) complex</td><td>49557-75-7</td><td>403.9 Da</td><td>≥99.5% peptide by RP-HPLC</td></tr>
+          <tr><td><a href="/products/bbkg80/">BBKG80</a></td><td>Healing &amp; Recovery</td><td>Four-component blend</td><td>Not applicable</td><td>Blend, no single MW</td><td>≥99.3% combined by RP-HPLC, per component</td></tr>
+          <tr><td><a href="/products/bpc-157-ghk-cu-tb500-blend/">BPC-157 + GHK-Cu + TB-500</a></td><td>Healing &amp; Recovery</td><td>Three-component blend</td><td>Not applicable</td><td>Blend, no single MW</td><td>≥99.3% combined by RP-HPLC, per component</td></tr>
+          <tr><td><a href="/products/bpc-157-tb500-blend/">BPC-157 + TB-500</a></td><td>Healing &amp; Recovery</td><td>Two-component blend</td><td>Not applicable</td><td>Blend, no single MW</td><td>≥99.3% combined by RP-HPLC, per component</td></tr>
+        </tbody>
+      </table>
+      <p>
+        A blended molecular weight printed on a label is an arithmetic convenience, not an identity
+        result. It cannot confirm that the intended ratio was weighed, that both species survived
+        lyophilisation, or that the powder is homogeneous. Those questions require per-component data.
+      </p>
+
+      <h2 id="purity">Purity, Content and Identity in Short-Peptide Quality</h2>
+      <p>
+        Short peptides compress analytical signals. A 15-residue peptide has fewer chromophores and a
+        narrower retention window than a 40-residue one, and a tripeptide can elute close to the solvent
+        front unless the method is designed for it. The result is that method details matter more, not
+        less, as the molecule gets smaller.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Reported figure</th><th>Typical method</th><th>Question it answers</th><th>What it does not establish</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Purity, area %</td><td>RP-HPLC, usually 214 nm</td><td>Share of integrated peak area assigned to the target</td><td>Peptide mass in the vial; identity; aggregate content</td></tr>
+          <tr><td>Identity</td><td>LC-MS or LC-MS/MS</td><td>Observed mass is consistent with the expected structure</td><td>Full sequence fidelity; isomeric purity; biological activity</td></tr>
+          <tr><td>Peptide content, % by weight</td><td>Nitrogen determination or amino acid analysis</td><td>Peptide mass after correcting for water and counterions</td><td>Chromatographic purity or impurity profile</td></tr>
+          <tr><td>Counterion</td><td>Ion chromatography or titration</td><td>Acetate, TFA or other salt form and residual level</td><td>Whether the counterion is compatible with a specific assay</td></tr>
+          <tr><td>Water</td><td>Karl Fischer</td><td>Residual moisture in the lyophilised powder</td><td>Chemical stability; only the water present</td></tr>
+          <tr><td>Copper content</td><td>ICP-OES, ICP-MS or colorimetric assay</td><td>Molar ratio of copper to peptide in GHK-Cu</td><td>Whether copper is correctly chelated rather than free</td></tr>
+          <tr><td>Endotoxin</td><td>LAL assay, where required</td><td>Bacterial endotoxin level against a stated limit</td><td>Absence of other pyrogens or contaminants</td></tr>
+        </tbody>
+      </table>
+      <p>
+        A purity figure such as 99.4% is therefore a method- and batch-specific area percentage. It is
+        not a statement that 99.4% of the powder is peptide, and it is not a guarantee that a future batch
+        will reproduce the number. The specification ties the figure to a method; the batch certificate
+        ties it to a lot. Without both, the number is marketing copy.
+      </p>
+      <p>
+        For short peptides, two further method questions are worth asking. Does the gradient resolve the
+        target from the nearest deletion product, and is the integration baseline set consistently? A
+        shallow gradient can separate more impurities and lower the reported purity; a steep one can
+        merge them and raise it. Neither is wrong in isolation, but the buyer cannot compare suppliers
+        without knowing which was used. The
+        <a href="/knowledge-base/analytical-method-limitations-peptide-testing/">analytical method
+        limitations guide</a> explains the trade-offs in more detail.
+      </p>
+
+      <h2 id="specification">Specification Fields to Agree Before Ordering</h2>
+      <p>
+        A purchase order that names a peptide and a purity target leaves the variables that affect an
+        experiment open. The specification should state, at minimum:
+      </p>
+      <ul>
+        <li><strong>Identity</strong> — sequence or structural identifier, expected mass, and the method used to confirm it. For TB-500, state the exact length rather than the trade name alone.</li>
+        <li><strong>Purity</strong> — column chemistry, mobile phase, gradient, detection wavelength and integration rule, not only a percentage.</li>
+        <li><strong>Peptide content</strong> — net content basis and assay, reported separately from purity.</li>
+        <li><strong>Counterion</strong> — acetate, TFA or other, with a residual limit where the assay is sensitive.</li>
+        <li><strong>Water content</strong> — Karl Fischer method and limit, because it changes weighing and stability.</li>
+        <li><strong>Copper content</strong> — for GHK-Cu and copper-containing blends, the molar ratio and the assay used.</li>
+        <li><strong>Blend ratio</strong> — per component, with a tolerance and the method used to confirm the finished blend.</li>
+        <li><strong>Appearance</strong> — a batch-specific observation rather than a generic description.</li>
+        <li><strong>Endotoxin</strong> — only where the research system requires a stated limit; method, unit and result must be explicit.</li>
+        <li><strong>Fill and packaging</strong> — vial size, fill mass, closure and label content.</li>
+      </ul>
+      <p>
+        Two non-analytical fields belong in the agreement as well: the retest period and a change-control
+        notification clause. If a supplier changes a purification step, a salt form or a lyophilisation
+        cycle between orders, the batch can still meet the same numerical specification while behaving
+        differently in a sensitive assay. The
+        <a href="/knowledge-base/peptide-product-specification/">product specification guide</a> covers
+        how to write these fields into a purchase specification.
+      </p>
+
+      <h2 id="handling-documentation">Handling, Storage and Batch Documentation</h2>
+      <p>
+        The handling rules for this category are physical and chemical, not clinical:
+      </p>
+      <ul>
+        <li>Store sealed vials at −20 °C, desiccated and protected from light.</li>
+        <li>Equilibrate a vial to room temperature before opening to prevent condensation on the powder.</li>
+        <li>Weigh quickly in a low-humidity environment; these powders are hygroscopic, and KPV and GHK-Cu take up moisture readily.</li>
+        <li>Reconstitute in the solvent appropriate to the assay system, and document solvent, concentration and any carrier protein.</li>
+        <li>Avoid repeated freeze–thaw cycles of working solutions; aliquot where the design allows.</li>
+        <li>For GHK-Cu, avoid strong chelators and prolonged light exposure, and check that the buffer does not alter copper speciation.</li>
+        <li>For blends, reseal immediately after use; the components do not take up moisture at the same rate.</li>
+      </ul>
+      <p>
+        Each shipment should include a batch-specific certificate that ties the vial to the analytical
+        results. The minimum check is simple: the batch number on the label matches the certificate, the
+        certificate names the methods, and each result is compared with a stated specification. Beyond
+        that, a traceability package should connect the purchase order, the batch record, the analytical
+        raw data, the release decision and any deviation that affected the lot.
+      </p>
+      <p>
+        Shengyuan operates a quality-managed process aligned with GMP principles; that phrasing describes
+        how production and documentation are controlled, not a claim of certification for every product
+        or market. The <a href="/quality/">quality and traceability page</a> explains how the records fit
+        together, and the <a href="/coa/">COA page</a> explains how to request and verify a batch
+        certificate. Where a study will be defended in a publication or a partner audit, request the
+        chromatogram and the mass spectrum for the batch, not a representative image from a catalog.
+      </p>
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <h3>Are healing and recovery peptides interchangeable?</h3>
+      <p>
+        No. BPC-157, TB-500, KPV and GHK-Cu differ in sequence, size and mechanism, and the category is
+        defined by research context rather than by a shared target. A result from one is not evidence
+        about another.
+      </p>
+      <h3>Does a ≥99% HPLC result mean the vial is ≥99% peptide?</h3>
+      <p>
+        No. HPLC purity is an area percentage of detected material. Peptide content by weight is lower
+        once water and counterions are accounted for, and it is reported separately on a complete
+        certificate.
+      </p>
+      <h3>Why is GHK-Cu listed under Longevity if it appears in this guide?</h3>
+      <p>
+        Catalog categories are procurement groupings. GHK-Cu’s copper and matrix biology overlaps the
+        longevity range, but it is used in tissue-remodelling research and belongs in a healing and
+        recovery discussion. The research question, not the category label, determines fit.
+      </p>
+      <h3>Is TB-500 the same as thymosin beta-4?</h3>
+      <p>
+        The name has been used for products of different lengths, including full-length thymosin beta-4
+        and shorter actin-binding fragments. Confirm the exact sequence and mass on the batch certificate
+        before comparing results or prices.
+      </p>
+      <h3>Can I order a custom blend or a different salt form?</h3>
+      <p>
+        Yes. Custom sequence, modification and salt-form work is handled through
+        <a href="/custom-peptide-synthesis/">custom peptide synthesis</a>, with per-component identity,
+        ratio and analytical methods agreed before the batch is scheduled.
+      </p>
+      <h3>Do these products come with dosing or administration information?</h3>
+      <p>
+        No. All products are research-use-only materials. This page does not provide dosing,
+        administration, therapeutic or diagnostic guidance, and the products are not medicines.
+      </p>
+      <h3>What documentation should arrive with a batch?</h3>
+      <p>
+        A batch-specific COA with identity, purity method and result, peptide content, water and
+        counterion data, plus copper content where relevant and a blend ratio where applicable. The batch
+        number on the vial must match the certificate.
+      </p>
+      <h3>Why does KPV need a different content assay from BPC-157?</h3>
+      <p>
+        Neither peptide has a useful aromatic chromophore for A280 quantification. Content is better
+        supported by nitrogen determination or amino acid analysis, and the assay should be stated on the
+        certificate rather than assumed from the purity method.
+      </p>
+
+      <h2 id="next-step">Choosing a Starting Point</h2>
+      <p>
+        Start with the readout, then the model, then the molecule, then the specification. The
+        <a href="/knowledge-base/healing-recovery-peptide-selection-and-specification/">healing and
+        recovery selection and specification guide</a> turns that sequence into a comparison table and a
+        pre-order checklist. For a specific study requirement, send the assay system, model and quantity
+        through the <a href="/contact/">contact form</a>; for the full range, see the
+        <a href="/products/">product catalog</a>. Custom sequences and salt forms are handled through
+        <a href="/custom-peptide-synthesis/">custom peptide synthesis</a>.
+      </p>
+    </article>
+
+    <div class="notice">
+      <strong>Research use only.</strong> Peptides supplied by Shandong Shengyuan Peptide Technology
+      Co., Ltd. are research materials. They are not medicines and are not intended for human or
+      veterinary use. Nothing on this page is dosing, diagnostic or therapeutic guidance.
+    </div>
+  </div>
+</BaseLayout>

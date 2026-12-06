@@ -56,6 +56,12 @@ const jsonLd = {
             for receptor targets, specification fields and batch documentation.
           </p>
         )}
+        {cat === 'Healing & Recovery' && (
+          <p class="faint" style="margin:-0.2rem 0 0.9rem;">
+            New to this category? Read the <a href="/healing-and-recovery/">healing and recovery category guide</a>
+            for research themes, analytical considerations and batch documentation.
+          </p>
+        )}
         <div class="grid">
           {products
             .filter((p) => p.category === cat)
