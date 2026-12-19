@@ -36,7 +36,8 @@ const breadcrumbLd = {
 
 <BaseLayout
   title={`${product.name}${product.cas && product.cas !== 'N/A' ? ` (${product.cas})` : ''} | Shengyuan Peptide`}
-  description={product.summary}
+  description={product.metaDescription || product.summary}
+  image={`/images/${product.image}`}
   jsonLd={[jsonLd, breadcrumbLd]}
 >
   <div class="wrap">
@@ -55,7 +56,7 @@ const breadcrumbLd = {
           <tbody>
             <tr><th>CAS Number</th><td>{product.cas}</td></tr>
             <tr><th>Molecular Weight</th><td>{product.mw}</td></tr>
-            <tr><th>Purity</th><td>{product.purity} (HPLC / MS verified)</td></tr>
+            <tr><th>Purity</th><td>{product.purity} by HPLC (typical specification — the batch COA reports the value for your lot)</td></tr>
             <tr><th>Category</th><td>{product.category}</td></tr>
             {product.sequence && <tr><th>Sequence</th><td><code>{product.sequence}</code></td></tr>}
             <tr><th>Quality metrics</th><td>HPLC purity, peptide content, and identity are reported separately on the batch COA — see the purity guide.</td></tr>
@@ -88,9 +89,36 @@ const breadcrumbLd = {
       <p>
         Every batch of {product.name} is manufactured under our documented quality system and released
         with a Certificate of Analysis covering HPLC purity, mass spectrometry identity, peptide content,
-        water content, and endotoxin. The batch code on your vial can be verified online in the
-        <a href="/coa/">certificates of analysis</a> section of this site.
+        water content, and endotoxin. The batch number printed on your vial label links it to that
+        certificate — request the COA for your batch through the
+        <a href="/coa/">certificates of analysis</a> page.
       </p>
+
+      {product.detail && product.detail.length > 0 && (
+        <>
+          <h2>Specification and analytical notes</h2>
+          {product.detail.map((p) => <p>{p}</p>)}
+        </>
+      )}
+
+      {product.notFor && (
+        <>
+          <h2>When this is not the right item</h2>
+          <p>{product.notFor}</p>
+        </>
+      )}
+
+      {product.faq && product.faq.length > 0 && (
+        <>
+          <h2 id="faq">Frequently Asked Questions</h2>
+          {product.faq.map((f) => (
+            <>
+              <h3>{f.q}</h3>
+              <p>{f.a}</p>
+            </>
+          ))}
+        </>
+      )}
     </article>
 
     {related.length > 0 && (

@@ -120,6 +120,12 @@ It cannot establish that the material will perform in your assay. It cannot prov
 
 What it can do is establish whether the supplier has the records, controls and retrieval capability that make its claims checkable. That is the limited but useful question an audit is designed to answer.
 
+## Our position
+
+**An audit is only as good as the record it asks for by number.** "Show me a batch record" gets a prepared folder; "show me the record for the batch on this certificate" gets an answer about whether the system exists. We send the request list a week ahead precisely because late documents are themselves a finding about document control.
+
+**A submitted response is not closure.** Close a finding when a subsequent batch record shows the correction in use — a revised procedure proves intent, not practice. Match the tier to the risk: most research orders need a document review and a remote session, not a plane ticket.
+
 ## Frequently Asked Questions
 
 **Do I need a site audit before a first research order?**
@@ -153,3 +159,8 @@ For lower-risk supply, often yes, provided the supplier can retrieve records liv
 - [Batch-specific COA: fields buyers should check](/knowledge-base/batch-specific-coa-fields-buyers-should-check/)
 - [Peptide batch traceability](/knowledge-base/peptide-batch-traceability/)
 - [COA fields recorded for Shengyuan batches](/coa/)
+
+## References
+
+- [ICH Q7: GMP Guide for Active Pharmaceutical Ingredients](https://database.ich.org/sites/default/files/Q7_Guideline.pdf) — the manufacturing practices the evidence list is drawn from.
+- [ICH Q9(R1): Quality Risk Management](https://database.ich.org/sites/default/files/Q9_Guideline.pdf) — the risk-based approach referenced for audit planning.

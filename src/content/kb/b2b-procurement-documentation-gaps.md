@@ -108,3 +108,8 @@ Seven items. They take an afternoon and they cover the eight gaps.
 - [Manufacturer vs distributor](/knowledge-base/manufacturer-vs-distributor-peptides/)
 - [Quality documentation pillar](/knowledge-base/peptide-quality-documentation/)
 - [Back to the procurement pillar](/knowledge-base/peptide-supplier-evaluation/)
+
+## References
+
+- [ISO 9001 — Quality management](https://www.iso.org/iso-9001-quality-management.html) — the quality-management scope a document set is supposed to evidence.
+- [ICH Q7: GMP Guide for Active Pharmaceutical Ingredients](https://database.ich.org/sites/default/files/Q7_Guideline.pdf) — the manufacturing-side documentation expectations behind the gaps table.

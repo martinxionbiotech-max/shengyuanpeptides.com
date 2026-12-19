@@ -1,0 +1,79 @@
+== pages ==
+  html pages: 76
+  markdown sidecars: 76
+  sitemap-0.xml      9920 bytes
+  sitemap-index.xml  235 bytes
+  robots.txt         81 bytes
+  llms.txt           20417 bytes
+  404.html           5268 bytes
+
+== titles / descriptions ==
+  title        median  46 | out of range   0 | empty   0
+  description  median 148 | out of range   0 | empty   0
+  duplicate title:      0
+  duplicate desc:       0
+  duplicate canonical:  0
+  description out of range (per-script rule): 0
+  h1 != 1: 0 | noindex: 0 | no canonical: 0
+
+== structured data ==
+  Question           186
+  Answer             186
+  ListItem           174
+  Organization       102
+  BreadcrumbList     75
+  FAQPage            42
+  Article            34
+  Product            24
+  Brand              24
+  PropertyValue      24
+  WebPage            9
+  CollectionPage     4
+  pages without JSON-LD: 0
+
+== meta coverage ==
+  viewport       76/76
+  og:title       76/76
+  og:image       76/76
+  og:site_name   76/76
+  og:url         76/76
+  twitter:card   76/76
+
+== link graph ==
+  orphan pages (zero inbound): 0 []
+  click depth: {0: 1, 1: 19, 2: 56}
+  unreachable from home: 0
+  broken internal links: 0 []
+
+== content depth by section ==
+  knowledge-base     n=33   median  1335  min  691  max  3276
+  products           n=25   median   829  min  749  max   864
+  (root)             n=1    median   866  min  866  max   866
+  research-use-disclaimer n=1    median   459  min  459  max   459
+  healing-and-recovery n=1    median  3455  min 3455  max  3455
+  gh-axis-peptides   n=1    median  2591  min 2591  max  2591
+  contact            n=1    median   530  min  530  max   530
+  oem                n=1    median  3185  min 3185  max  3185
+  compliance         n=1    median   615  min  615  max   615
+  privacy-policy     n=1    median   525  min  525  max   525
+  about              n=1    median   463  min  463  max   463
+  faq                n=1    median   510  min  510  max   510
+  quality            n=1    median  1732  min 1732  max  1732
+  coa                n=1    median   661  min  661  max   661
+  shipping           n=1    median   406  min  406  max   406
+  refund             n=1    median   421  min  421  max   421
+  accessibility      n=1    median   362  min  362  max   362
+  cookie-policy      n=1    median   292  min  292  max   292
+  terms              n=1    median   797  min  797  max   797
+  custom-peptide-synthesis n=1    median  1553  min 1553  max  1553
+
+== near-duplicate content (5-gram Jaccard > 0.12) ==
+  pairs: 51 [(0.19, '/', '/faq/'), (0.166, '/products/bpc-157-ghk-cu-tb500-blend/', '/products/bpc-157-tb500-blend/'), (0.164, '/products/mots-c/', '/products/ss-31-elamipretide/')]
+
+== AIO signals ==
+  llms.txt: 20297 bytes, 77 links, first line: # Shandong Shengyuan Peptide Technology Co., Ltd.
+  llms.txt URL sections: [('knowledge-base', 33), ('products', 25), ('custom-peptide-synthesis', 1), ('oem', 1), ('coa', 1), ('quality', 1), ('about', 1), ('faq', 1)]
+  pages with external links: 76/76
+  pages with FAQPage schema: 42
+  pages with TechArticle schema: 0
+  pages with an explicit stance: 37/76 (49%)

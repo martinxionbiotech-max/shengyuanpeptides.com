@@ -1,6 +1,6 @@
 ---
 title: "How to Evaluate a Peptide Supplier's Quality Documents"
-description: "A scored method for auditing a supplier's documentation in one afternoon: five dimensions, what to request, how to score, manufacturer versus reseller."
+description: "A scored method for auditing a peptide supplier's quality documents: what to request, how to read scope, and which gaps should stop an order."
 pubDate: 2026-11-05
 draft: false
 pillar: peptide-quality-documentation
@@ -100,3 +100,8 @@ A low score is also not automatically disqualifying. If you are buying a peptide
 This rubric assesses documentation, not the material. A well-documented batch can still fail your assay, and a poorly documented one can pass it. The score tells you how much of the verification burden remains on you — it does not remove it.
 
 Next: [analytical method limitations](/knowledge-base/analytical-method-limitations-peptide-testing/) explains why even a 15/15 document set cannot settle every question.
+
+## References
+
+- [ISO 9001 — Quality management](https://www.iso.org/iso-9001-quality-management.html) — the quality-management scope a certificate actually covers.
+- [ISO/IEC 17025 — Testing and calibration laboratories](https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html) — the laboratory accreditation scope referred to in the testing section.

@@ -1,0 +1,254 @@
+{
+  "kpv": {
+    "notFor": "Not the right item if your work needs a longer alpha-MSH fragment or the parent hormone's melanocortin-receptor activity, which this tripeptide does not carry. It is also a poor fit if your assay cannot tolerate residual trifluoroacetate, or if the batch documentation does not state the counter-ion and net peptide content your culture work requires. Confirm salt form first.",
+    "detail": [
+      "KPV is a three-residue alpha-MSH tripeptide, Lys-Pro-Val, 342.4 Da, with no aromatic side chain. With no tryptophan or tyrosine, quantitation cannot rely on absorbance at 280 nm, so purity is read at 214 nm and peptide content is normally established by amino-acid analysis. The short chain also makes deletion sequences the dominant synthesis impurity — Lys-Pro and Pro-Val truncated fragments, plus diketopiperazine species favored by the Pro-Val junction. They are invisible in the lyophilized cake, and because they differ by only one or two residues, LC-MS confirmation of the intact 342.4 Da mass should accompany any HPLC purity figure.",
+      "On the certificate, separate RP-HPLC purity from peptide content: the first describes how much of the UV-active material is KPV, the second how much of the vial mass is actually peptide rather than water, counter-ion and residual solvent. For a tripeptide this gap can be substantial, so the COA should state both, plus the salt form. Trifluoroacetate is common in solid-phase release but can interfere in cell-based work; an acetate or hydrochloride lot behaves differently in solubility and in assay interference. Also check residual-solvent limits and the LC-MS mass trace, and store sealed at -20°C away from moisture."
+    ],
+    "faq": [
+      {
+        "q": "Is KPV the same as alpha-MSH?",
+        "a": "No. KPV is only the C-terminal tripeptide (Lys-Pro-Val) of alpha-MSH. It lacks the rest of the hormone's sequence, including the region associated with melanotropic activity, so results from KPV cannot be read across to the full-length peptide."
+      },
+      {
+        "q": "Why does the salt form matter for KPV?",
+        "a": "Solid-phase synthesis leaves trifluoroacetate unless an exchange step is specified. Residual TFA adds mass to the vial without adding peptide, can shift apparent concentrations, and may interfere with pH-sensitive cell assays. Acetate or hydrochloride lots behave differently; the counter-ion belongs on the COA."
+      },
+      {
+        "q": "How should I check tripeptide purity?",
+        "a": "Use RP-HPLC at 214 nm for purity, LC-MS to confirm the 342.4 Da mass, and amino-acid analysis for content. Because deletion peptides elute close to the main peak, inspect the mass trace as well as the chromatogram."
+      }
+    ]
+  },
+  "igf-1-lr3": {
+    "notFor": "Not the right item if your study needs native IGF-1: the position-3 substitution and N-terminal extension weaken IGF-binding-protein affinity, so LR3 is the wrong probe for IGFBP-binding questions. It is also unsuitable if you require a sterile, buffered liquid or a fully characterized reference standard; this is a lyophilized research peptide whose handling, refolding and storage you must document yourself.",
+    "detail": [
+      "IGF-1 LR3 is an 83-residue, 9117.5 Da analogue of human IGF-1 carrying a Glu-to-Arg change at position 3 and a 13-residue N-terminal extension. The extension and substitution are what reduce binding to IGF-binding proteins, so sequence integrity at the N-terminus matters more here than in most peptides: a truncated or mis-extended chain can look pure on HPLC while behaving like a different growth factor. The three disulfides add a second layer. Reduced, scrambled or misfolded isomers differ by only a few daltons, and receptor engagement can change without an obvious chromatographic signal.",
+      "Treat RP-HPLC purity and intact mass as separate evidence. Purity at 99.2% describes the main peak; the mass spectrum confirms the 9117.5 Da chain; neither alone proves that the disulfides are correctly paired. Ask how the lot was assessed for oxidation, deamidation and truncated variants, and whether the content assay is peptide-based or dry-weight. Also expect a freeze-dried cake, a hygroscopic solid that should be equilibrated before opening. Store at -20°C desiccated and protected from light, and avoid the mechanical agitation that promotes aggregation of stock solutions."
+    ],
+    "faq": [
+      {
+        "q": "What makes IGF-1 LR3 different from native IGF-1?",
+        "a": "Two changes: a glutamic acid to arginine substitution at position 3 and a 13-residue extension at the N-terminus. Together they reduce binding to IGF-binding proteins, which is why LR3 is used when sustained receptor availability is wanted, and why it is not interchangeable with native IGF-1."
+      },
+      {
+        "q": "Why is the 9117.5 Da mass not enough to confirm quality?",
+        "a": "Intact mass confirms chain length and substitutions but not disulfide pairing. Misfolded and scrambled isomers can share the same mass and pass a simple HPLC check while differing in receptor engagement, so folding-sensitive data belongs alongside purity."
+      },
+      {
+        "q": "What should the COA show for IGF-1 LR3?",
+        "a": "Batch-specific RP-HPLC purity, intact-mass LC-MS, evidence of peptide content rather than dry weight, and the release criteria used. Ask whether the lot was checked for oxidation or truncation products; those are the variants most likely to alter growth-factor signaling."
+      }
+    ]
+  },
+  "ghk-cu": {
+    "notFor": "Not the right item if you need the copper-free tripeptide (GHK) as a control, or free copper salts for comparison; those are separate materials. It is also a poor match if your protocol depends on a defined counter-ion, since acetate and trifluoroacetate lots behave differently, or if the batch documentation reports only a percentage purity without a copper assay.",
+    "detail": [
+      "GHK-Cu is a metallopeptide, not a peptide with copper listed as an accessory. Copper(II) is held in a planar chelate by the N-terminal amine, the histidine imidazole and two deprotonated amide nitrogens, giving a 1:1 complex with the 403.9 Da formula weight quoted here. That stoichiometry makes a copper assay as important as a peptide assay: material can pass an HPLC purity check while containing uncomplexed peptide, excess free copper or copper stripped during acidic chromatography. Histidine also makes the complex sensitive to oxidation and light, and the lyophilized solid is hygroscopic.",
+      "Check that the COA reports copper content and peptide content separately, not a combined figure. A copper value consistent with a 1:1 complex supports complete metallation on that lot; a low value suggests free peptide, a high one excess copper. Also record the salt form: acetate is the usual counter-ion for GHK-Cu, trifluoroacetate appears when no exchange step is performed, and the two differ in mass and assay behavior. On RP-HPLC, acidic mobile phases can partially dissociate the complex, so look for a split or shoulder at the peptide peak and pair the chromatogram with LC-MS and copper data."
+    ],
+    "faq": [
+      {
+        "q": "Is GHK-Cu a peptide or a copper complex?",
+        "a": "Both: it is the 1:1 coordination complex of the tripeptide glycyl-L-histidyl-L-lysine with copper(II). The copper is what distinguishes it from free GHK, and its presence must be documented analytically, not inferred from the peptide sequence."
+      },
+      {
+        "q": "Why does the COA need a separate copper value?",
+        "a": "Peptide purity does not show whether copper is bound. A lot can be 99% peptide by HPLC and still contain uncomplexed tripeptide or free copper, both of which change behavior in copper-dependent assays. Copper content, measured on the batch, closes that gap."
+      },
+      {
+        "q": "Does acidic HPLC mobile phase affect GHK-Cu?",
+        "a": "It can. Low-pH eluents promote dissociation of copper from the peptide, which may appear as peak splitting or an additional peptide signal. Read the chromatogram with LC-MS and copper data rather than treating the purity percentage alone as the identity check."
+      }
+    ]
+  },
+  "epithalon": {
+    "notFor": "Not the right item if you need epithalamin, the pineal peptide preparation this sequence was modeled on, or a longer synthetic fragment for comparative work. It is also the wrong choice if aspartimide-related isomers would confound your endpoint and the supplier cannot say whether the lot was tested for beta-aspartyl peptide. Confirm that level of detail first.",
+    "detail": [
+      "Epithalon is a four-residue peptide, Ala-Glu-Asp-Gly, with a formula weight of 390.4 Da. The sequence is short enough that almost every synthesis impurity is a deletion product — Ala-Glu-Asp, Glu-Asp-Gly and shorter chains — and one residue deserves particular attention: aspartic acid. Under the acidic conditions used for coupling and deprotection, Asp can cyclize to an aspartimide intermediate that reopens as the beta-linked (isoaspartyl) peptide. That isomer has the same mass as epithalon, often elutes close to it, and can behave differently in receptor and stability studies.",
+      "Because discarding it by HPLC alone is unreliable, the batch documentation should indicate how isomer content was addressed, alongside RP-HPLC purity, LC-MS mass confirmation and residual-solvent results. Epithalon has no aromatic residue, so ultraviolet detection is at 214 nm and peptide content is best supported by amino-acid analysis rather than absorbance at 280 nm. The acidic side chains also mean the material carries counter-ions: check whether the lot is an acetate or trifluoroacetate salt and what net peptide content is stated. Keep the lyophilized solid sealed at -20°C, dry and protected from light."
+    ],
+    "faq": [
+      {
+        "q": "What is epithalon derived from?",
+        "a": "It is a synthetic tetrapeptide, Ala-Glu-Asp-Gly, modeled on the pineal peptide epithalamin. It is produced by solid-phase synthesis rather than extracted from tissue, so the batch is a defined single sequence, not a biological extract."
+      },
+      {
+        "q": "Why is aspartic acid a concern in this sequence?",
+        "a": "Asp can form a cyclic aspartimide during synthesis and reopen as a beta-linked isoaspartyl isomer. That product is isobaric with epithalon and can co-elute, so mass confirmation alone may not distinguish it; the supplier should describe how isomer content is controlled."
+      },
+      {
+        "q": "How is epithalon quantitated without aromatic residues?",
+        "a": "There is no tryptophan or tyrosine to absorb at 280 nm, so purity is monitored at 214 nm and net peptide content is normally supported by amino-acid analysis. The COA should state which basis the content value uses."
+      }
+    ]
+  },
+  "cjc-1295-with-dac": {
+    "notFor": "Not the right item if your design needs a transient GHRH signal or a clean washout between exposures; the albumin-binding linker is built for persistence, not for short pulses. It is also unsuitable if you need the unconjugated 29-residue analogue for comparison, or if the lot cannot document linker occupancy, since a batch containing unconjugated peptide will not behave as labeled.",
+    "detail": [
+      "CJC-1295 with DAC is the 30-residue GHRH analogue, 3647.2 Da, carrying a maleimidopropionyl drug-affinity complex at the N-terminus. The chemistry is the specification. The maleimide reacts with thiols, notably cysteine-34 of albumin, and that conjugation is what extends the peptide's presence in experimental systems. It also means the linker is a reactive group, not an inert tag: hydrolysis to maleamic acid adds water mass, and incomplete linker incorporation yields material indistinguishable in name from the intended product but different in mass. Intact mass and its impurity profile therefore carry as much weight as the purity percentage.",
+      "On the COA, look for the mass of the intact conjugate-forming peptide, not just a purity figure; the gap between 3647.2 Da and the unconjugated 3368.0 Da chain is the check that the DAC is present. Ask whether linker-related species were assessed, since hydrolyzed and unincorporated forms can sit close to the main peak. Peptide content matters as well: the vial contains water, counter-ion and residual solvent, and the maleimide is susceptible to moisture during storage. Keep the lyophilized solid sealed at -20°C in the dark and minimize repeated freeze-thaw cycles."
+    ],
+    "faq": [
+      {
+        "q": "What does the DAC group do?",
+        "a": "It is a maleimidopropionyl linker that can conjugate to albumin thiols in biological systems, extending the peptide's circulating presence. In the vial it is simply part of the molecule; conjugation happens in situ, which is why lot-to-lot linker integrity matters."
+      },
+      {
+        "q": "How is CJC-1295 with DAC distinguished from the no-DAC variant?",
+        "a": "By mass. The DAC form is 3647.2 Da and the unconjugated 29-residue analogue is 3368.0 Da; LC-MS of the intact peptide should resolve the two. Both entries share a catalogue CAS number, so identity checks should not rest on CAS alone."
+      },
+      {
+        "q": "What happens if the maleimide hydrolyzes?",
+        "a": "Hydrolysis adds water across the maleimide to give maleamic acid, a species that conjugates poorly and differs from the intact peptide by roughly 18 Da. It is one reason to ask for intact-mass data and to store the lyophilized powder dry."
+      }
+    ]
+  },
+  "cjc-1295-no-dac": {
+    "notFor": "Not the right item if your protocol needs sustained receptor exposure across long collection windows; that is what the DAC-conjugated analogue is for. It is also the wrong control if the two variants come from different lots or are compared at unmatched content rather than matched mass. And it is not a substitute for full-length native GHRH in studies of the 44-residue hormone.",
+    "detail": [
+      "CJC-1295 NO DAC is modified GRF(1–29): 29 residues, 3368.0 Da, with substitutions placed where native GHRH is most exposed to rapid enzymatic breakdown. Those changes buy stability without the albumin-binding linker, so the peptide retains a comparatively short window of activity, useful when you want to resolve acute kinetics rather than a prolonged signal. Two residues dominate the impurity profile. Methionine is oxidation-prone and adds 16 Da; asparagine deamidates through a succinimide intermediate, shifting mass and charge and potentially creating altered-conformation species.",
+      "Truncation products are the third family to watch: missing one or two residues from either end can produce a peptide that still binds but signals differently, and it will appear as a closely eluting impurity. A useful COA therefore combines RP-HPLC purity with high-resolution intact mass, and where available a peptide-content figure, because the dry powder includes counter-ion and moisture. Store the lyophilized solid at -20°C under desiccant, protected from light, and let the vial equilibrate to room temperature before opening so condensation does not introduce water into the batch."
+    ],
+    "faq": [
+      {
+        "q": "What does 'no DAC' mean?",
+        "a": "The peptide carries the modified GRF(1–29) sequence of the CJC-1295 series but without the maleimidopropionyl drug-affinity complex, so it lacks the albumin-binding extension the DAC form relies on. It is the shorter-acting variant of the pair."
+      },
+      {
+        "q": "Why does the sequence include non-natural substitutions?",
+        "a": "Native GHRH is broken down quickly in biological fluids. The substitutions in GRF(1–29) are positioned to slow that enzymatic degradation while retaining GHRH-receptor activation, which makes the analogue more workable for in vitro and short-window studies."
+      },
+      {
+        "q": "Which impurities are most relevant when evaluating a lot?",
+        "a": "Methionine oxidation, asparagine deamidation and truncated chains. Oxidation and deamidation shift mass by small amounts; truncations change length. Together they justify reading the intact-mass data with the chromatogram rather than relying on purity alone."
+      }
+    ]
+  },
+  "cjc-1295-no-dac-plus-ipamorelin": {
+    "notFor": "Not the right item if you need to vary the two components independently, run single-peptide control arms, or test a different ratio; a fixed-ratio blend cannot do any of those. It is also a poor fit if your detection method cannot separate a 29-residue GHRH analogue from a much smaller ghrelin-receptor agonist, or if the lot documentation leaves the component ratio unstated.",
+    "detail": [
+      "Two different chemistries share one vial. The GHRH component is the 29-residue modified GRF(1–29) sequence; ipamorelin is a much smaller ghrelin-receptor agonist with a C-terminal amide and non-proteinogenic residues, including aminoisobutyric acid (Aib) and D-configured aromatic amino acids. The 4079.8 Da figure in the listing corresponds to the combined mass of the two components rather than a single chain, so it cannot be read as one molecular species. Any identity check must look for two intact masses and confirm that each belongs to the expected component, not simply that one peak is present.",
+      "Blend quality is a ratio question before it is a purity question. A combined 99.3% HPLC figure says the UV-active material is largely intact peptide; it does not say the two components are present in the intended proportion, and co-elution or partial overlap can hide imbalance. Ask for the component ratio on the COA and for how it was measured. Ipamorelin's amide and unnatural residues also mean its mass and fragmentation differ from a standard proteolytic digestion map, so the LC-MS method should be suited to both species. Store sealed at -20°C to protect ratio integrity and moisture."
+    ],
+    "faq": [
+      {
+        "q": "What is the MW of this blend?",
+        "a": "The catalogue lists 4079.8 Da, which reflects the combined mass of both peptides rather than one molecule. Confirm each component by its own intact mass by LC-MS; a single value cannot characterize a two-species blend."
+      },
+      {
+        "q": "What ratio are the components supplied in?",
+        "a": "The listing describes a fixed-ratio blend but does not publish individual quantities. Ask for the component ratio on the batch COA and for the method used to determine it, particularly if you plan to compare results across lots."
+      },
+      {
+        "q": "Which receptor pathways does the blend address?",
+        "a": "The GHRH component acts at the GHRH receptor and ipamorelin at the ghrelin receptor, GHS-R1a. The pair is used to study parallel secretagogue input and pathway crosstalk in GH-axis models."
+      }
+    ]
+  },
+  "bpc-157": {
+    "notFor": "Not the right item if you need the native gastric protein from which the sequence was derived, or a larger intact protein for structural work. It is also a poor choice if your assay is sensitive to trifluoroacetate and the lot does not state its counter-ion, or if you require sequence-verified content on a peptide basis; those details must come from the batch documentation.",
+    "detail": [
+      "BPC-157 is a 15-residue pentadecapeptide, Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val, with a formula weight of 1419.6 Da. The sequence explains its analytical behavior. Three consecutive prolines and several glycines make the chain flexible and synthesis-prone to deletion and chain-extension errors, and proline junctions can generate diketopiperazines during cleavage. There is also no aromatic residue anywhere in the sequence, so ultraviolet quantitation at 280 nm is not available; purity is followed at 214 nm and content is usually supported by amino-acid analysis.",
+      "Because the peptide is freely water-soluble and tolerant of a wide pH range, a lot can look clean in solution while carrying deletion, chain-extended or diketopiperazine species. Check that the batch record pairs RP-HPLC purity with intact-mass confirmation near 1419.6 Da, and that peptide content is reported on a peptide basis rather than simply as dry-powder mass; water and counter-ion can account for much of the fill. Also confirm the salt form, acetate or trifluoroacetate, and store the sealed powder at -20°C under desiccant."
+    ],
+    "faq": [
+      {
+        "q": "Where does the BPC-157 sequence come from?",
+        "a": "It is a synthetic 15-residue sequence modeled on a protective fragment identified in gastric juice. The research peptide is manufactured by solid-phase synthesis and purified chromatographically; it is not an extract or isolate from gastric tissue."
+      },
+      {
+        "q": "Why is a proline-rich sequence hard to make?",
+        "a": "Repeated prolines and glycines slow coupling and favor deletion peptides, chain extension and diketopiperazine formation. Those species sit close to the target on HPLC, so sequence confirmation by mass is used alongside purity."
+      },
+      {
+        "q": "What should I verify on a BPC-157 COA?",
+        "a": "Purity by RP-HPLC at 214 nm, intact mass near 1419.6 Da, the counter-ion, and whether content is expressed on a peptide basis. Those fields together describe how much of the vial is the intended peptide."
+      }
+    ]
+  },
+  "bbkg80": {
+    "notFor": "Not the right item if you need to change the ratio of any one component or test each peptide separately; a four-component blend cannot support that design. It is also the wrong choice if your protocol cannot tolerate copper, if a three-peptide version without KPV would answer the question, or if the lot documentation leaves ratios and copper content unstated.",
+    "detail": [
+      "BBKG80 contains four species spanning very different sizes and chemistries: BPC-157 and KPV are short linear peptides, TB-500 is a 16-residue thymosin beta-4 fragment, and GHK-Cu is a copper(II) chelate. That spread is the central analytical problem. The 7460.2 Da listing is a blend-level value, not the mass of a single molecule, so identity must be established component by component: each expected intact mass, and separately a copper assay for GHK-Cu. One chromatogram at one wavelength will not resolve four sequences, and none carries a tryptophan or tyrosine for 280 nm quantitation.",
+      "Ratio and attribution are the next checks. The listing names all four peptides but does not publish individual quantities, so the batch COA should state the component ratio and how it was measured. Mass share matters too: a given weight of KPV or GHK-Cu represents far more molecules than the same weight of the TB-500 fragment. Copper is the other variable; GHK-Cu's copper content must be confirmed on the lot, and its hygroscopic, metallated character complicates co-lyophilization. Confirm four intact masses, copper content and ratio before treating a lot as comparable to a previous one. Store sealed at -20°C."
+    ],
+    "faq": [
+      {
+        "q": "Which peptides are in BBKG80?",
+        "a": "Four: BPC-157, GHK-Cu, TB-500 and KPV. Each is a distinct sequence, and GHK-Cu is a copper chelate rather than a plain linear peptide, so the blend contains both metallated and non-metallated species."
+      },
+      {
+        "q": "What ratio are the four components in?",
+        "a": "The catalogue does not publish individual quantities for BBKG80. Ask for the component ratio and its measurement method on the batch COA, since ratio drives interpretation of any combined-effect experiment more than the combined purity figure does."
+      },
+      {
+        "q": "How is GHK-Cu verified inside a blend?",
+        "a": "By a copper assay in addition to peptide mass data. The other components are linear peptides, so intact-mass confirmation of each sequence plus a copper value for GHK-Cu gives a more complete picture than combined RP-HPLC purity alone."
+      }
+    ]
+  },
+  "bpc-157-ghk-cu-tb500-blend": {
+    "notFor": "Not the right item if you want an equimolar mixture: the label specifies a 10:50:10 milligram ratio, which gives GHK-Cu a much larger molar share than the two bigger peptides. It is also unsuitable if you need to adjust one component independently, or if your assay cannot tolerate copper.",
+    "detail": [
+      "The label gives the ratio directly: 10 mg BPC-157, 50 mg GHK-Cu and 10 mg TB-500, a 1:5:1 mass formulation implying 70 mg of peptide per vial. Because GHK-Cu is the smallest component by far, that mass ratio is not a molar ratio; fifty milligrams of the tripeptide complex represents many more molecules than ten milligrams of the pentadecapeptide or of the TB-500 fragment. When you report or compare blend results, state concentrations on a molar basis and check that the COA reconciles per-component mass with fill weight.",
+      "The mixed chemistry sets the quality checks. GHK-Cu is a hygroscopic metal chelate; BPC-157 and TB-500 are linear peptides with different solubility. Co-lyophilization can produce a cake that looks uniform while the copper complex settles unevenly, so ask how homogeneity and ratio were demonstrated, and look for separate intact masses plus a copper value. The 6787.0 Da listing is a blend-level figure, not a species mass. Also confirm whether the stated milligram amounts are peptide content or total powder weight. Store sealed at -20°C and protect from moisture."
+    ],
+    "faq": [
+      {
+        "q": "What does 10mg+50mg+10mg mean here?",
+        "a": "It is the nominal fill of each component in the vial: 10 mg BPC-157, 50 mg GHK-Cu and 10 mg TB-500, 70 mg in total. It is a mass ratio (1:5:1), not a molar ratio, so GHK-Cu dominates on a molar basis."
+      },
+      {
+        "q": "Why does GHK-Cu dominate this blend on a molar basis?",
+        "a": "Its formula weight, 403.9 Da, is well under a third that of BPC-157 and smaller still than the TB-500 fragment. At 50 mg it contributes far more molecules than the other two components at 10 mg each, which matters when interpreting combined effects."
+      },
+      {
+        "q": "Why is the listed MW 6787.0 Da not a real molecular mass?",
+        "a": "A blend has no single molecular mass. The figure is a blend-level value used for catalogue comparison; identity should be confirmed by finding each component's own mass and a copper value on the batch documentation."
+      }
+    ]
+  },
+  "bpc-157-tb500-blend": {
+    "notFor": "Not the right item if you need one peptide without the other, or a ratio other than equal milligrams. It is also a poor fit if your analysis cannot distinguish BPC-157 from the TB-500 fragment by mass, since equal weights do not mean equal molar amounts, or if you require component-level content figures the batch documentation does not provide.",
+    "detail": [
+      "The blend pairs BPC-157, 1419.6 Da, with TB-500, the thymosin beta-4 fragment, in equal milligram amounts. Equal weight is not equal molarity: BPC-157 is the smaller peptide, so five milligrams of each supplies more BPC-157 molecules than TB-500 molecules. That gap matters when a protocol describes the blend as 1:1 without specifying whether the ratio is by mass or by moles. It also affects how each component is quantified, since the two differ in formula weight, solubility and hygroscopicity.",
+      "Co-lyophilization of two linear peptides with different solubility and moisture uptake is the main manufacturing variable. A cake can pass a combined purity check while the two species are unevenly distributed between top and bottom of the vial, or while one component has picked up water, so ask how ratio and homogeneity were confirmed and whether both intact masses were reported. The 6383.1 Da catalogue figure is a blend-level value, not a single molecular mass. Check whether stated content is per component or total, keep the sealed powder dry at -20°C, and handle it under low humidity."
+    ],
+    "faq": [
+      {
+        "q": "Is 'BPC 5mg + TB 5mg' a 1:1 molar blend?",
+        "a": "No. The ratio is 5 mg to 5 mg by mass, and the two peptides have different molecular weights, so the molar amounts are not equal. State the basis you use when describing the blend in methods."
+      },
+      {
+        "q": "What is TB-500 in this blend?",
+        "a": "It is the thymosin beta-4 fragment used in actin-cytoskeleton and cell-migration research. It is a linear peptide distinct from BPC-157, so each should be confirmed by its own intact mass in the batch LC-MS data."
+      },
+      {
+        "q": "Why does the catalogue list 6383.1 Da for the blend?",
+        "a": "A two-peptide blend has no single molecular mass. The value is a blend-level figure for catalogue comparison; identity is established from the individual component masses, not from the combined number."
+      }
+    ]
+  },
+  "aod9604": {
+    "notFor": "Not the right item if you need a GLP-1 receptor agonist: despite the catalogue category, AOD9604 is a growth-hormone C-terminal fragment and has no incretin sequence. It is also unsuitable if you need the full-length 22 kDa growth hormone, or if your detection method cannot distinguish reduced from intact disulfide forms.",
+    "detail": [
+      "AOD9604 is the 177–191 region of human growth hormone with a tyrosine added at the N-terminus, 16 residues and 1815.1 Da. The added tyrosine is analytically useful: it supplies the only strong 280 nm chromophore, so UV quantitation depends on its integrity, while the two cysteines form an intramolecular disulfide that defines the peptide's folded form. Reduced, scrambled or disulfide-linked dimeric species have different masses and different behavior, and loss of the terminal tyrosine shifts both mass and absorbance.",
+      "Batch documentation should show intact mass for the disulfide-bonded form, with any reduced species or dimer accounted for, alongside RP-HPLC purity. Glutamine deamidation is a slower background reaction that changes mass and charge and is worth asking about for older lots. Because the terminal tyrosine is the chromophore, a content value based on 280 nm absorbance will read low if that residue is lost; amino-acid analysis avoids that bias. Store the lyophilized solid sealed at -20°C with desiccant and protected from light."
+    ],
+    "faq": [
+      {
+        "q": "Is AOD9604 a GLP-1 agonist?",
+        "a": "No. It is a modified fragment of human growth hormone, residues 177–191 with an N-terminal tyrosine. The catalogue places it in metabolic research, but its sequence has no relation to GLP-1 or its receptor."
+      },
+      {
+        "q": "Why does the N-terminal tyrosine matter analytically?",
+        "a": "It is the only aromatic residue available for 280 nm detection, so it supports UV quantitation but also makes the measurement sensitive to loss of that residue. Mass confirmation and amino-acid analysis give independent support."
+      },
+      {
+        "q": "Does AOD9604 contain a disulfide bond?",
+        "a": "Yes. The two cysteine residues in the 16-residue sequence are disulfide-bonded, so batches should be checked for reduced, scrambled or dimeric forms in addition to purity. Intact mass near 1815.1 Da is the first check."
+      }
+    ]
+  }
+}

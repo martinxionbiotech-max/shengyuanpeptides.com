@@ -82,3 +82,9 @@ reported separately for products such as [Tirzepatide](/products/tirzepatide/).
 - [ICH Quality Guidelines](https://www.ich.org/page/quality-guidelines) — International Council for Harmonisation, analytical validation framework (Q2) referenced for chromatographic method qualification.
 - [US Pharmacopeia: Chromatography](https://www.usp.org/chemical-medicines/chromatography) — general chapter resources on HPLC system suitability and purity assessment.
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov/) — primary literature for peptide analysis; search "RP-HPLC peptide purity" for method-level studies.
+
+## Our position
+
+**Purity is a method-dependent area percentage, and quoting it without the method makes it unfalsifiable.** A 98% figure at 214 nm on a 30-minute gradient and a 98% figure on a 15-minute gradient are not the same claim; we would rather see a lower number with column, wavelength and integration stated than a higher one with none.
+
+**Purity is not the quantity in the vial, though for a screening run it is the only number you need.** A 98% pure powder at 82% content holds 0.82 g of peptide per gram; the moment you prepare a solution, the second number stops being optional.

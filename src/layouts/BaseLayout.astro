@@ -1,10 +1,13 @@
 ---
+import { autoBreadcrumb } from '../lib/breadcrumbs';
+
 interface Props {
   title: string;
   description?: string;
-  jsonLd?: object;
+  jsonLd?: object | object[];
+  image?: string;
 }
-const { title, description, jsonLd } = Astro.props;
+const { title, description, jsonLd, image } = Astro.props;
 const rawDescription = description || title;
 const metaDescription = rawDescription.length > 160 ? `${rawDescription.slice(0, 157).replace(/\s+\S*$/, '')}…` : rawDescription;
 const path = Astro.url.pathname;
@@ -20,6 +23,12 @@ const nav = [
 ];
 const isActive = (href: string) => (href === '/' ? path === '/' : path === href || path.startsWith(href));
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL(image || '/images/og-default.png', Astro.site).href;
+const mdHref = path === '/' ? '/index.md' : `${path.endsWith('/') ? path : `${path}/`}index.md`;
+const ldList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+const hasBreadcrumb = ldList.some((x) => x && (x as Record<string, unknown>)['@type'] === 'BreadcrumbList');
+const autoCrumb = hasBreadcrumb ? null : autoBreadcrumb(path, title);
+const allLd = autoCrumb ? [...ldList, autoCrumb] : ldList;
 ---
 
 <!doctype html>
@@ -36,8 +45,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={metaDescription} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
     <meta property="og:site_name" content="Shandong Shengyuan Peptide Technology Co., Ltd." />
-    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={ogImage} />
+    <link rel="alternate" type="text/markdown" href={mdHref} />
+    {allLd.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(allLd.length === 1 ? allLd[0] : allLd)} />}
     <style is:global>
       :root {
         --bg: #ffffff;
@@ -407,6 +422,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
             <h4>Products & Services</h4>
             <ul>
               <li><a href="/products/">Product Catalog</a></li>
+              <li><a href="/gh-axis-peptides/">GH Axis Peptides</a></li>
+              <li><a href="/healing-and-recovery/">Healing &amp; Recovery</a></li>
               <li><a href="/custom-peptide-synthesis/">Custom Synthesis</a></li>
               <li><a href="/oem/">OEM & Private Label</a></li>
               <li><a href="/coa/">Certificates (COA)</a></li>
@@ -431,6 +448,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
               <li><a href="/privacy-policy/">Privacy Policy</a></li>
               <li><a href="/cookie-policy/">Cookie Policy</a></li>
               <li><a href="/terms/">Terms & Conditions</a></li>
+              <li><a href="/compliance/">Compliance &amp; Declarations</a></li>
+              <li><a href="/accessibility/">Accessibility</a></li>
             </ul>
           </div>
         </div>

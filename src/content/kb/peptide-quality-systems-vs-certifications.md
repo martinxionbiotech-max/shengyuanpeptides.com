@@ -106,6 +106,12 @@ In practice, none of these documents works alone. A disciplined evaluation conne
 
 A supplier that presents its documentation with clear scopes, batch identifiers, and stated limitations is easier to evaluate than one that presents certificates as blanket assurances. For the full selection framework behind these steps, see [how to evaluate a peptide supplier](/knowledge-base/how-to-evaluate-a-peptide-supplier/), and for a step-by-step verification list, the [supplier due diligence checklist](/knowledge-base/peptide-supplier-due-diligence-checklist/).
 
+## Our position
+
+**A certificate is evidence about a scope, and a CoA is evidence about a batch. Neither answers the other's question.** ISO 9001 tells you a management system was assessed; it does not tell you a peptide meets its specification. We prefer a supplier who states the scope and the limitation plainly over one who presents certificates as blanket assurance.
+
+**Hold a claim to the scope it was issued for.** For a research-use supplier, "quality-managed and aligned with GMP principles" is an honest description of how the operation is run; "GMP certified" is a claim that needs a named framework, facility and product scope behind it.
+
 ## Frequently Asked Questions
 
 **What is the difference between ISO 9001 and a product certificate of analysis?**

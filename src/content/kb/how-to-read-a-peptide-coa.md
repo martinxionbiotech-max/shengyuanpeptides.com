@@ -84,6 +84,6 @@ Supplier A's certificate is not necessarily wrong. Supplier B's is *usable*: it 
 
 ## What this does not cover
 
-This page addresses research-grade synthetic peptides. Pharmaceutical release testing adds compendial requirements (for example the general monograph *Substances for pharmaceutical use* in the European Pharmacopoeia), validated methods under [ICH Q2(R2)](https://database.ich.org/sites/default/files/ICH_Q2(R2)_Guideline_2023_1130.pdf), and GMP documentation under ICH Q7 — none of which a research supplier's certificate substitutes for.
+This page addresses research-grade synthetic peptides. Pharmaceutical release testing adds compendial requirements (for example the general monograph *Substances for pharmaceutical use* in the European Pharmacopoeia), validated methods under [ICH Q2(R2)](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf), and GMP documentation under ICH Q7 — none of which a research supplier's certificate substitutes for.
 
 Next in this pillar: [HPLC purity vs peptide content](/knowledge-base/hplc-purity-vs-peptide-content/) — the two numbers most often confused, and the arithmetic that follows from confusing them.

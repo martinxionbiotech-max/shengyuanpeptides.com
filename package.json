@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/generate-markdown.mjs",
+    "build": "astro build && node scripts/generate-markdown.mjs && node scripts/add-faq-schema.mjs && node scripts/generate-llms.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "images": "node scripts/process-images.mjs"

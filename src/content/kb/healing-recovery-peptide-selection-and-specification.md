@@ -92,6 +92,12 @@ Three failures are common and all are visible without a laboratory. The first is
 8. Agree the retest period and change-control notification.
 9. Request a sample certificate from a recent batch before placing the order.
 
+## Our position
+
+**"Healing" is not an endpoint, and a trade name is not a molecule.** Before comparing BPC-157 with TB-500, or one supplier's 99% with another's, fix the readout the model measures and the exact sequence you are ordering — the TB-500 name has covered different lengths, and a milligram of one is not a molar equivalent of the other.
+
+**A purity figure for GHK-Cu says nothing about the copper.** For a 3-residue item, ask for content and counterion rather than A280; for the copper complex, ask for the copper result separately, because a backbone purity number cannot show whether the complex is stoichiometric.
+
 ## Frequently Asked Questions
 
 ### Which peptide should I use for a migration assay?
@@ -123,3 +129,7 @@ Ask for them before accepting the batch. Without column, gradient, wavelength an
 Return to the [healing and recovery category hub](/healing-and-recovery/) for the research themes, product range and batch documentation, or send the readout, model and required quantity through the [contact form](/contact/) for a specification-matched quotation. Custom sequences, salt forms and blend ratios are handled through [custom peptide synthesis](/custom-peptide-synthesis/).
 
 Peptides are supplied for laboratory research only, not for human or veterinary use.
+
+## References
+
+- [ICH Q6B: Specifications — Test Procedures and Acceptance Criteria for Biotechnological/Biological Products](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf) — the specification-field framework used in the selection tables.

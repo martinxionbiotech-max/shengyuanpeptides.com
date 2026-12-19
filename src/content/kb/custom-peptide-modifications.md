@@ -173,3 +173,13 @@ If the modification is central to the project, ask for the raw analytical data, 
 Modified peptides supplied by Shandong Shengyuan Peptide Technology Co., Ltd. are research materials. They are not medicines and are not intended for human or veterinary use. The information here is technical procurement guidance, not medical or dosing advice.
 
 For a project-specific review, send the sequence and modification details through the [contact form](/contact/) or start with the [custom peptide synthesis](/custom-peptide-synthesis/) page.
+
+## Our position
+
+**A modification you cannot locate on the sequence is a different molecule, not a variant.** An acetyl group at the N-terminus and one on a lysine side chain share a mass shift of +42.01 Da and nothing else, so we want the position written into the specification, not implied by the product name.
+
+**Mass alone proves the addition, not the site.** It is sufficient for a terminal acetyl or amide whose shift is unambiguous, and insufficient for disulfide pairing, D-amino acid substitution or PEGylation, where the evidence has to match the chemistry — a peptide map, an oxidation-state profile, a mass distribution rather than one sharp mass.
+
+## References
+
+- [ICH Q6B: Specifications — Test Procedures and Acceptance Criteria for Biotechnological/Biological Products](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf) — the characterisation expectations relevant when a modification changes the molecule.

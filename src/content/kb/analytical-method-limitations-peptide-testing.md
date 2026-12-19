@@ -33,7 +33,7 @@ Part of the [peptide quality documentation pillar](/knowledge-base/peptide-quali
 
 ## The validation question
 
-ICH Q2(R2) requires that a method be shown to be *suitable for its purpose* — specificity, linearity, accuracy, precision, range, detection and quantitation limits ([ICH Q2(R2), 2023](https://database.ich.org/sites/default/files/ICH_Q2(R2)_Guideline_2023_1130.pdf)). A supplier's in-house purity method is rarely validated to that standard, and it does not need to be for research use — but the absence of validation is a reason to interpret the number cautiously, not a reason to treat it as false.
+ICH Q2(R2) requires that a method be shown to be *suitable for its purpose* — specificity, linearity, accuracy, precision, range, detection and quantitation limits ([ICH Q2(R2), 2023](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf)). A supplier's in-house purity method is rarely validated to that standard, and it does not need to be for research use — but the absence of validation is a reason to interpret the number cautiously, not a reason to treat it as false.
 
 The practical question is not "is the method validated", but "was the method capable of detecting the impurities that matter for my application". A method that cannot resolve a deamidated species will report high purity for a sample that behaves poorly in a stability study.
 

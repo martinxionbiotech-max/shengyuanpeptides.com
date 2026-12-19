@@ -75,7 +75,13 @@ Set a requalification schedule proportionate to risk before the first order, and
 
 An audit is evidence about a point in time, not a guarantee about future batches. A clean audit means the controls were in place on the days examined; it does not predict the next production run. This is why the audit sits inside a continuous process — order-level verification, receiving checks, and periodic requalification — rather than standing alone as a one-time event.
 
-The same discipline applies to the documents the supplier gives you. A batch-specific [CoA lookup](/coa/) verifies the material you received against the release data for that batch; it complements, and does not replace, your own receiving checks.
+The same discipline applies to the documents the supplier gives you. A batch-specific [COA](/coa/) links the material you received to the release data for that batch; it complements, and does not replace, your own receiving checks.
+
+## Our position
+
+**The most informative test in any audit is a batch file pulled live, not a document set sent afterwards.** A supplier with a working record system can retrieve a specific batch's record, identifiers, results and release decision during the call; one who promises to send it later has told you where the documentation layer ends. We read procedures as evidence of a system, not as the system itself.
+
+**A clean audit is a statement about the days examined.** It does not predict the next batch, so schedule requalification by risk and trigger an early review on a new site, a new raw-material source or a specification change.
 
 ## Frequently Asked Questions
 
@@ -99,3 +105,8 @@ No. An audit verifies that controls exist and operate; independent testing verif
 A supplier audit is a verification exercise with a simple structure: review the documents, question the practice, verify the physical reality, and close the gaps with evidence. The supplier that performs well under audit is usually the supplier that performs well under order — and the audit trail you build is what makes future quality decisions defensible.
 
 For the records an audit must be able to retrieve, see [peptide batch traceability](/knowledge-base/peptide-batch-traceability/).
+
+## References
+
+- [ICH Q7: GMP Guide for Active Pharmaceutical Ingredients](https://database.ich.org/sites/default/files/Q7_Guideline.pdf) — the API manufacturing practice an audit is measured against.
+- [ICH Q9(R1): Quality Risk Management](https://database.ich.org/sites/default/files/Q9_Guideline.pdf) — the quality risk management principles referenced for audit scope.

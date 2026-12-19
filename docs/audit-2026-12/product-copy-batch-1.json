@@ -1,0 +1,254 @@
+{
+  "retatrutide": {
+    "notFor": "Not the right item if your experiment needs a single receptor axis isolated: a GLP-1-only peptide, or a dual GIP/GLP-1 tool such as tirzepatide, gives a cleaner baseline. It is also a poor fit if your assay is sensitive to lipid conjugation or albumin binding, because the fatty-acid component is part of the molecule. Confirm you can work with a peptide whose sequence is not printed here.",
+    "detail": [
+      "Retatrutide is built to engage three receptors at once, so anything that changes the backbone or the fatty-acid conjugation changes the pharmacology, not just the yield. At 4,731.4 Da the molecule is large for an incretin analogue and carries the acyl chain described on this page, which makes it strongly hydrophobic: expect late elution, a steep gradient, and mass spectra with several charge states. Truncation products and deamidation at amide side chains are the impurities to look for, because both can shift the GLP-1, GIP and glucagon balance rather than simply lowering the main peak.",
+      "Area-percent purity of 99.2% by RP-HPLC tells you the main peak's share of the peptide signal; it does not tell you how much peptide is in the vial. For a lipidated sequence the remaining mass is water, counter-ion and residual solvent, so calculate stock concentrations from the reported peptide content, not the nominal fill. Read four fields on the batch COA: the observed mass against 4,731.4 Da, the purity method with column and gradient, the content assay, and the impurity profile. A single purity number without a method cannot be compared across lots. Supplied for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why is no sequence shown for retatrutide?",
+        "a": "The catalog page identifies this molecule by CAS 2381089-83-2 and mass 4,731.4 Da rather than a one-letter string. Because activity depends on both the backbone and the fatty-acid conjugation, identity is confirmed by the observed mass on the batch COA; do not infer sequence from mass alone."
+      },
+      {
+        "q": "Which impurity matters most in a triple agonist?",
+        "a": "Truncated sequences and deamidated species, because either can change how the peptide balances GLP-1, GIP and glucagon signaling. That shows up as a shifted concentration-response rather than a failed assay, so ask for the impurity profile and chromatogram, not only the main-peak percentage."
+      },
+      {
+        "q": "Can retatrutide be compared with tirzepatide directly?",
+        "a": "It is a reasonable pairing: tirzepatide covers GIP and GLP-1, retatrutide adds the glucagon axis. Keep the comparison fair by matching assay conditions, weighing from each lot's peptide content, and noting that the two differ in acylation, which affects solubility and retention."
+      }
+    ]
+  },
+  "tirzepatide": {
+    "notFor": "Not the right item if you need GLP-1 activity without GIP engagement: the dual profile is intrinsic, and a single-receptor peptide is the cleaner control. Skip it if albumin in your buffer or model system will confound the readout, because the C20 fatty-diacid associates with albumin by design. Also confirm you can work with a lipidated peptide whose full sequence is not printed on this page.",
+    "detail": [
+      "Tirzepatide is a GIP-scaffold peptide with engineered GLP-1 activity and a C20 fatty-diacid attached, which is why its 4,813.5 Da mass sits well above a bare incretin sequence. The lipid changes everything chromatographic: strong retention, a gradient that reaches high organic, and mass spectra with multiple charge states. Three impurity classes matter. Oxidation of methionine and tryptophan adds 16 Da per oxygen; incomplete deprotection leaves protecting-group adducts; backbone isomerization produces species with identical mass that co-elute. None is visible in a single undifferentiated peak percentage.",
+      "The 99.2% figure is area-percent by RP-HPLC, measured at a stated wavelength against peptide-related peaks; it says nothing about the peptide fraction of the powder. For a lipidated peptide the balance is water, TFA and residual solvent, so weigh from peptide content. On the batch COA check the observed mass against 4,813.5 Da, the gradient and column behind the purity value, and whether the impurity profile lists individual oxidized and adduct species rather than a single total. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "What does the C20 fatty-diacid change in an assay?",
+        "a": "It promotes albumin association, which is the design intent, and that lowers free peptide in albumin-containing media. If your buffer includes albumin or serum, report the concentration and count it as an assay variable; without albumin the same lot behaves differently."
+      },
+      {
+        "q": "Which residues oxidize most readily?",
+        "a": "Methionine and tryptophan, both named in this product description. Sulfoxides add 16 Da and can co-elute with the main peak on routine gradients. Store dry and light-protected at -20 degrees C, and check the COA impurity profile for oxidized species."
+      },
+      {
+        "q": "Why does batch-to-batch purity comparison need the method?",
+        "a": "Because retention of a lipidated peptide depends heavily on gradient slope and organic modifier; a 99.2% value from two different methods is not the same number. Compare chromatograms run under identical conditions, or ask for the method parameters with each lot."
+      }
+    ]
+  },
+  "tesamorelin": {
+    "notFor": "Not the right item if you need unmodified GRF(1-44) as your stability control, or the short GHRH(1-29) fragment that sermorelin represents: both are different molecules. Skip it if your assay cannot tolerate the N-terminal trans-3-hexenoyl group, which is the modification that stabilizes this peptide. If you need the exact sequence and modification confirmed in writing, ask before ordering.",
+    "detail": [
+      "Tesamorelin is GRF(1-44) carrying a trans-3-hexenoyl group on its N-terminus, which is what distinguishes it from native growth hormone-releasing factor and why it resists rapid enzymatic degradation. At 5,135.9 Da it is a 44-residue chain, so the impurity risk is cumulative: single-residue deletions from incomplete coupling, methionine oxidation adding 16 Da, and N-terminal truncation that removes the very modification you are studying. The last is the dangerous one, because a truncated peptide can still read as GRF-like on a UV chromatogram. LC-MS identity confirmation is not optional here.",
+      "Purity of 99.2% is area-percent on RP-HPLC; peptide content is a separate measurement, and for a 44-mer the two can diverge through water and counter-ion mass. This product is described with residual-solvent and water-content testing on every batch, so those values should be on the COA alongside the mass. Check four things against the lot: observed mass near 5,135.9 Da, the chromatographic method, water content, and the content basis used for the fill. That is what makes weighing reproducible across lots. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "How does tesamorelin differ from sermorelin?",
+        "a": "Tesamorelin is GRF(1-44) with an N-terminal trans-3-hexenoyl modification and a mass of 5,135.9 Da; sermorelin is the shorter GHRH(1-29) fragment at 3,357.9 Da. Different lengths and different termini mean the two are not interchangeable as reference agonists."
+      },
+      {
+        "q": "Why is the N-terminal modification chemically significant?",
+        "a": "It blocks the exposed N-terminus and, per this product description, slows enzymatic degradation; native GRF is degraded quickly. If you compare stability, compare the modified and native forms in the same matrix and report the assay conditions, not just a half-life."
+      },
+      {
+        "q": "Can N-terminal truncation be seen on HPLC?",
+        "a": "Not reliably. A sequence missing its first residue or two can elute close to the intact peptide, and the change in mass is small relative to 5,135.9 Da. That is why the COA LC-MS result and impurity profile matter more than the main-peak percentage alone."
+      }
+    ]
+  },
+  "tb-500": {
+    "notFor": "Not the right item if you need full-length thymosin beta-4 rather than its actin-binding region: this is the 16-residue fragment LKKTETQEKQAGDAGE, not the intact protein. It is a poor fit if your readout is sensitive to counter-ion choice, because this short, highly charged sequence carries variable trifluoroacetate and salt content. Choose the full protein if that is your comparison.",
+    "detail": [
+      "TB-500 is the 16-residue actin-binding region of thymosin beta-4, LKKTETQEKQAGDAGE. Count the composition and its behavior follows: three lysines, three glutamates and an aspartate give it a net negative charge at neutral pH, which keeps it soluble but makes it sensitive to counter-ion content; two glutamines are the deamidation sites to watch, each adding about one dalton; and there is no methionine, cysteine or tryptophan, so oxidation is not the degradation route here. Deletion peptides from incomplete coupling are the remaining concern.",
+      "Purity is reported at 99.3% by RP-HPLC, and for a short highly charged sequence that number sits beside two others that matter as much: peptide content and trifluoroacetate. TFA is the counter-ion left from the chromatographic purification and can occupy a meaningful fraction of the powder mass when the peptide itself is small. Weigh from the content value, and read the COA for three items: the LC-MS mass confirmation, the TFA quantification, and the water content. Salt-form variability is the usual cause of unexplained solubility differences. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Is TB-500 the same as thymosin beta-4?",
+        "a": "It is a 16-residue fragment corresponding to the actin-binding region of thymosin beta-4, sequence LKKTETQEKQAGDAGE, not the full protein. If your assay needs the intact protein, this is the wrong catalogue item; if you need the actin-sequestering motif, the fragment is the simpler tool."
+      },
+      {
+        "q": "Which impurities should the COA show for this sequence?",
+        "a": "Deletion peptides from incomplete coupling, deamidated forms at the two glutamine positions, and the trifluoroacetate content. With no methionine, cysteine or tryptophan in the sequence, oxidized species are not the expected impurity class here."
+      },
+      {
+        "q": "Why does TFA content matter more for this peptide?",
+        "a": "Because the chain is only 16 residues and highly charged, the counter-ion is a larger share of the weighed powder than it would be for a long peptide. Two lots at the same nominal mass can deliver different peptide amounts if TFA and water differ."
+      }
+    ]
+  },
+  "ss-31-elamipretide": {
+    "notFor": "Not the right item if you need an all-L tetrapeptide as your stereochemical control, or a C-terminal free acid: this molecule is D-Arg-Dmt-Lys-Phe-NH2, with one D-residue and a terminal amide. Skip it if your assay cannot tolerate dimethylated tyrosine, or if you need a sequence that standard proteases will cleave.",
+    "detail": [
+      "SS-31, or elamipretide, is a tetrapeptide, D-Arg-Dmt-Lys-Phe-NH2, with a mass of 639.8 Da, and most of its analytical difficulty comes from features a mass spec cannot referee. The D-arginine is one: its L-epimer has the same mass and nearly the same retention on an achiral column. The C-terminal amide is another: the free acid differs by about one dalton. Dimethyltyrosine adds an oxidation-sensitive aromatic ring, and residual coupling reagents can persist through lyophilization. The description's emphasis on impurity profiling follows directly from this.",
+      "At 99.8% HPLC purity the main peak is clean, but purity is area-percent among peptide species; it cannot report an enantiomer that the column does not resolve. Ask what the batch documentation says about diastereomers and about the amidation state, not only the percentage. For a tetrapeptide, peptide content is especially worth reading: with a 639.8 Da molecule, counter-ion and water are a large share of the powder, and weighing from nominal mass overstates peptide by a wide margin. Supplied lyophilized, light-protected, for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why is Dmt used in SS-31?",
+        "a": "Dmt, dimethyltyrosine, is the residue the product description credits with antioxidant character and membrane affinity. It also makes the peptide sensitive to oxidation, which is why the impurity profile matters; it is not a replaceable synonym for tyrosine."
+      },
+      {
+        "q": "Can RP-HPLC separate SS-31 diastereomers?",
+        "a": "Not on a standard achiral column: swapping D-arginine for L-arginine leaves mass unchanged and retention almost unchanged. The main-peak percentage therefore says little about stereochemistry. Ask specifically what diastereomer data accompanies the batch."
+      },
+      {
+        "q": "Is the C-terminal amide part of the specification?",
+        "a": "Yes. This product is the amidated peptide, and the free-acid form differs by about one dalton, which is close enough to co-elute. If your assay compares against a free-acid reference, confirm which form each lot represents."
+      }
+    ]
+  },
+  "sermorelin-acetate": {
+    "notFor": "Not the right item if you need the full 44-residue GHRH sequence or its stabilized analogue tesamorelin: sermorelin is the first 29 residues only. Check the salt form as well: this is the acetate salt, and if your protocol specifies a different counter-ion, say so before ordering. And if you need residues beyond 29 for receptor work, this is not the molecule.",
+    "detail": [
+      "Sermorelin is GHRH(1-29), sequence YADAIFTNSYRKVLGQLSARKLLQDIMSR, at 3,357.9 Da, the shortest GHRH fragment that still activates the pituitary receptor. The chain has a single methionine, at position 27; its sulfoxide adds 16 Da and is the first oxidized species to look for. Amide side chains are the second: Asn at position 8 and Gln at 16 and 24 can deamidate, each adding about one dalton. With three arginines and two lysines the peptide is basic and water-soluble, so the lot's counter-ion and water content deserve a look on the COA.",
+      "The 99.3% purity value is area-percent by RP-HPLC; it is not a peptide-content figure. Sermorelin is supplied as the acetate salt, and acetate plus water make up the difference between fill mass and peptide mass; the product description notes that content normalization exists precisely so reported concentrations reflect active peptide. On the COA, match the observed mass to 3,357.9 Da, read the content value, and check the water and counter-ion entries. Then weigh from content. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "How is sermorelin related to tesamorelin?",
+        "a": "Sermorelin is GHRH(1-29) at 3,357.9 Da; tesamorelin is GRF(1-44) carrying an N-terminal trans-3-hexenoyl group at 5,135.9 Da. They share a receptor and a partial sequence but differ in length, mass and terminal modification, so they are not interchangeable."
+      },
+      {
+        "q": "Which residue in sermorelin is prone to oxidation?",
+        "a": "Methionine at position 27, the only methionine in the 29-residue chain. Its sulfoxide adds 16 Da. The description warns that impurities can be chromatographically inconspicuous, so check the LC-MS data and impurity profile rather than assuming a clean main peak covers it."
+      },
+      {
+        "q": "Why is peptide content reported for sermorelin?",
+        "a": "Because the material is an acetate salt and takes up water; the weighed powder is not all peptide. If you calculate molarity from the fill mass alone, the result runs high. The content value lets you convert mass to peptide, and it should be stated on the batch COA."
+      }
+    ]
+  },
+  "selank": {
+    "notFor": "Not the right item if you want the parent tuftsin tetrapeptide rather than this extended seven-residue chain: Thr-Lys-Pro-Arg-Pro-Gly-Pro is not tuftsin. Skip it if your protocol is sensitive to terminal modifications, because the sequence shown carries none; confirm termini in writing if that matters. And if you need a peptide with stable secondary structure, three prolines make this one flexible.",
+    "detail": [
+      "Selank is seven residues, Thr-Lys-Pro-Arg-Pro-Gly-Pro, 751.9 Da, and three of the seven are proline. Proline's secondary amine couples more slowly than a primary one, so incomplete coupling produces deletion peptides that differ by a single residue. The Thr-Pro bond at the N-terminus is the other classic liability: it can close into a diketopiperazine during synthesis. Proline also populates cis and trans conformers, which is why proline-rich peptides sometimes give broader or split peaks and why a single sharp peak is not the only thing to check.",
+      "The 99.8% purity figure is area-percent by RP-HPLC; for a 751.9 Da heptapeptide the peptide fraction of the powder can be considerably lower once water and trifluoroacetate are counted. Read the content value before weighing. On the batch documentation, look for the LC-MS mass confirmation, the impurity profile that would show deletion and diketopiperazine species, and the water and counter-ion entries. The description refers to full batch documentation rather than a single number, which is the right standard for a proline-rich sequence. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "What is the relationship between selank and tuftsin?",
+        "a": "Tuftsin is the tetrapeptide Thr-Lys-Pro-Arg; selank extends it with Pro-Gly-Pro, a modification the description credits with improved metabolic stability. They are related but distinct reagents, so pick by sequence rather than by class."
+      },
+      {
+        "q": "Why do prolines make selank harder to synthesize?",
+        "a": "Proline is a secondary amine, so coupling is slower and incomplete coupling gives deletion peptides. The N-terminal Thr-Pro segment can also form a diketopiperazine. Both are sequence-specific impurities to ask about in the batch documentation."
+      },
+      {
+        "q": "Is 99.8% purity enough to know what I am weighing?",
+        "a": "No. Area-percent purity describes the peptide species; it does not account for water or trifluoroacetate, which are a meaningful fraction of the powder mass of a 751.9 Da peptide. Use the peptide content value to convert mass to peptide."
+      }
+    ]
+  },
+  "pt-141": {
+    "notFor": "Not the right item if you need a linear alpha-MSH sequence or an open-ring analogue: the lactam bridge is the defining feature, and opening it changes the receptor profile. It is also unsuitable if you need a free C-terminus or an unacetylated N-terminus, since this scaffold is Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2. And if you need a peptide free of D-residues, look elsewhere.",
+    "detail": [
+      "PT-141, bremelanotide, is a cyclic heptapeptide, Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2 at 1,025.2 Da. The ring is a lactam between the aspartate side chain and the lysine epsilon-amine, and the N-terminus is acetylated. Three impurities sit close enough to the parent to be missed: the open-ring hydrolysis product, about 18 Da heavier; the free acid if C-terminal amidation is incomplete, about 1 Da heavier; and unacetylated peptide, about 42 Da lighter. Epimerization at histidine or phenylalanine changes no mass at all.",
+      "Purity is 99.3% by RP-HPLC. Because the impurities above differ by small mass increments and can co-elute on a standard gradient, the chromatogram alone cannot establish identity; the LC-MS result should show the observed mass against 1,025.2 Da. Also read the peptide content, since a cyclic peptide supplied as its salt carries water and trifluoroacetate. For assay work, confirm the lot reports both mass and impurity profile, and regard an HPLC percentage without those two as incomplete. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why is PT-141 cyclic?",
+        "a": "The lactam bridge constrains the backbone, which the description links to aminopeptidase resistance and MC4R interaction. An open-ring peptide is a different molecule: it is about 18 Da heavier and does not reproduce those properties."
+      },
+      {
+        "q": "Does PT-141 have a free carboxyl group?",
+        "a": "No. The aspartate side chain is tied up in the lactam ring, the C-terminus is amidated and the N-terminus is acetylated. If your assay assumes a free acid, the mass would differ by about one dalton and the charge profile would change."
+      },
+      {
+        "q": "Which stereochemical risk matters most?",
+        "a": "Epimerization at histidine or D-phenylalanine: the L to D swap leaves the mass identical, so mass spectrometry cannot flag it. Ask what the batch documentation shows for stereochemistry rather than relying on the 99.3% HPLC figure."
+      }
+    ]
+  },
+  "nad-plus": {
+    "notFor": "Not the right item if your assay calls for the reduced form (NADH) or the phosphorylated coenzymes NADP+/NADPH: this is oxidized NAD+ and the three are not interchangeable. It is also not a peptide, so peptide-content conventions do not apply; water content does. Skip it if you cannot keep the solid dry while weighing, because it is hygroscopic.",
+    "detail": [
+      "NAD+ is not a peptide. It is a dinucleotide: nicotinamide and adenine linked by two ribose-phosphate bridges, 663.4 Da, CAS 53-84-9, and that structure explains its quality profile. It is hygroscopic, so water content is a specification rather than a footnote; the product description notes lyophilization and Karl Fischer analysis, which is the right pair for a molecule that absorbs moisture. It also hydrolyzes slowly into nicotinamide and ADP-ribose, so purity and water have to be read together rather than separately.",
+      "The 99.5% figure is chromatographic purity of the dinucleotide, and the mass-basis question differs from a peptide one. In a hygroscopic solid, a lot at 99.5% area-percent with several percent water delivers less NAD+ per milligram than a drier lot. Read the Karl Fischer water value on the COA, check the observed mass against 663.4 Da, and look at impurity peaks for hydrolysis products. Store sealed, desiccated and protected from light at -20 degrees C, and limit air exposure while weighing. Supplied for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Is NAD+ a peptide?",
+        "a": "No. It is a dinucleotide coenzyme built from nicotinamide, adenine and two ribose-phosphate units, CAS 53-84-9, 663.4 Da. That is why its quality discussion centers on water content and hydrolysis instead of amino-acid analysis or peptide content."
+      },
+      {
+        "q": "Why is water content so prominent for NAD+?",
+        "a": "Because the solid is hygroscopic. Water enters the weighed mass and dilutes the molarity you calculate; a lot with several percent water is not the same reagent as a dry one. Karl Fischer analysis is the measurement to look for on the COA."
+      },
+      {
+        "q": "What degrades NAD+ on storage?",
+        "a": "Hydrolysis to nicotinamide and ADP-ribose, and moisture accelerates it. The description flags both. Store at -20 degrees C in a sealed, desiccated, light-protected container, and check for hydrolysis peaks in the chromatogram rather than only the main-peak percentage."
+      }
+    ]
+  },
+  "melanotan-2-acetate": {
+    "notFor": "Not the right item if your experiment needs a subtype-selective melanocortin agonist: the description gives this scaffold affinity across several receptor subtypes. Skip it if you need a different salt form or terminal state, because this is the acetate salt of the C-terminally amidated, N-acetylated cyclic peptide. And if your assay cannot tolerate acetate as the counter-ion, confirm the acetate value first.",
+    "detail": [
+      "Melanotan 2 acetate is the cyclic heptapeptide Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2 at 1,024.2 Da, supplied as the acetate salt. The macrocyclic lactam is the source of most synthesis risk: incomplete cyclization leaves an open-ring species about 18 Da heavier, epimerization at the D-Phe position leaves mass unchanged, and oligomeric by-products appear at roughly twice the mass. Incomplete N-terminal acetylation shifts the mass by about 42 Da. Several of these co-elute with the parent on routine gradients.",
+      "Purity is 99.5% by RP-HPLC, and the description pairs that with counter-ion quantification so acetate content is reported, not assumed. That matters for a salt-form product: the weighed powder includes acetate and water, so molarity calculated from fill mass runs high. On the COA, check the observed mass against 1,024.2 Da, the acetate value, the water content and whether the impurity list names epimeric and oligomeric species. Store dry and light-protected at -20 degrees C. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why does the acetate salt matter analytically?",
+        "a": "Because acetate is part of the weighed mass and the description reports it by counter-ion quantification. If acetate and water vary between lots, the same nominal fill yields different peptide amounts. Read the acetate value alongside peptide content before weighing."
+      },
+      {
+        "q": "What are the oligomeric by-products?",
+        "a": "Species formed when the cyclic monomer reacts with another chain, giving masses near double the parent. They sit outside the main-peak window and can be missed by a short HPLC run. Ask for LC-MS data covering the higher-mass region."
+      },
+      {
+        "q": "Can HPLC detect an epimer at the D-Phe position?",
+        "a": "Not reliably on an achiral column; a D to L swap leaves the mass identical and the retention nearly so. That is why the 99.5% figure does not settle stereochemistry, and why the batch documentation's impurity profile matters separately."
+      }
+    ]
+  },
+  "mots-c": {
+    "notFor": "Not the right item if you are studying a different mitochondrial-derived peptide: humanin and MOTS-c are separate sequences with different reported signaling roles and cannot be swapped. Skip it if your documentation requires a CAS registry number, because this page lists CAS as N/A. And if your readout is sensitive to oxidized peptide, the methionine and tryptophan content deserves attention.",
+    "detail": [
+      "MOTS-c is a 16-residue mitochondrial-derived peptide, MRWQEMGYIFYPRKLR, listed at 99.4% purity with no CAS number on this page. Its sequence carries two methionines and a tryptophan, which is the whole stability story: each methionine sulfoxide adds 16 Da, tryptophan oxidation adds 16 or 32 Da, and the product description notes that oxidized forms can lose activity while routine HPLC may not resolve them. With no CAS identifier, identity rests on sequence and mass confirmation, so the LC-MS result on the COA is the primary document.",
+      "Purity of 99.4% is area-percent by RP-HPLC; for a 16-residue peptide the peptide fraction of the powder is lower once water and counter-ion are counted, so weigh from content. Read three things together on the batch COA: the observed mass, the impurity profile for oxidized species, and the water content. The description also mentions inert-atmosphere handling and stability-oriented lyophilization, which is consistent with an oxidation-prone sequence. Store at -20 degrees C sealed, dry, protected from light and oxygen. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why is no CAS number listed for MOTS-c?",
+        "a": "This page lists CAS as N/A, so procurement and identity should rest on the sequence MRWQEMGYIFYPRKLR and the batch mass confirmation. Do not substitute a CAS number from another supplier's listing without verifying it refers to the same 16-residue peptide."
+      },
+      {
+        "q": "Which oxidation products should I look for?",
+        "a": "Methionine sulfoxide, plus 16 Da on either of the two methionines, and tryptophan oxidation products at plus 16 or 32 Da. The description notes these can be hard to see on routine HPLC, so an LC-MS impurity scan is more informative than the main-peak percentage."
+      },
+      {
+        "q": "How is MOTS-c different from other mitochondrial-derived peptides?",
+        "a": "MOTS-c is a 16-residue peptide encoded within the mitochondrial 12S ribosomal RNA region and studied through AMPK and nutrient-sensing pathways, per the description. Humanin and similar peptides are different sequences; select by sequence, not by class."
+      }
+    ]
+  },
+  "ipamorelin": {
+    "notFor": "Not the right item if you need the natural ghrelin peptide rather than a synthetic secretagogue: they act at the same receptor but are not the same reagent. Skip it if your assay is sensitive to D-amino acid substitutions or requires a free C-terminus, because this pentapeptide carries D-2-Nal, D-Phe and a terminal amide. And if you need a broader secretagogue profile, say what you are comparing.",
+    "detail": [
+      "Ipamorelin is a pentapeptide, Aib-His-D-2-Nal-D-Phe-Lys-NH2, at 711.9 Da. Two features dominate its quality: chirality and amidation. D-2-Nal and D-Phe are non-natural residues whose L-epimers have identical mass and near-identical retention on an achiral column, so the chiral analysis named in the description is the control that matters. The C-terminal amide is the other: the free acid differs by about one dalton. Aib, alpha-aminoisobutyric acid, is achiral and adds steric bulk, which is where the proteolytic resistance comes from.",
+      "The 99.8% purity figure is area-percent by RP-HPLC; on a five-residue peptide, counter-ion and water occupy a large share of the weighed powder, so peptide content is the number to weigh from. The description pairs chiral analysis with LC-MS and content determination, which is the appropriate combination for a sequence with two D-residues. On the batch COA, confirm the observed mass against 711.9 Da, look for the chiral result, and read the water and TFA entries. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why is a chiral analysis needed for ipamorelin?",
+        "a": "Because the sequence contains D-2-Nal and D-Phe. An L/D epimer has the same mass and almost the same retention, so neither MS nor achiral HPLC catches it. The description lists chiral analysis as part of batch verification for this reason."
+      },
+      {
+        "q": "What is Aib and why is it in the sequence?",
+        "a": "Aib is alpha-aminoisobutyric acid, an achiral, non-proteinogenic residue. It is what gives ipamorelin its proteolytic resistance in the description. It is not a typo or an alanine substitution, and it contributes to the 711.9 Da mass."
+      },
+      {
+        "q": "Why does peptide content matter more for a pentapeptide?",
+        "a": "At 711.9 Da the peptide is small relative to its counter-ion and water load, so a nominal fill mass can overstate peptide by a meaningful margin. Convert with the COA content value before preparing stock solutions."
+      }
+    ]
+  }
+}

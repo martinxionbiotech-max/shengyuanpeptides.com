@@ -20,12 +20,24 @@ const jsonLd = {
   email: site.email,
   address: { '@type': 'PostalAddress', addressRegion: 'Shandong', addressCountry: 'CN' },
   foundingDate: '2003',
+  logo: {
+    '@type': 'ImageObject',
+    url: 'https://shengyuanpeptides.com/images/logo-512.png',
+    width: 512,
+    height: 512,
+  },
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'sales',
+    email: site.email,
+    availableLanguage: ['en', 'zh'],
+  },
 };
 ---
 
 <BaseLayout
   title="Custom Peptide Synthesis & OEM | Shengyuan Peptide"
-  description="Quality-managed custom peptide synthesis with ≥99% HPLC purity, OEM private label services, batch COA verification, and global logistics. Shandong Shengyuan Peptide Technology Co., Ltd. — serving 500+ research institutions since 2003."
+  description="Custom peptide synthesis and OEM peptide manufacturing from Shandong Shengyuan Peptide: ≥99% HPLC purity, batch-specific COA, global shipping."
   jsonLd={jsonLd}
 >
   <!-- Hero -->
@@ -115,6 +127,26 @@ const jsonLd = {
         ))}
       </div>
       <p><a class="btn btn-ghost" href="/products/">View Full Catalog →</a></p>
+    </section>
+
+    <!-- Research categories -->
+    <section>
+      <div class="section-head">
+        <h2>Research Categories</h2>
+        <p>Category guides that map the readouts, specification fields and COA questions before you order.</p>
+      </div>
+      <div class="grid">
+        <a class="card" href="/gh-axis-peptides/">
+          <span class="badge">Category guide</span>
+          <strong class="card-title">GH Axis Peptides</strong>
+          <span class="meta">GHRH analogues, ghrelin-receptor agonists and growth-hormone secretagogue research — with the specification fields to agree before ordering.</span>
+        </a>
+        <a class="card" href="/healing-and-recovery/">
+          <span class="badge">Category guide</span>
+          <strong class="card-title">Healing &amp; Recovery Peptides</strong>
+          <span class="meta">BPC-157, TB-500, KPV, GHK-Cu and fixed-ratio blends — readouts, analytical risk and batch documentation for tissue-repair research.</span>
+        </a>
+      </div>
     </section>
 
     <!-- COA verification teaser -->

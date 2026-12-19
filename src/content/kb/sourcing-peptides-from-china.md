@@ -177,6 +177,12 @@ The timeline below is illustrative. Response speed varies, and analytical work o
 
 Do not compress the sequence by skipping the early steps. They are the cheapest and they determine whether the later spend is worthwhile.
 
+## Our position
+
+**The location is not the risk factor; the distance is.** A website, a quotation and a PDF certificate cost little to produce and cannot be checked on the way to lunch. We treat a supplier that names its site, licence and release function, and answers a batch question in minutes, as safer than a domestic one that cannot.
+
+**Ask for a redacted batch record rather than a document set — unless the order is a non-critical research reagent, where a certificate and a retained sample may be proportionate.** What remains after redaction — batch number, dates, in-process checks, results, release signature — shows whether a batch file exists.
+
 ## Frequently Asked Questions
 
 **Is it legal to buy research peptides from China?**

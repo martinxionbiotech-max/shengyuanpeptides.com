@@ -9,10 +9,40 @@
     "image": "p-retatrutide.webp",
     "summary": "Triple-agonist research peptide targeting GLP-1, GIP, and glucagon receptors, used to study integrated metabolic signaling and energy balance regulation.",
     "description": "Retatrutide is a synthetic multi-receptor agonist peptide engineered to engage the glucagon-like peptide-1 (GLP-1), glucose-dependent insulinotropic polypeptide (GIP), and glucagon receptors simultaneously. Its design places it in the incretin-mimetic structural class, with a backbone and fatty-acid conjugation pattern suited to prolonged receptor interaction in experimental systems. Because it activates three signaling axes at once, it is of interest for research into how combined incretin and glucagon signaling coordinates energy intake, glucose handling, lipid oxidation, and body-composition outcomes in preclinical models. Investigators use it to map receptor crosstalk, downstream cAMP pathways, and tissue-specific responses across pancreas, liver, and adipose tissue. Purity is critical here: trace truncation or deamidation products can shift receptor selectivity and confound dose-response data, so Shandong Shengyuan verifies each batch by RP-HPLC, LC-MS identity confirmation, and peptide-content assay before release. All material is supplied lyophilized for research use only and is not intended for human or veterinary applications.",
-    "applications": ["GLP-1, GIP, and glucagon receptor pharmacology", "Energy expenditure and body-composition models", "Nutrient-stimulated hormone secretion studies", "Incretin signaling crosstalk assays", "Preclinical metabolic disease research"],
+    "applications": [
+      "GLP-1, GIP, and glucagon receptor pharmacology",
+      "Energy expenditure and body-composition models",
+      "Nutrient-stimulated hormone secretion studies",
+      "Incretin signaling crosstalk assays",
+      "Preclinical metabolic disease research"
+    ],
     "sequence": null,
-    "storage": "Store the lyophilized powder at -20\u00b0C in a dry, light-protected container; allow it to reach room temperature before opening to prevent condensation.",
-    "keywords": ["retatrutide peptide", "triple incretin agonist", "GLP-1 GIP glucagon peptide", "retatrutide research grade"]
+    "storage": "Store the lyophilized powder at -20°C in a dry, light-protected container; allow it to reach room temperature before opening to prevent condensation.",
+    "keywords": [
+      "retatrutide peptide",
+      "triple incretin agonist",
+      "GLP-1 GIP glucagon peptide",
+      "retatrutide research grade"
+    ],
+    "notFor": "Not the right item if your experiment needs a single receptor axis isolated: a GLP-1-only peptide, or a dual GIP/GLP-1 tool such as tirzepatide, gives a cleaner baseline. It is also a poor fit if your assay is sensitive to lipid conjugation or albumin binding, because the fatty-acid component is part of the molecule. Confirm you can work with a peptide whose sequence is not printed here.",
+    "detail": [
+      "Retatrutide is built to engage three receptors at once, so anything that changes the backbone or the fatty-acid conjugation changes the pharmacology, not just the yield. At 4,731.4 Da the molecule is large for an incretin analogue and carries the acyl chain described on this page, which makes it strongly hydrophobic: expect late elution, a steep gradient, and mass spectra with several charge states. Truncation products and deamidation at amide side chains are the impurities to look for, because both can shift the GLP-1, GIP and glucagon balance rather than simply lowering the main peak.",
+      "Area-percent purity of 99.2% by RP-HPLC tells you the main peak's share of the peptide signal; it does not tell you how much peptide is in the vial. For a lipidated sequence the remaining mass is water, counter-ion and residual solvent, so calculate stock concentrations from the reported peptide content, not the nominal fill. Read four fields on the batch COA: the observed mass against 4,731.4 Da, the purity method with column and gradient, the content assay, and the impurity profile. A single purity number without a method cannot be compared across lots. Supplied for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why is no sequence shown for retatrutide?",
+        "a": "The catalog page identifies this molecule by CAS 2381089-83-2 and mass 4,731.4 Da rather than a one-letter string. Because activity depends on both the backbone and the fatty-acid conjugation, identity is confirmed by the observed mass on the batch COA; do not infer sequence from mass alone."
+      },
+      {
+        "q": "Which impurity matters most in a triple agonist?",
+        "a": "Truncated sequences and deamidated species, because either can change how the peptide balances GLP-1, GIP and glucagon signaling. That shows up as a shifted concentration-response rather than a failed assay, so ask for the impurity profile and chromatogram, not only the main-peak percentage."
+      },
+      {
+        "q": "Can retatrutide be compared with tirzepatide directly?",
+        "a": "It is a reasonable pairing: tirzepatide covers GIP and GLP-1, retatrutide adds the glucagon axis. Keep the comparison fair by matching assay conditions, weighing from each lot's peptide content, and noting that the two differ in acylation, which affects solubility and retention."
+      }
+    ]
   },
   {
     "slug": "tirzepatide",
@@ -24,10 +54,40 @@
     "image": "p-tirzepatide.webp",
     "summary": "Dual GIP and GLP-1 receptor agonist peptide for studying incretin synergy, nutrient metabolism, and body-weight regulation in laboratory models.",
     "description": "Tirzepatide is a synthetic dual-agonist peptide derived from a GIP scaffold with engineered GLP-1 receptor activity, carrying a C20 fatty-diacid moiety for albumin association in experimental settings. This hybrid design makes it a useful tool for dissecting how simultaneous GIPR and GLP-1R engagement shapes insulin secretion dynamics, glucagon regulation, gastric-emptying physiology, and energy metabolism. Preclinical researchers employ it to compare single- versus dual-receptor pharmacology, to interrogate downstream signaling in pancreatic beta cells and adipocytes, and to model incretin-based strategies in metabolic disease. Because potency across the two receptors depends on precise sequence fidelity, impurities from incomplete deprotection, oxidation of methionine and tryptophan residues, or backbone isomerization can distort assay readouts. Shandong Shengyuan therefore characterizes every lot by high-resolution LC-MS, reports RP-HPLC purity of at least 99.2%, and provides batch-specific certificates of analysis. Lyophilized product is offered strictly for research use only, not for human or veterinary use.",
-    "applications": ["Dual incretin receptor signaling assays", "Insulin and glucagon secretion studies", "Gastric emptying physiology models", "Adipocyte and hepatocyte metabolism research", "Preclinical obesity and diabetes research"],
+    "applications": [
+      "Dual incretin receptor signaling assays",
+      "Insulin and glucagon secretion studies",
+      "Gastric emptying physiology models",
+      "Adipocyte and hepatocyte metabolism research",
+      "Preclinical obesity and diabetes research"
+    ],
     "sequence": null,
-    "storage": "Keep lyophilized tirzepatide at -20\u00b0C protected from light and humidity, and handle opened vials under dry conditions to preserve integrity.",
-    "keywords": ["tirzepatide peptide", "dual GIP GLP-1 agonist", "tirzepatide for research", "incretin peptide manufacturer"]
+    "storage": "Keep lyophilized tirzepatide at -20°C protected from light and humidity, and handle opened vials under dry conditions to preserve integrity.",
+    "keywords": [
+      "tirzepatide peptide",
+      "dual GIP GLP-1 agonist",
+      "tirzepatide for research",
+      "incretin peptide manufacturer"
+    ],
+    "notFor": "Not the right item if you need GLP-1 activity without GIP engagement: the dual profile is intrinsic, and a single-receptor peptide is the cleaner control. Skip it if albumin in your buffer or model system will confound the readout, because the C20 fatty-diacid associates with albumin by design. Also confirm you can work with a lipidated peptide whose full sequence is not printed on this page.",
+    "detail": [
+      "Tirzepatide is a GIP-scaffold peptide with engineered GLP-1 activity and a C20 fatty-diacid attached, which is why its 4,813.5 Da mass sits well above a bare incretin sequence. The lipid changes everything chromatographic: strong retention, a gradient that reaches high organic, and mass spectra with multiple charge states. Three impurity classes matter. Oxidation of methionine and tryptophan adds 16 Da per oxygen; incomplete deprotection leaves protecting-group adducts; backbone isomerization produces species with identical mass that co-elute. None is visible in a single undifferentiated peak percentage.",
+      "The 99.2% figure is area-percent by RP-HPLC, measured at a stated wavelength against peptide-related peaks; it says nothing about the peptide fraction of the powder. For a lipidated peptide the balance is water, TFA and residual solvent, so weigh from peptide content. On the batch COA check the observed mass against 4,813.5 Da, the gradient and column behind the purity value, and whether the impurity profile lists individual oxidized and adduct species rather than a single total. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "What does the C20 fatty-diacid change in an assay?",
+        "a": "It promotes albumin association, which is the design intent, and that lowers free peptide in albumin-containing media. If your buffer includes albumin or serum, report the concentration and count it as an assay variable; without albumin the same lot behaves differently."
+      },
+      {
+        "q": "Which residues oxidize most readily?",
+        "a": "Methionine and tryptophan, both named in this product description. Sulfoxides add 16 Da and can co-elute with the main peak on routine gradients. Store dry and light-protected at -20 degrees C, and check the COA impurity profile for oxidized species."
+      },
+      {
+        "q": "Why does batch-to-batch purity comparison need the method?",
+        "a": "Because retention of a lipidated peptide depends heavily on gradient slope and organic modifier; a 99.2% value from two different methods is not the same number. Compare chromatograms run under identical conditions, or ask for the method parameters with each lot."
+      }
+    ]
   },
   {
     "slug": "tesamorelin",
@@ -38,11 +98,42 @@
     "category": "GH Axis Peptides",
     "image": "p-tesamorelin.webp",
     "summary": "Growth hormone-releasing factor analogue used to investigate pituitary GH secretion, IGF-1 axis signaling, and related metabolic endpoints in research models.",
-    "description": "Tesamorelin is a synthetic analogue of growth hormone-releasing factor (GRF 1\u201344) distinguished by a trans-3-hexenoyl modification at its N-terminus, which stabilizes the peptide against rapid enzymatic degradation. As a GRF analogue it engages GHRH receptors on pituitary somatotrophs, making it a reference compound for studies of growth hormone (GH) pulsatility, the GH/IGF-1 axis, and downstream hepatic and metabolic signaling. Researchers use it to probe receptor-ligand kinetics, to compare stability profiles of modified versus native GRF sequences, and to model GH-related outcomes such as substrate metabolism and body-composition changes in preclinical systems. Sequence fidelity is especially important because small truncations or oxidation at methionine positions can attenuate receptor activation without obvious chromatographic shifts. Shandong Shengyuan supports such work with orthogonal QC, including RP-HPLC purity of at least 99.2%, LC-MS sequence verification, and residual-solvent and water-content testing on every batch. Supplied lyophilized, for research use only; not for human or veterinary use.",
-    "applications": ["Pituitary GH secretion studies", "GH/IGF-1 axis characterization", "GRF analogue stability comparisons", "Hepatic metabolism research", "Preclinical body-composition studies"],
+    "metaDescription": "Growth hormone-releasing factor analogue used to investigate pituitary GH secretion, IGF-1 axis signaling and metabolic endpoints in research models.",
+    "description": "Tesamorelin is a synthetic analogue of growth hormone-releasing factor (GRF 1–44) distinguished by a trans-3-hexenoyl modification at its N-terminus, which stabilizes the peptide against rapid enzymatic degradation. As a GRF analogue it engages GHRH receptors on pituitary somatotrophs, making it a reference compound for studies of growth hormone (GH) pulsatility, the GH/IGF-1 axis, and downstream hepatic and metabolic signaling. Researchers use it to probe receptor-ligand kinetics, to compare stability profiles of modified versus native GRF sequences, and to model GH-related outcomes such as substrate metabolism and body-composition changes in preclinical systems. Sequence fidelity is especially important because small truncations or oxidation at methionine positions can attenuate receptor activation without obvious chromatographic shifts. Shandong Shengyuan supports such work with orthogonal QC, including RP-HPLC purity of at least 99.2%, LC-MS sequence verification, and residual-solvent and water-content testing on every batch. Supplied lyophilized, for research use only; not for human or veterinary use.",
+    "applications": [
+      "Pituitary GH secretion studies",
+      "GH/IGF-1 axis characterization",
+      "GRF analogue stability comparisons",
+      "Hepatic metabolism research",
+      "Preclinical body-composition studies"
+    ],
     "sequence": null,
-    "storage": "Store lyophilized material at -20\u00b0C in a desiccated, light-protected environment; brief handling at ambient temperature is acceptable.",
-    "keywords": ["tesamorelin peptide", "growth hormone releasing factor analogue", "tesamorelin research grade", "GRF analogue supplier"]
+    "storage": "Store lyophilized material at -20°C in a desiccated, light-protected environment; brief handling at ambient temperature is acceptable.",
+    "keywords": [
+      "tesamorelin peptide",
+      "growth hormone releasing factor analogue",
+      "tesamorelin research grade",
+      "GRF analogue supplier"
+    ],
+    "notFor": "Not the right item if you need unmodified GRF(1-44) as your stability control, or the short GHRH(1-29) fragment that sermorelin represents: both are different molecules. Skip it if your assay cannot tolerate the N-terminal trans-3-hexenoyl group, which is the modification that stabilizes this peptide. If you need the exact sequence and modification confirmed in writing, ask before ordering.",
+    "detail": [
+      "Tesamorelin is GRF(1-44) carrying a trans-3-hexenoyl group on its N-terminus, which is what distinguishes it from native growth hormone-releasing factor and why it resists rapid enzymatic degradation. At 5,135.9 Da it is a 44-residue chain, so the impurity risk is cumulative: single-residue deletions from incomplete coupling, methionine oxidation adding 16 Da, and N-terminal truncation that removes the very modification you are studying. The last is the dangerous one, because a truncated peptide can still read as GRF-like on a UV chromatogram. LC-MS identity confirmation is not optional here.",
+      "Purity of 99.2% is area-percent on RP-HPLC; peptide content is a separate measurement, and for a 44-mer the two can diverge through water and counter-ion mass. This product is described with residual-solvent and water-content testing on every batch, so those values should be on the COA alongside the mass. Check four things against the lot: observed mass near 5,135.9 Da, the chromatographic method, water content, and the content basis used for the fill. That is what makes weighing reproducible across lots. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "How does tesamorelin differ from sermorelin?",
+        "a": "Tesamorelin is GRF(1-44) with an N-terminal trans-3-hexenoyl modification and a mass of 5,135.9 Da; sermorelin is the shorter GHRH(1-29) fragment at 3,357.9 Da. Different lengths and different termini mean the two are not interchangeable as reference agonists."
+      },
+      {
+        "q": "Why is the N-terminal modification chemically significant?",
+        "a": "It blocks the exposed N-terminus and, per this product description, slows enzymatic degradation; native GRF is degraded quickly. If you compare stability, compare the modified and native forms in the same matrix and report the assay conditions, not just a half-life."
+      },
+      {
+        "q": "Can N-terminal truncation be seen on HPLC?",
+        "a": "Not reliably. A sequence missing its first residue or two can elute close to the intact peptide, and the change in mass is small relative to 5,135.9 Da. That is why the COA LC-MS result and impurity profile matter more than the main-peak percentage alone."
+      }
+    ]
   },
   {
     "slug": "tb-500",
@@ -53,11 +144,42 @@
     "category": "Healing & Recovery",
     "image": "p-tb-500.webp",
     "summary": "Synthetic thymosin beta-4 fragment for studying actin dynamics, cell migration, and tissue-repair processes in laboratory research.",
+    "metaDescription": "Synthetic thymosin beta-4 fragment for studying actin dynamics, cell migration and tissue-repair processes in laboratory research; CAS 77591-33-4.",
     "description": "TB-500 is a synthetic peptide corresponding to the actin-binding region of thymosin beta-4, built on the 16-amino-acid sequence LKKTETQEKQAGDAGE. This fragment retains the key actin-sequestering motif of the parent protein, making it a convenient probe for cytoskeletal research. Investigators study it in assays of actin polymerization, endothelial and fibroblast migration, angiogenesis-related cell behavior, and wound-closure models, where actin remodeling is a central readout. Because the peptide is short and rich in charged and polar residues, its biological activity is sensitive to oxidation, aggregation, and salt-form variability; low-purity material may contain deletion peptides that bind actin weakly or produce inconsistent dose-response curves. Shandong Shengyuan mitigates this with strict lyophilization controls, RP-HPLC purity testing to 99.3% or higher, accurate peptide-content and trifluoroacetate quantification, and LC-MS mass confirmation for every production lot. The product is provided as lyophilized powder for research use only and is not for human or veterinary application.",
-    "applications": ["Actin polymerization assays", "Cell migration and wound-closure models", "Angiogenesis research", "Cytoskeletal dynamics studies", "Tissue repair preclinical models"],
+    "applications": [
+      "Actin polymerization assays",
+      "Cell migration and wound-closure models",
+      "Angiogenesis research",
+      "Cytoskeletal dynamics studies",
+      "Tissue repair preclinical models"
+    ],
     "sequence": "LKKTETQEKQAGDAGE",
-    "storage": "Store at -20\u00b0C in a sealed, desiccated container away from light; minimize freeze-thaw cycles of any reconstituted solution.",
-    "keywords": ["TB-500 peptide", "thymosin beta-4 fragment", "TB-500 research grade", "actin-binding peptide"]
+    "storage": "Store at -20°C in a sealed, desiccated container away from light; minimize freeze-thaw cycles of any reconstituted solution.",
+    "keywords": [
+      "TB-500 peptide",
+      "thymosin beta-4 fragment",
+      "TB-500 research grade",
+      "actin-binding peptide"
+    ],
+    "notFor": "Not the right item if you need full-length thymosin beta-4 rather than its actin-binding region: this is the 16-residue fragment LKKTETQEKQAGDAGE, not the intact protein. It is a poor fit if your readout is sensitive to counter-ion choice, because this short, highly charged sequence carries variable trifluoroacetate and salt content. Choose the full protein if that is your comparison.",
+    "detail": [
+      "TB-500 is the 16-residue actin-binding region of thymosin beta-4, LKKTETQEKQAGDAGE. Count the composition and its behavior follows: three lysines, three glutamates and an aspartate give it a net negative charge at neutral pH, which keeps it soluble but makes it sensitive to counter-ion content; two glutamines are the deamidation sites to watch, each adding about one dalton; and there is no methionine, cysteine or tryptophan, so oxidation is not the degradation route here. Deletion peptides from incomplete coupling are the remaining concern.",
+      "Purity is reported at 99.3% by RP-HPLC, and for a short highly charged sequence that number sits beside two others that matter as much: peptide content and trifluoroacetate. TFA is the counter-ion left from the chromatographic purification and can occupy a meaningful fraction of the powder mass when the peptide itself is small. Weigh from the content value, and read the COA for three items: the LC-MS mass confirmation, the TFA quantification, and the water content. Salt-form variability is the usual cause of unexplained solubility differences. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Is TB-500 the same as thymosin beta-4?",
+        "a": "It is a 16-residue fragment corresponding to the actin-binding region of thymosin beta-4, sequence LKKTETQEKQAGDAGE, not the full protein. If your assay needs the intact protein, this is the wrong catalogue item; if you need the actin-sequestering motif, the fragment is the simpler tool."
+      },
+      {
+        "q": "Which impurities should the COA show for this sequence?",
+        "a": "Deletion peptides from incomplete coupling, deamidated forms at the two glutamine positions, and the trifluoroacetate content. With no methionine, cysteine or tryptophan in the sequence, oxidized species are not the expected impurity class here."
+      },
+      {
+        "q": "Why does TFA content matter more for this peptide?",
+        "a": "Because the chain is only 16 residues and highly charged, the counter-ion is a larger share of the weighed powder than it would be for a long peptide. Two lots at the same nominal mass can deliver different peptide amounts if TFA and water differ."
+      }
+    ]
   },
   {
     "slug": "ss-31-elamipretide",
@@ -69,10 +191,40 @@
     "image": "p-ss-31-elamipretide.webp",
     "summary": "Mitochondria-targeted tetrapeptide studied for its interactions with cardiolipin and its effects on mitochondrial bioenergetics and oxidative stress.",
     "description": "SS-31, also known as elamipretide, is a small mitochondria-directed tetrapeptide with the sequence D-Arg-Dmt-Lys-Phe-NH2, in which the dimethyltyrosine (Dmt) residue confers antioxidant character and membrane affinity. Its unusual D-amino-acid composition resists conventional proteolysis and supports selective uptake by mitochondria in cell-based experiments. Researchers employ SS-31 to explore cardiolipin remodeling, electron-transport-chain function, reactive-oxygen-species generation, and mitochondrial morphology under metabolic or ischemic stress conditions. The molecule has become a standard tool in mitochondrial research because it links physical membrane interactions to measurable bioenergetic outcomes. Purity demands are exacting: diastereomeric contamination, incomplete amidation, or residual coupling reagents can alter membrane localization and confound oxygen-consumption measurements. Shandong Shengyuan manufactures SS-31 under documented processes and releases each batch only after RP-HPLC purity of 99.8% or higher, LC-MS identity confirmation, and impurity profiling. Lyophilized product is supplied for research use only; not for human or veterinary use.",
-    "applications": ["Mitochondrial bioenergetics assays", "Cardiolipin interaction studies", "Oxidative stress and ROS research", "Ischemia-reperfusion cell models", "Mitochondrial morphology imaging"],
+    "applications": [
+      "Mitochondrial bioenergetics assays",
+      "Cardiolipin interaction studies",
+      "Oxidative stress and ROS research",
+      "Ischemia-reperfusion cell models",
+      "Mitochondrial morphology imaging"
+    ],
     "sequence": "D-Arg-Dmt-Lys-Phe-NH2",
-    "storage": "Store lyophilized SS-31 at -20\u00b0C, protected from light and moisture; the peptide is stable for extended periods when kept dry.",
-    "keywords": ["SS-31 elamipretide", "mitochondria-targeted peptide", "elamipretide research grade", "cardiolipin peptide"]
+    "storage": "Store lyophilized SS-31 at -20°C, protected from light and moisture; the peptide is stable for extended periods when kept dry.",
+    "keywords": [
+      "SS-31 elamipretide",
+      "mitochondria-targeted peptide",
+      "elamipretide research grade",
+      "cardiolipin peptide"
+    ],
+    "notFor": "Not the right item if you need an all-L tetrapeptide as your stereochemical control, or a C-terminal free acid: this molecule is D-Arg-Dmt-Lys-Phe-NH2, with one D-residue and a terminal amide. Skip it if your assay cannot tolerate dimethylated tyrosine, or if you need a sequence that standard proteases will cleave.",
+    "detail": [
+      "SS-31, or elamipretide, is a tetrapeptide, D-Arg-Dmt-Lys-Phe-NH2, with a mass of 639.8 Da, and most of its analytical difficulty comes from features a mass spec cannot referee. The D-arginine is one: its L-epimer has the same mass and nearly the same retention on an achiral column. The C-terminal amide is another: the free acid differs by about one dalton. Dimethyltyrosine adds an oxidation-sensitive aromatic ring, and residual coupling reagents can persist through lyophilization. The description's emphasis on impurity profiling follows directly from this.",
+      "At 99.8% HPLC purity the main peak is clean, but purity is area-percent among peptide species; it cannot report an enantiomer that the column does not resolve. Ask what the batch documentation says about diastereomers and about the amidation state, not only the percentage. For a tetrapeptide, peptide content is especially worth reading: with a 639.8 Da molecule, counter-ion and water are a large share of the powder, and weighing from nominal mass overstates peptide by a wide margin. Supplied lyophilized, light-protected, for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why is Dmt used in SS-31?",
+        "a": "Dmt, dimethyltyrosine, is the residue the product description credits with antioxidant character and membrane affinity. It also makes the peptide sensitive to oxidation, which is why the impurity profile matters; it is not a replaceable synonym for tyrosine."
+      },
+      {
+        "q": "Can RP-HPLC separate SS-31 diastereomers?",
+        "a": "Not on a standard achiral column: swapping D-arginine for L-arginine leaves mass unchanged and retention almost unchanged. The main-peak percentage therefore says little about stereochemistry. Ask specifically what diastereomer data accompanies the batch."
+      },
+      {
+        "q": "Is the C-terminal amide part of the specification?",
+        "a": "Yes. This product is the amidated peptide, and the free-acid form differs by about one dalton, which is close enough to co-elute. If your assay compares against a free-acid reference, confirm which form each lot represents."
+      }
+    ]
   },
   {
     "slug": "sermorelin-acetate",
@@ -82,12 +234,43 @@
     "purity": "99.3%",
     "category": "GH Axis Peptides",
     "image": "p-sermorelin-acetate.webp",
-    "summary": "Synthetic GHRH(1\u201329) analogue for investigating pituitary growth hormone release and GH/IGF-1 axis regulation in preclinical research.",
-    "description": "Sermorelin is a synthetic peptide comprising the first 29 amino acids of growth hormone-releasing hormone (GHRH), the minimal sequence that retains receptor-activating capability at the pituitary GHRH receptor. Supplied as an acetate salt, it offers favorable handling and solubility characteristics for laboratory formulation work. Researchers use sermorelin as a reference agonist in assays of growth hormone (GH) secretion, to characterize GHRH-receptor pharmacology, and to study how GH pulsatility feeds back on hepatic IGF-1 production and downstream metabolic pathways. Because receptor engagement maps to specific residues within the 1\u201329 region, sequence deletions, oxidation of methionine, or deamidation can reduce potency measurably; chromatographically invisible impurities are a known source of assay variability. Shandong Shengyuan addresses this through RP-HPLC purity certification at 99.3% or higher, LC-MS sequence and mass confirmation, and peptide-content normalization so that reported concentrations reflect active peptide rather than salt and moisture. For research use only; not intended for human or veterinary use.",
-    "applications": ["GHRH receptor pharmacology", "Growth hormone release assays", "IGF-1 axis studies", "Pituitary cell signaling research", "Preclinical metabolic studies"],
+    "summary": "Synthetic GHRH(1–29) analogue for investigating pituitary growth hormone release and GH/IGF-1 axis regulation in preclinical research.",
+    "metaDescription": "Synthetic GHRH(1–29) analogue for investigating pituitary growth hormone release and GH/IGF-1 axis regulation in preclinical research. Batch COA included.",
+    "description": "Sermorelin is a synthetic peptide comprising the first 29 amino acids of growth hormone-releasing hormone (GHRH), the minimal sequence that retains receptor-activating capability at the pituitary GHRH receptor. Supplied as an acetate salt, it offers favorable handling and solubility characteristics for laboratory formulation work. Researchers use sermorelin as a reference agonist in assays of growth hormone (GH) secretion, to characterize GHRH-receptor pharmacology, and to study how GH pulsatility feeds back on hepatic IGF-1 production and downstream metabolic pathways. Because receptor engagement maps to specific residues within the 1–29 region, sequence deletions, oxidation of methionine, or deamidation can reduce potency measurably; chromatographically invisible impurities are a known source of assay variability. Shandong Shengyuan addresses this through RP-HPLC purity certification at 99.3% or higher, LC-MS sequence and mass confirmation, and peptide-content normalization so that reported concentrations reflect active peptide rather than salt and moisture. For research use only; not intended for human or veterinary use.",
+    "applications": [
+      "GHRH receptor pharmacology",
+      "Growth hormone release assays",
+      "IGF-1 axis studies",
+      "Pituitary cell signaling research",
+      "Preclinical metabolic studies"
+    ],
     "sequence": "YADAIFTNSYRKVLGQLSARKLLQDIMSR",
-    "storage": "Keep lyophilized powder at -20\u00b0C in a moisture-barrier container; reconstituted aliquots should be kept cold and used promptly.",
-    "keywords": ["sermorelin acetate", "GHRH 1-29 peptide", "sermorelin research grade", "growth hormone releasing hormone analogue"]
+    "storage": "Keep lyophilized powder at -20°C in a moisture-barrier container; reconstituted aliquots should be kept cold and used promptly.",
+    "keywords": [
+      "sermorelin acetate",
+      "GHRH 1-29 peptide",
+      "sermorelin research grade",
+      "growth hormone releasing hormone analogue"
+    ],
+    "notFor": "Not the right item if you need the full 44-residue GHRH sequence or its stabilized analogue tesamorelin: sermorelin is the first 29 residues only. Check the salt form as well: this is the acetate salt, and if your protocol specifies a different counter-ion, say so before ordering. And if you need residues beyond 29 for receptor work, this is not the molecule.",
+    "detail": [
+      "Sermorelin is GHRH(1-29), sequence YADAIFTNSYRKVLGQLSARKLLQDIMSR, at 3,357.9 Da, the shortest GHRH fragment that still activates the pituitary receptor. The chain has a single methionine, at position 27; its sulfoxide adds 16 Da and is the first oxidized species to look for. Amide side chains are the second: Asn at position 8 and Gln at 16 and 24 can deamidate, each adding about one dalton. With three arginines and two lysines the peptide is basic and water-soluble, so the lot's counter-ion and water content deserve a look on the COA.",
+      "The 99.3% purity value is area-percent by RP-HPLC; it is not a peptide-content figure. Sermorelin is supplied as the acetate salt, and acetate plus water make up the difference between fill mass and peptide mass; the product description notes that content normalization exists precisely so reported concentrations reflect active peptide. On the COA, match the observed mass to 3,357.9 Da, read the content value, and check the water and counter-ion entries. Then weigh from content. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "How is sermorelin related to tesamorelin?",
+        "a": "Sermorelin is GHRH(1-29) at 3,357.9 Da; tesamorelin is GRF(1-44) carrying an N-terminal trans-3-hexenoyl group at 5,135.9 Da. They share a receptor and a partial sequence but differ in length, mass and terminal modification, so they are not interchangeable."
+      },
+      {
+        "q": "Which residue in sermorelin is prone to oxidation?",
+        "a": "Methionine at position 27, the only methionine in the 29-residue chain. Its sulfoxide adds 16 Da. The description warns that impurities can be chromatographically inconspicuous, so check the LC-MS data and impurity profile rather than assuming a clean main peak covers it."
+      },
+      {
+        "q": "Why is peptide content reported for sermorelin?",
+        "a": "Because the material is an acetate salt and takes up water; the weighed powder is not all peptide. If you calculate molarity from the fill mass alone, the result runs high. The content value lets you convert mass to peptide, and it should be stated on the batch COA."
+      }
+    ]
   },
   {
     "slug": "selank",
@@ -99,10 +282,40 @@
     "image": "p-selank.webp",
     "summary": "Synthetic tuftsin-derived heptapeptide widely investigated in studies of anxiety-related behavior, cognitive function, and neuroimmune signaling.",
     "description": "Selank is a synthetic heptapeptide (Thr-Lys-Pro-Arg-Pro-Gly-Pro) designed from the natural immunomodulatory tetrapeptide tuftsin, with an extended chain intended to improve metabolic stability. Its proline-rich structure resists peptidase degradation and gives it distinctive conformational flexibility, which researchers exploit when studying peptide penetration into brain tissue and modulation of central signaling systems. Preclinical work with selank has focused on anxiety-related behavior models, memory and learning paradigms, and the interface between immune mediators and neurotransmission, including effects attributed to changes in monoamine and neurotrophic signaling. Because the peptide is small and heavily proline-based, subtle synthesis artifacts such as incomplete proline coupling, diketopiperazine formation, or isomerized residues can go unnoticed in simple HPLC yet alter biological outcomes. Shandong Shengyuan supplies selank with RP-HPLC purity of 99.8% or higher, verified mass by LC-MS, and full batch documentation. Lyophilized material is offered strictly for research use only; not for human or veterinary use.",
-    "applications": ["Anxiety-related behavior models", "Memory and cognition research", "Neuroimmune signaling studies", "Monoamine pathway investigations", "Peptide brain-distribution research"],
+    "applications": [
+      "Anxiety-related behavior models",
+      "Memory and cognition research",
+      "Neuroimmune signaling studies",
+      "Monoamine pathway investigations",
+      "Peptide brain-distribution research"
+    ],
     "sequence": "Thr-Lys-Pro-Arg-Pro-Gly-Pro",
-    "storage": "Store at -20\u00b0C in a dry, light-protected vial; avoid repeated warming and refreezing of stock solutions.",
-    "keywords": ["selank peptide", "tuftsin-derived heptapeptide", "selank research grade", "cognitive research peptide"]
+    "storage": "Store at -20°C in a dry, light-protected vial; avoid repeated warming and refreezing of stock solutions.",
+    "keywords": [
+      "selank peptide",
+      "tuftsin-derived heptapeptide",
+      "selank research grade",
+      "cognitive research peptide"
+    ],
+    "notFor": "Not the right item if you want the parent tuftsin tetrapeptide rather than this extended seven-residue chain: Thr-Lys-Pro-Arg-Pro-Gly-Pro is not tuftsin. Skip it if your protocol is sensitive to terminal modifications, because the sequence shown carries none; confirm termini in writing if that matters. And if you need a peptide with stable secondary structure, three prolines make this one flexible.",
+    "detail": [
+      "Selank is seven residues, Thr-Lys-Pro-Arg-Pro-Gly-Pro, 751.9 Da, and three of the seven are proline. Proline's secondary amine couples more slowly than a primary one, so incomplete coupling produces deletion peptides that differ by a single residue. The Thr-Pro bond at the N-terminus is the other classic liability: it can close into a diketopiperazine during synthesis. Proline also populates cis and trans conformers, which is why proline-rich peptides sometimes give broader or split peaks and why a single sharp peak is not the only thing to check.",
+      "The 99.8% purity figure is area-percent by RP-HPLC; for a 751.9 Da heptapeptide the peptide fraction of the powder can be considerably lower once water and trifluoroacetate are counted. Read the content value before weighing. On the batch documentation, look for the LC-MS mass confirmation, the impurity profile that would show deletion and diketopiperazine species, and the water and counter-ion entries. The description refers to full batch documentation rather than a single number, which is the right standard for a proline-rich sequence. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "What is the relationship between selank and tuftsin?",
+        "a": "Tuftsin is the tetrapeptide Thr-Lys-Pro-Arg; selank extends it with Pro-Gly-Pro, a modification the description credits with improved metabolic stability. They are related but distinct reagents, so pick by sequence rather than by class."
+      },
+      {
+        "q": "Why do prolines make selank harder to synthesize?",
+        "a": "Proline is a secondary amine, so coupling is slower and incomplete coupling gives deletion peptides. The N-terminal Thr-Pro segment can also form a diketopiperazine. Both are sequence-specific impurities to ask about in the batch documentation."
+      },
+      {
+        "q": "Is 99.8% purity enough to know what I am weighing?",
+        "a": "No. Area-percent purity describes the peptide species; it does not account for water or trifluoroacetate, which are a meaningful fraction of the powder mass of a 751.9 Da peptide. Use the peptide content value to convert mass to peptide."
+      }
+    ]
   },
   {
     "slug": "pt-141",
@@ -114,10 +327,40 @@
     "image": "p-pt-141.webp",
     "summary": "Cyclic melanocortin receptor agonist peptide used to study MC4R signaling and melanocortin-related behavioral pathways in laboratory models.",
     "description": "PT-141 (bremelanotide) is a cyclic heptapeptide melanocortin agonist built on an Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2 scaffold, a modification of the alpha-MSH sequence designed for receptor subtype selectivity and stability. Its cyclic, lactam-bridged structure confers resistance to aminopeptidases and favors interaction with melanocortin receptors, particularly MC4R. Researchers employ PT-141 in receptor-binding studies, cAMP signaling assays, structure-activity comparisons across melanocortin subtypes, and behavioral models of melanocortin circuit function in experimental animals. The constrained ring structure makes synthesis demanding: incorrect cyclization, epimerization at histidine or phenylalanine, or incomplete acetylation and amidation can each produce close-mass impurities that co-elute under standard conditions. Shandong Shengyuan therefore applies orthogonal purity analysis, including RP-HPLC at 99.3% or higher and high-resolution LC-MS, to confirm both covalent structure and stereochemical integrity. Supplied lyophilized for research use only; not intended for human or veterinary use.",
-    "applications": ["MC4R binding and cAMP assays", "Melanocortin receptor subtype profiling", "Appetite and energy balance models", "Melanocortin circuit studies", "Behavioral neuroscience research"],
+    "applications": [
+      "MC4R binding and cAMP assays",
+      "Melanocortin receptor subtype profiling",
+      "Appetite and energy balance models",
+      "Melanocortin circuit studies",
+      "Behavioral neuroscience research"
+    ],
     "sequence": "Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2",
-    "storage": "Store the lyophilized peptide at -20\u00b0C, shielded from light; handle under low-humidity conditions and reseal promptly.",
-    "keywords": ["PT-141 peptide", "bremelanotide research peptide", "melanocortin MC4R agonist", "PT-141 research grade"]
+    "storage": "Store the lyophilized peptide at -20°C, shielded from light; handle under low-humidity conditions and reseal promptly.",
+    "keywords": [
+      "PT-141 peptide",
+      "bremelanotide research peptide",
+      "melanocortin MC4R agonist",
+      "PT-141 research grade"
+    ],
+    "notFor": "Not the right item if you need a linear alpha-MSH sequence or an open-ring analogue: the lactam bridge is the defining feature, and opening it changes the receptor profile. It is also unsuitable if you need a free C-terminus or an unacetylated N-terminus, since this scaffold is Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2. And if you need a peptide free of D-residues, look elsewhere.",
+    "detail": [
+      "PT-141, bremelanotide, is a cyclic heptapeptide, Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2 at 1,025.2 Da. The ring is a lactam between the aspartate side chain and the lysine epsilon-amine, and the N-terminus is acetylated. Three impurities sit close enough to the parent to be missed: the open-ring hydrolysis product, about 18 Da heavier; the free acid if C-terminal amidation is incomplete, about 1 Da heavier; and unacetylated peptide, about 42 Da lighter. Epimerization at histidine or phenylalanine changes no mass at all.",
+      "Purity is 99.3% by RP-HPLC. Because the impurities above differ by small mass increments and can co-elute on a standard gradient, the chromatogram alone cannot establish identity; the LC-MS result should show the observed mass against 1,025.2 Da. Also read the peptide content, since a cyclic peptide supplied as its salt carries water and trifluoroacetate. For assay work, confirm the lot reports both mass and impurity profile, and regard an HPLC percentage without those two as incomplete. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why is PT-141 cyclic?",
+        "a": "The lactam bridge constrains the backbone, which the description links to aminopeptidase resistance and MC4R interaction. An open-ring peptide is a different molecule: it is about 18 Da heavier and does not reproduce those properties."
+      },
+      {
+        "q": "Does PT-141 have a free carboxyl group?",
+        "a": "No. The aspartate side chain is tied up in the lactam ring, the C-terminus is amidated and the N-terminus is acetylated. If your assay assumes a free acid, the mass would differ by about one dalton and the charge profile would change."
+      },
+      {
+        "q": "Which stereochemical risk matters most?",
+        "a": "Epimerization at histidine or D-phenylalanine: the L to D swap leaves the mass identical, so mass spectrometry cannot flag it. Ask what the batch documentation shows for stereochemistry rather than relying on the 99.3% HPLC figure."
+      }
+    ]
   },
   {
     "slug": "nad-plus",
@@ -128,11 +371,42 @@
     "category": "Longevity & Cellular Health",
     "image": "p-nad-plus.webp",
     "summary": "Oxidized nicotinamide adenine dinucleotide coenzyme for studying cellular redox metabolism, sirtuin activity, and energy homeostasis in research applications.",
+    "metaDescription": "Oxidized nicotinamide adenine dinucleotide coenzyme for studying cellular redox metabolism, sirtuin activity and energy homeostasis in research.",
     "description": "NAD+ (beta-nicotinamide adenine dinucleotide) is the oxidized form of a central metabolic coenzyme that carries reducing equivalents between enzymatic reactions. Rather than a conventional peptide, it is a dinucleotide composed of nicotinamide and adenine joined through two ribose-phosphate bridges, a structure that underpins its role as an electron acceptor in glycolysis, the tricarboxylic acid cycle, and oxidative phosphorylation. Investigators use NAD+ to reconstitute dehydrogenase assays, to study sirtuin-catalyzed deacylation reactions, to monitor cellular redox state with biosensors, and to examine how NAD+ pools influence PARP activity, DNA repair pathways, and aging-related cell biology. Because the molecule is hygroscopic and prone to slow hydrolysis into nicotinamide and ADP-ribose, researchers depend on dry, high-purity material for reproducible enzyme kinetics. Shandong Shengyuan supplies NAD+ at 99.5% purity by RP-HPLC or higher, with water content controlled by lyophilization and Karl Fischer analysis, plus LC-MS confirmation and batch traceability. For research use only; not for human or veterinary use.",
-    "applications": ["Dehydrogenase enzyme assays", "Sirtuin activity studies", "Redox and bioenergetics research", "PARP and DNA repair experiments", "Aging and senescence cell models"],
+    "applications": [
+      "Dehydrogenase enzyme assays",
+      "Sirtuin activity studies",
+      "Redox and bioenergetics research",
+      "PARP and DNA repair experiments",
+      "Aging and senescence cell models"
+    ],
     "sequence": null,
-    "storage": "Store at -20\u00b0C in a sealed, desiccated container protected from light; NAD+ is hygroscopic, so limit exposure to ambient air.",
-    "keywords": ["NAD+ powder", "nicotinamide adenine dinucleotide", "NAD+ research grade", "cellular metabolism coenzyme"]
+    "storage": "Store at -20°C in a sealed, desiccated container protected from light; NAD+ is hygroscopic, so limit exposure to ambient air.",
+    "keywords": [
+      "NAD+ powder",
+      "nicotinamide adenine dinucleotide",
+      "NAD+ research grade",
+      "cellular metabolism coenzyme"
+    ],
+    "notFor": "Not the right item if your assay calls for the reduced form (NADH) or the phosphorylated coenzymes NADP+/NADPH: this is oxidized NAD+ and the three are not interchangeable. It is also not a peptide, so peptide-content conventions do not apply; water content does. Skip it if you cannot keep the solid dry while weighing, because it is hygroscopic.",
+    "detail": [
+      "NAD+ is not a peptide. It is a dinucleotide: nicotinamide and adenine linked by two ribose-phosphate bridges, 663.4 Da, CAS 53-84-9, and that structure explains its quality profile. It is hygroscopic, so water content is a specification rather than a footnote; the product description notes lyophilization and Karl Fischer analysis, which is the right pair for a molecule that absorbs moisture. It also hydrolyzes slowly into nicotinamide and ADP-ribose, so purity and water have to be read together rather than separately.",
+      "The 99.5% figure is chromatographic purity of the dinucleotide, and the mass-basis question differs from a peptide one. In a hygroscopic solid, a lot at 99.5% area-percent with several percent water delivers less NAD+ per milligram than a drier lot. Read the Karl Fischer water value on the COA, check the observed mass against 663.4 Da, and look at impurity peaks for hydrolysis products. Store sealed, desiccated and protected from light at -20 degrees C, and limit air exposure while weighing. Supplied for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Is NAD+ a peptide?",
+        "a": "No. It is a dinucleotide coenzyme built from nicotinamide, adenine and two ribose-phosphate units, CAS 53-84-9, 663.4 Da. That is why its quality discussion centers on water content and hydrolysis instead of amino-acid analysis or peptide content."
+      },
+      {
+        "q": "Why is water content so prominent for NAD+?",
+        "a": "Because the solid is hygroscopic. Water enters the weighed mass and dilutes the molarity you calculate; a lot with several percent water is not the same reagent as a dry one. Karl Fischer analysis is the measurement to look for on the COA."
+      },
+      {
+        "q": "What degrades NAD+ on storage?",
+        "a": "Hydrolysis to nicotinamide and ADP-ribose, and moisture accelerates it. The description flags both. Store at -20 degrees C in a sealed, desiccated, light-protected container, and check for hydrolysis peaks in the chromatogram rather than only the main-peak percentage."
+      }
+    ]
   },
   {
     "slug": "melanotan-2-acetate",
@@ -144,25 +418,85 @@
     "image": "p-melanotan-2-acetate.webp",
     "summary": "Cyclic alpha-MSH analogue for researching melanocortin receptor activation, pigmentation pathways, and related physiological processes in the laboratory.",
     "description": "Melanotan 2 is a cyclic heptapeptide melanocortin agonist with the sequence Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2, supplied here as the acetate salt. Developed as an alpha-MSH analogue, it exhibits affinity across several melanocortin receptor subtypes and has become a workhorse reagent for melanocortin pharmacology. Researchers apply it in cell-based cAMP assays to rank receptor subtype activation, in studies of melanocyte signaling and pigmentation biology, and in experiments exploring melanocortin control of appetite and energy balance in animal models. The macrocyclic lactam ring is both a strength and a synthesis challenge: epimerization at the D-Phe position, oligomeric by-products, or incomplete N-terminal acetylation can generate impurities with near-identical masses that only orthogonal methods separate reliably. Shandong Shengyuan confirms each batch by RP-HPLC at 99.5% purity or higher, LC-MS sequence and mass verification, and counter-ion quantification to ensure consistent acetate content. Lyophilized material is provided for research use only and is not for human or veterinary use.",
-    "applications": ["Melanocortin receptor pharmacology", "Pigmentation biology research", "Melanocyte signaling assays", "Appetite regulation models", "Structure-activity relationship studies"],
+    "applications": [
+      "Melanocortin receptor pharmacology",
+      "Pigmentation biology research",
+      "Melanocyte signaling assays",
+      "Appetite regulation models",
+      "Structure-activity relationship studies"
+    ],
     "sequence": "Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2",
-    "storage": "Keep lyophilized melanotan 2 at -20\u00b0C in a dry, light-protected environment; reseal vials immediately after weighing.",
-    "keywords": ["melanotan 2 acetate", "melanotan II research peptide", "alpha-MSH analogue", "melanocortin agonist peptide"]
+    "storage": "Keep lyophilized melanotan 2 at -20°C in a dry, light-protected environment; reseal vials immediately after weighing.",
+    "keywords": [
+      "melanotan 2 acetate",
+      "melanotan II research peptide",
+      "alpha-MSH analogue",
+      "melanocortin agonist peptide"
+    ],
+    "notFor": "Not the right item if your experiment needs a subtype-selective melanocortin agonist: the description gives this scaffold affinity across several receptor subtypes. Skip it if you need a different salt form or terminal state, because this is the acetate salt of the C-terminally amidated, N-acetylated cyclic peptide. And if your assay cannot tolerate acetate as the counter-ion, confirm the acetate value first.",
+    "detail": [
+      "Melanotan 2 acetate is the cyclic heptapeptide Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2 at 1,024.2 Da, supplied as the acetate salt. The macrocyclic lactam is the source of most synthesis risk: incomplete cyclization leaves an open-ring species about 18 Da heavier, epimerization at the D-Phe position leaves mass unchanged, and oligomeric by-products appear at roughly twice the mass. Incomplete N-terminal acetylation shifts the mass by about 42 Da. Several of these co-elute with the parent on routine gradients.",
+      "Purity is 99.5% by RP-HPLC, and the description pairs that with counter-ion quantification so acetate content is reported, not assumed. That matters for a salt-form product: the weighed powder includes acetate and water, so molarity calculated from fill mass runs high. On the COA, check the observed mass against 1,024.2 Da, the acetate value, the water content and whether the impurity list names epimeric and oligomeric species. Store dry and light-protected at -20 degrees C. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why does the acetate salt matter analytically?",
+        "a": "Because acetate is part of the weighed mass and the description reports it by counter-ion quantification. If acetate and water vary between lots, the same nominal fill yields different peptide amounts. Read the acetate value alongside peptide content before weighing."
+      },
+      {
+        "q": "What are the oligomeric by-products?",
+        "a": "Species formed when the cyclic monomer reacts with another chain, giving masses near double the parent. They sit outside the main-peak window and can be missed by a short HPLC run. Ask for LC-MS data covering the higher-mass region."
+      },
+      {
+        "q": "Can HPLC detect an epimer at the D-Phe position?",
+        "a": "Not reliably on an achiral column; a D to L swap leaves the mass identical and the retention nearly so. That is why the 99.5% figure does not settle stereochemistry, and why the batch documentation's impurity profile matters separately."
+      }
+    ]
   },
   {
     "slug": "mots-c",
     "name": "MOTS-C",
-    "cas": "N/A",
-    "mw": "1637.8 Da",
+    "cas": "1627580-64-6",
+    "mw": "2174.6 Da",
     "purity": "99.4%",
     "category": "Longevity & Cellular Health",
     "image": "p-mots-c.webp",
     "summary": "Mitochondrial-derived 16-amino-acid peptide studied for its proposed roles in metabolic regulation, exercise adaptation, and cellular stress signaling.",
     "description": "MOTS-c is a 16-amino-acid peptide encoded within the mitochondrial 12S ribosomal RNA region, placing it in the emerging class of mitochondrial-derived peptides that link organelle function to systemic metabolism. Its sequence, MRWQEMGYIFYPRKLR, is conserved across species and contains motifs that interact with cellular stress and nutrient-sensing pathways, including those downstream of AMPK and folate metabolism. Preclinical studies have examined MOTS-c in models of insulin sensitivity, exercise-induced metabolic adaptation, muscle oxidative capacity, and age-related metabolic decline. Because the peptide is moderately hydrophobic and contains both methionine and tryptophan residues, it is vulnerable to oxidation during synthesis and storage; oxidized forms can lose activity while remaining difficult to detect by routine HPLC alone. Shandong Shengyuan mitigates these risks through inert-atmosphere handling, RP-HPLC purity certification at 99.4% or higher, LC-MS identity confirmation, and stability-oriented lyophilization. Offered for research use only; not intended for human or veterinary use.",
-    "applications": ["Mitochondrial-derived peptide research", "AMPK and nutrient-sensing studies", "Exercise metabolism models", "Insulin sensitivity research", "Aging-related metabolic studies"],
+    "applications": [
+      "Mitochondrial-derived peptide research",
+      "AMPK and nutrient-sensing studies",
+      "Exercise metabolism models",
+      "Insulin sensitivity research",
+      "Aging-related metabolic studies"
+    ],
     "sequence": "MRWQEMGYIFYPRKLR",
-    "storage": "Store lyophilized MOTS-c at -20\u00b0C protected from light and oxygen; inert-atmosphere handling is recommended for long-term retention.",
-    "keywords": ["MOTS-c peptide", "mitochondrial-derived peptide", "MOTS-c research grade", "12S rRNA encoded peptide"]
+    "storage": "Store lyophilized MOTS-c at -20°C protected from light and oxygen; inert-atmosphere handling is recommended for long-term retention.",
+    "keywords": [
+      "MOTS-c peptide",
+      "mitochondrial-derived peptide",
+      "MOTS-c research grade",
+      "12S rRNA encoded peptide"
+    ],
+    "notFor": "Not the right item if you are studying a different mitochondrial-derived peptide: humanin and MOTS-c are separate sequences with different reported signaling roles and cannot be swapped. Skip it if your documentation requires a CAS registry number, because this page lists CAS as N/A. And if your readout is sensitive to oxidized peptide, the methionine and tryptophan content deserves attention.",
+    "detail": [
+      "MOTS-c is a 16-residue mitochondrial-derived peptide, MRWQEMGYIFYPRKLR, listed at 99.4% purity with no CAS number on this page. Its sequence carries two methionines and a tryptophan, which is the whole stability story: each methionine sulfoxide adds 16 Da, tryptophan oxidation adds 16 or 32 Da, and the product description notes that oxidized forms can lose activity while routine HPLC may not resolve them. With no CAS identifier, identity rests on sequence and mass confirmation, so the LC-MS result on the COA is the primary document.",
+      "Purity of 99.4% is area-percent by RP-HPLC; for a 16-residue peptide the peptide fraction of the powder is lower once water and counter-ion are counted, so weigh from content. Read three things together on the batch COA: the observed mass, the impurity profile for oxidized species, and the water content. The description also mentions inert-atmosphere handling and stability-oriented lyophilization, which is consistent with an oxidation-prone sequence. Store at -20 degrees C sealed, dry, protected from light and oxygen. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why is no CAS number listed for MOTS-c?",
+        "a": "This page lists CAS as N/A, so procurement and identity should rest on the sequence MRWQEMGYIFYPRKLR and the batch mass confirmation. Do not substitute a CAS number from another supplier's listing without verifying it refers to the same 16-residue peptide."
+      },
+      {
+        "q": "Which oxidation products should I look for?",
+        "a": "Methionine sulfoxide, plus 16 Da on either of the two methionines, and tryptophan oxidation products at plus 16 or 32 Da. The description notes these can be hard to see on routine HPLC, so an LC-MS impurity scan is more informative than the main-peak percentage."
+      },
+      {
+        "q": "How is MOTS-c different from other mitochondrial-derived peptides?",
+        "a": "MOTS-c is a 16-residue peptide encoded within the mitochondrial 12S ribosomal RNA region and studied through AMPK and nutrient-sensing pathways, per the description. Humanin and similar peptides are different sequences; select by sequence, not by class."
+      }
+    ]
   },
   {
     "slug": "ipamorelin",
@@ -174,10 +508,40 @@
     "image": "p-ipamorelin.webp",
     "summary": "Selective growth hormone secretagogue pentapeptide for studying ghrelin-receptor signaling and GH release without pronounced effects on other pituitary hormones.",
     "description": "Ipamorelin is a synthetic pentapeptide growth hormone secretagogue with the sequence Aib-His-D-2-Nal-D-Phe-Lys-NH2, notable for the alpha-aminoisobutyric acid (Aib) residue that confers proteolytic resistance. It binds and activates the ghrelin receptor (GHS-R1a), stimulating growth hormone release in experimental systems, and is valued in research for its relatively selective secretagogue profile compared with broader ghrelin mimetics. Investigators use ipamorelin to dissect GHS-R1a pharmacology, to study growth hormone pulsatility and downstream IGF-1 responses, and to explore ghrelin-receptor involvement in feeding and energy homeostasis. The molecule's unusual residues demand careful synthesis control: enantiomeric contamination of the D-2-Nal and D-Phe positions, or incomplete C-terminal amidation, can dramatically change receptor affinity while producing only subtle mass or retention-time differences. Shandong Shengyuan verifies ipamorelin by RP-HPLC at 99.8% purity or higher, chiral and LC-MS analyses, and peptide-content determination for every batch. Supplied lyophilized, for research use only; not for human or veterinary use.",
-    "applications": ["GHS-R1a receptor pharmacology", "Growth hormone secretagogue assays", "IGF-1 pathway research", "Feeding behavior models", "Pituitary cell secretion research"],
+    "applications": [
+      "GHS-R1a receptor pharmacology",
+      "Growth hormone secretagogue assays",
+      "IGF-1 pathway research",
+      "Feeding behavior models",
+      "Pituitary cell secretion research"
+    ],
     "sequence": "Aib-His-D-2-Nal-D-Phe-Lys-NH2",
-    "storage": "Store at -20\u00b0C in a sealed container with desiccant, away from light; allow vials to equilibrate to room temperature before opening.",
-    "keywords": ["ipamorelin peptide", "ghrelin receptor agonist", "GHS-R1a agonist peptide", "ipamorelin research grade"]
+    "storage": "Store at -20°C in a sealed container with desiccant, away from light; allow vials to equilibrate to room temperature before opening.",
+    "keywords": [
+      "ipamorelin peptide",
+      "ghrelin receptor agonist",
+      "GHS-R1a agonist peptide",
+      "ipamorelin research grade"
+    ],
+    "notFor": "Not the right item if you need the natural ghrelin peptide rather than a synthetic secretagogue: they act at the same receptor but are not the same reagent. Skip it if your assay is sensitive to D-amino acid substitutions or requires a free C-terminus, because this pentapeptide carries D-2-Nal, D-Phe and a terminal amide. And if you need a broader secretagogue profile, say what you are comparing.",
+    "detail": [
+      "Ipamorelin is a pentapeptide, Aib-His-D-2-Nal-D-Phe-Lys-NH2, at 711.9 Da. Two features dominate its quality: chirality and amidation. D-2-Nal and D-Phe are non-natural residues whose L-epimers have identical mass and near-identical retention on an achiral column, so the chiral analysis named in the description is the control that matters. The C-terminal amide is the other: the free acid differs by about one dalton. Aib, alpha-aminoisobutyric acid, is achiral and adds steric bulk, which is where the proteolytic resistance comes from.",
+      "The 99.8% purity figure is area-percent by RP-HPLC; on a five-residue peptide, counter-ion and water occupy a large share of the weighed powder, so peptide content is the number to weigh from. The description pairs chiral analysis with LC-MS and content determination, which is the appropriate combination for a sequence with two D-residues. On the batch COA, confirm the observed mass against 711.9 Da, look for the chiral result, and read the water and TFA entries. Supplied lyophilized for research use only."
+    ],
+    "faq": [
+      {
+        "q": "Why is a chiral analysis needed for ipamorelin?",
+        "a": "Because the sequence contains D-2-Nal and D-Phe. An L/D epimer has the same mass and almost the same retention, so neither MS nor achiral HPLC catches it. The description lists chiral analysis as part of batch verification for this reason."
+      },
+      {
+        "q": "What is Aib and why is it in the sequence?",
+        "a": "Aib is alpha-aminoisobutyric acid, an achiral, non-proteinogenic residue. It is what gives ipamorelin its proteolytic resistance in the description. It is not a typo or an alanine substitution, and it contributes to the 711.9 Da mass."
+      },
+      {
+        "q": "Why does peptide content matter more for a pentapeptide?",
+        "a": "At 711.9 Da the peptide is small relative to its counter-ion and water load, so a nominal fill mass can overstate peptide by a meaningful margin. Convert with the COA content value before preparing stock solutions."
+      }
+    ]
   },
   {
     "slug": "kpv",
@@ -189,10 +553,40 @@
     "image": "p-kpv.webp",
     "summary": "C-terminal alpha-MSH tripeptide investigated for anti-inflammatory and epithelial barrier effects in cellular and preclinical research models.",
     "description": "KPV (Lys-Pro-Val) is the C-terminal tripeptide of alpha-melanocyte-stimulating hormone, a minimal sequence investigated for anti-inflammatory effects in cellular models while lacking the melanotropic activity of the parent hormone. Its small size makes it a practical tool for studying how short peptides modulate inflammatory signaling in intestinal epithelial cells, immune cells, and preclinical models of colitis or barrier dysfunction. Researchers also employ KPV in structure-activity studies that map which elements of alpha-MSH contribute to specific receptor-independent responses. For a tripeptide, quality control centers on coupling completeness and salt form: deletion peptides such as Lys-Pro or Pro-Val, residual trifluoroacetate, and counter-ion mismatches can skew cell-based assays and solubility behavior. Shandong Shengyuan produces KPV under controlled solid-phase conditions and releases material only after RP-HPLC purity of 99.3% or higher, LC-MS mass confirmation, and quantitative peptide-content analysis. The lyophilized product is intended for research use only, not for human or veterinary use.",
-    "applications": ["Intestinal epithelial barrier research", "Inflammatory signaling assays", "Colitis and gut inflammation models", "Alpha-MSH structure-activity studies", "Immune cell cytokine research"],
+    "applications": [
+      "Intestinal epithelial barrier research",
+      "Inflammatory signaling assays",
+      "Colitis and gut inflammation models",
+      "Alpha-MSH structure-activity studies",
+      "Immune cell cytokine research"
+    ],
     "sequence": "Lys-Pro-Val",
-    "storage": "Store lyophilized KPV at -20\u00b0C in a dry, light-protected vial; keep the container tightly closed between uses.",
-    "keywords": ["KPV peptide", "alpha-MSH tripeptide", "KPV research grade", "anti-inflammatory peptide research"]
+    "storage": "Store lyophilized KPV at -20°C in a dry, light-protected vial; keep the container tightly closed between uses.",
+    "keywords": [
+      "KPV peptide",
+      "alpha-MSH tripeptide",
+      "KPV research grade",
+      "anti-inflammatory peptide research"
+    ],
+    "notFor": "Not the right item if your work needs a longer alpha-MSH fragment or the parent hormone's melanocortin-receptor activity, which this tripeptide does not carry. It is also a poor fit if your assay cannot tolerate residual trifluoroacetate, or if the batch documentation does not state the counter-ion and net peptide content your culture work requires. Confirm salt form first.",
+    "detail": [
+      "KPV is a three-residue alpha-MSH tripeptide, Lys-Pro-Val, 342.4 Da, with no aromatic side chain. With no tryptophan or tyrosine, quantitation cannot rely on absorbance at 280 nm, so purity is read at 214 nm and peptide content is normally established by amino-acid analysis. The short chain also makes deletion sequences the dominant synthesis impurity — Lys-Pro and Pro-Val truncated fragments, plus diketopiperazine species favored by the Pro-Val junction. They are invisible in the lyophilized cake, and because they differ by only one or two residues, LC-MS confirmation of the intact 342.4 Da mass should accompany any HPLC purity figure.",
+      "On the certificate, separate RP-HPLC purity from peptide content: the first describes how much of the UV-active material is KPV, the second how much of the vial mass is actually peptide rather than water, counter-ion and residual solvent. For a tripeptide this gap can be substantial, so the COA should state both, plus the salt form. Trifluoroacetate is common in solid-phase release but can interfere in cell-based work; an acetate or hydrochloride lot behaves differently in solubility and in assay interference. Also check residual-solvent limits and the LC-MS mass trace, and store sealed at -20°C away from moisture."
+    ],
+    "faq": [
+      {
+        "q": "Is KPV the same as alpha-MSH?",
+        "a": "No. KPV is only the C-terminal tripeptide (Lys-Pro-Val) of alpha-MSH. It lacks the rest of the hormone's sequence, including the region associated with melanotropic activity, so results from KPV cannot be read across to the full-length peptide."
+      },
+      {
+        "q": "Why does the salt form matter for KPV?",
+        "a": "Solid-phase synthesis leaves trifluoroacetate unless an exchange step is specified. Residual TFA adds mass to the vial without adding peptide, can shift apparent concentrations, and may interfere with pH-sensitive cell assays. Acetate or hydrochloride lots behave differently; the counter-ion belongs on the COA."
+      },
+      {
+        "q": "How should I check tripeptide purity?",
+        "a": "Use RP-HPLC at 214 nm for purity, LC-MS to confirm the 342.4 Da mass, and amino-acid analysis for content. Because deletion peptides elute close to the main peak, inspect the mass trace as well as the chromatogram."
+      }
+    ]
   },
   {
     "slug": "igf-1-lr3",
@@ -203,11 +597,42 @@
     "category": "GH Axis Peptides",
     "image": "p-igf-1-lr3.webp",
     "summary": "Long-acting insulin-like growth factor 1 analogue used to investigate growth-factor signaling, cell proliferation, and anabolic pathways in research systems.",
+    "metaDescription": "Long-acting insulin-like growth factor 1 analogue used to investigate growth-factor signaling, cell proliferation and anabolic pathways in research models.",
     "description": "IGF-1 LR3 is an 83-amino-acid analogue of human insulin-like growth factor 1 engineered with a glutamic-acid-to-arginine substitution at position 3 and a 13-residue N-terminal extension. These modifications weaken binding to IGF-binding proteins and prolong the peptide's availability in culture and preclinical systems, making LR3 a preferred reagent when sustained IGF-1 receptor activation is required. Investigators use it to study IGF-1R signaling cascades, PI3K/Akt and MAPK pathway activation, myoblast proliferation and differentiation, and growth-factor biology in cell and tissue models. Given its size and disulfide architecture, quality control must confirm correct folding alongside purity: misfolded isomers, truncated chains, and methionine oxidation can all alter receptor engagement without being resolved by simple HPLC. Shandong Shengyuan validates IGF-1 LR3 by RP-HPLC purity of 99.2% or higher, LC-MS mass confirmation, and functional reference data, and ships each lot lyophilized with a certificate of analysis. For research use only; not for human or veterinary use.",
-    "applications": ["IGF-1R signaling studies", "Myoblast proliferation assays", "PI3K/Akt pathway research", "Growth-factor cell culture work", "Muscle biology models"],
+    "applications": [
+      "IGF-1R signaling studies",
+      "Myoblast proliferation assays",
+      "PI3K/Akt pathway research",
+      "Growth-factor cell culture work",
+      "Muscle biology models"
+    ],
     "sequence": null,
-    "storage": "Store lyophilized IGF-1 LR3 at -20\u00b0C in a desiccated, light-protected environment; avoid mechanical agitation of stock solutions.",
-    "keywords": ["IGF-1 LR3", "long R3 IGF-1", "IGF-1 LR3 research grade", "insulin-like growth factor analogue"]
+    "storage": "Store lyophilized IGF-1 LR3 at -20°C in a desiccated, light-protected environment; avoid mechanical agitation of stock solutions.",
+    "keywords": [
+      "IGF-1 LR3",
+      "long R3 IGF-1",
+      "IGF-1 LR3 research grade",
+      "insulin-like growth factor analogue"
+    ],
+    "notFor": "Not the right item if your study needs native IGF-1: the position-3 substitution and N-terminal extension weaken IGF-binding-protein affinity, so LR3 is the wrong probe for IGFBP-binding questions. It is also unsuitable if you require a sterile, buffered liquid or a fully characterized reference standard; this is a lyophilized research peptide whose handling, refolding and storage you must document yourself.",
+    "detail": [
+      "IGF-1 LR3 is an 83-residue, 9117.5 Da analogue of human IGF-1 carrying a Glu-to-Arg change at position 3 and a 13-residue N-terminal extension. The extension and substitution are what reduce binding to IGF-binding proteins, so sequence integrity at the N-terminus matters more here than in most peptides: a truncated or mis-extended chain can look pure on HPLC while behaving like a different growth factor. The three disulfides add a second layer. Reduced, scrambled or misfolded isomers differ by only a few daltons, and receptor engagement can change without an obvious chromatographic signal.",
+      "Treat RP-HPLC purity and intact mass as separate evidence. Purity at 99.2% describes the main peak; the mass spectrum confirms the 9117.5 Da chain; neither alone proves that the disulfides are correctly paired. Ask how the lot was assessed for oxidation, deamidation and truncated variants, and whether the content assay is peptide-based or dry-weight. Also expect a freeze-dried cake, a hygroscopic solid that should be equilibrated before opening. Store at -20°C desiccated and protected from light, and avoid the mechanical agitation that promotes aggregation of stock solutions."
+    ],
+    "faq": [
+      {
+        "q": "What makes IGF-1 LR3 different from native IGF-1?",
+        "a": "Two changes: a glutamic acid to arginine substitution at position 3 and a 13-residue extension at the N-terminus. Together they reduce binding to IGF-binding proteins, which is why LR3 is used when sustained receptor availability is wanted, and why it is not interchangeable with native IGF-1."
+      },
+      {
+        "q": "Why is the 9117.5 Da mass not enough to confirm quality?",
+        "a": "Intact mass confirms chain length and substitutions but not disulfide pairing. Misfolded and scrambled isomers can share the same mass and pass a simple HPLC check while differing in receptor engagement, so folding-sensitive data belongs alongside purity."
+      },
+      {
+        "q": "What should the COA show for IGF-1 LR3?",
+        "a": "Batch-specific RP-HPLC purity, intact-mass LC-MS, evidence of peptide content rather than dry weight, and the release criteria used. Ask whether the lot was checked for oxidation or truncation products; those are the variants most likely to alter growth-factor signaling."
+      }
+    ]
   },
   {
     "slug": "ghk-cu",
@@ -219,10 +644,40 @@
     "image": "p-ghk-cu.webp",
     "summary": "Copper-binding tripeptide complex studied for roles in tissue remodeling, collagen synthesis, and copper-dependent cell signaling in research models.",
     "description": "GHK-Cu is the copper(II) coordination complex of the tripeptide glycyl-L-histidyl-L-lysine, a naturally occurring copper-binding sequence whose plasma concentrations have been reported to decline with age. The copper ion is chelated by the peptide in a defined planar geometry, and this metal-peptide coordination is central to its biological activity. Researchers study GHK-Cu in models of dermal and connective-tissue remodeling, collagen and glycosaminoglycan synthesis, angiogenesis-related signaling, and gene-expression changes associated with wound repair. Its applications also extend to copper-homeostasis research, since the complex delivers copper in a controlled manner compared with free copper salts. Quality control must address both peptide purity and stoichiometric metal content: excess free copper, incomplete complexation, or decomposition during lyophilization can change cellular responses. Shandong Shengyuan supplies GHK-Cu at 99.5% peptide purity by RP-HPLC or higher, with copper content confirmed analytically and LC-MS verification of the peptide backbone. Lyophilized product is for research use only; not for human or veterinary use.",
-    "applications": ["Dermal remodeling research", "Collagen synthesis assays", "Copper homeostasis studies", "Angiogenesis models", "Wound repair biology"],
+    "applications": [
+      "Dermal remodeling research",
+      "Collagen synthesis assays",
+      "Copper homeostasis studies",
+      "Angiogenesis models",
+      "Wound repair biology"
+    ],
     "sequence": "Gly-His-Lys-Cu",
-    "storage": "Store at -20\u00b0C protected from light and moisture; the copper complex remains stable for extended periods when kept dry and sealed.",
-    "keywords": ["GHK-Cu", "copper tripeptide", "GHK-Cu research grade", "glycyl-histidyl-lysine copper complex"]
+    "storage": "Store at -20°C protected from light and moisture; the copper complex remains stable for extended periods when kept dry and sealed.",
+    "keywords": [
+      "GHK-Cu",
+      "copper tripeptide",
+      "GHK-Cu research grade",
+      "glycyl-histidyl-lysine copper complex"
+    ],
+    "notFor": "Not the right item if you need the copper-free tripeptide (GHK) as a control, or free copper salts for comparison; those are separate materials. It is also a poor match if your protocol depends on a defined counter-ion, since acetate and trifluoroacetate lots behave differently, or if the batch documentation reports only a percentage purity without a copper assay.",
+    "detail": [
+      "GHK-Cu is a metallopeptide, not a peptide with copper listed as an accessory. Copper(II) is held in a planar chelate by the N-terminal amine, the histidine imidazole and two deprotonated amide nitrogens, giving a 1:1 complex with the 403.9 Da formula weight quoted here. That stoichiometry makes a copper assay as important as a peptide assay: material can pass an HPLC purity check while containing uncomplexed peptide, excess free copper or copper stripped during acidic chromatography. Histidine also makes the complex sensitive to oxidation and light, and the lyophilized solid is hygroscopic.",
+      "Check that the COA reports copper content and peptide content separately, not a combined figure. A copper value consistent with a 1:1 complex supports complete metallation on that lot; a low value suggests free peptide, a high one excess copper. Also record the salt form: acetate is the usual counter-ion for GHK-Cu, trifluoroacetate appears when no exchange step is performed, and the two differ in mass and assay behavior. On RP-HPLC, acidic mobile phases can partially dissociate the complex, so look for a split or shoulder at the peptide peak and pair the chromatogram with LC-MS and copper data."
+    ],
+    "faq": [
+      {
+        "q": "Is GHK-Cu a peptide or a copper complex?",
+        "a": "Both: it is the 1:1 coordination complex of the tripeptide glycyl-L-histidyl-L-lysine with copper(II). The copper is what distinguishes it from free GHK, and its presence must be documented analytically, not inferred from the peptide sequence."
+      },
+      {
+        "q": "Why does the COA need a separate copper value?",
+        "a": "Peptide purity does not show whether copper is bound. A lot can be 99% peptide by HPLC and still contain uncomplexed tripeptide or free copper, both of which change behavior in copper-dependent assays. Copper content, measured on the batch, closes that gap."
+      },
+      {
+        "q": "Does acidic HPLC mobile phase affect GHK-Cu?",
+        "a": "It can. Low-pH eluents promote dissociation of copper from the peptide, which may appear as peak splitting or an additional peptide signal. Read the chromatogram with LC-MS and copper data rather than treating the purity percentage alone as the identity check."
+      }
+    ]
   },
   {
     "slug": "epithalon",
@@ -233,11 +688,42 @@
     "category": "Longevity & Cellular Health",
     "image": "p-epithalon.webp",
     "summary": "Synthetic tetrapeptide studied in aging research for proposed effects on telomere biology and pineal-related regulatory pathways.",
+    "metaDescription": "Synthetic tetrapeptide studied in aging research for proposed effects on telomere biology and pineal-related regulatory pathways; CAS 307297-39-8.",
     "description": "Epithalon (Ala-Glu-Asp-Gly) is a short synthetic tetrapeptide modeled after the natural pineal peptide epithalamin. Interest in the compound stems from aging research, where it has been investigated in cell and animal models for effects on telomerase activity, telomere length maintenance, and age-associated changes in neuroendocrine regulation. Its simple four-residue structure makes it a convenient scaffold for structure-function studies and for comparing short-peptide stability under physiological conditions. Researchers also use epithalon as a reference compound when evaluating peptide-based interventions in longevity-related endpoints, including gene-expression profiles linked to cellular senescence. Despite its small size, synthesis quality matters: incomplete coupling yields abundant deletion sequences, and aspartic acid is prone to side reactions such as aspartimide formation, which can produce beta-linked isomers with altered properties. Shandong Shengyuan releases epithalon only after RP-HPLC purity of 99.5% or higher, LC-MS sequence confirmation, and residual-solvent testing. Supplied lyophilized for research use only; not for human or veterinary use.",
-    "applications": ["Telomere biology research", "Telomerase activity studies", "Cellular senescence models", "Aging-related gene expression analysis", "Pineal peptide research"],
+    "applications": [
+      "Telomere biology research",
+      "Telomerase activity studies",
+      "Cellular senescence models",
+      "Aging-related gene expression analysis",
+      "Pineal peptide research"
+    ],
     "sequence": "Ala-Glu-Asp-Gly",
-    "storage": "Keep lyophilized epithalon at -20\u00b0C in a sealed, moisture-barrier container away from light; handle briefly at ambient temperature.",
-    "keywords": ["epithalon peptide", "epithalon research grade", "telomere research peptide", "pineal tetrapeptide"]
+    "storage": "Keep lyophilized epithalon at -20°C in a sealed, moisture-barrier container away from light; handle briefly at ambient temperature.",
+    "keywords": [
+      "epithalon peptide",
+      "epithalon research grade",
+      "telomere research peptide",
+      "pineal tetrapeptide"
+    ],
+    "notFor": "Not the right item if you need epithalamin, the pineal peptide preparation this sequence was modeled on, or a longer synthetic fragment for comparative work. It is also the wrong choice if aspartimide-related isomers would confound your endpoint and the supplier cannot say whether the lot was tested for beta-aspartyl peptide. Confirm that level of detail first.",
+    "detail": [
+      "Epithalon is a four-residue peptide, Ala-Glu-Asp-Gly, with a formula weight of 390.4 Da. The sequence is short enough that almost every synthesis impurity is a deletion product — Ala-Glu-Asp, Glu-Asp-Gly and shorter chains — and one residue deserves particular attention: aspartic acid. Under the acidic conditions used for coupling and deprotection, Asp can cyclize to an aspartimide intermediate that reopens as the beta-linked (isoaspartyl) peptide. That isomer has the same mass as epithalon, often elutes close to it, and can behave differently in receptor and stability studies.",
+      "Because discarding it by HPLC alone is unreliable, the batch documentation should indicate how isomer content was addressed, alongside RP-HPLC purity, LC-MS mass confirmation and residual-solvent results. Epithalon has no aromatic residue, so ultraviolet detection is at 214 nm and peptide content is best supported by amino-acid analysis rather than absorbance at 280 nm. The acidic side chains also mean the material carries counter-ions: check whether the lot is an acetate or trifluoroacetate salt and what net peptide content is stated. Keep the lyophilized solid sealed at -20°C, dry and protected from light."
+    ],
+    "faq": [
+      {
+        "q": "What is epithalon derived from?",
+        "a": "It is a synthetic tetrapeptide, Ala-Glu-Asp-Gly, modeled on the pineal peptide epithalamin. It is produced by solid-phase synthesis rather than extracted from tissue, so the batch is a defined single sequence, not a biological extract."
+      },
+      {
+        "q": "Why is aspartic acid a concern in this sequence?",
+        "a": "Asp can form a cyclic aspartimide during synthesis and reopen as a beta-linked isoaspartyl isomer. That product is isobaric with epithalon and can co-elute, so mass confirmation alone may not distinguish it; the supplier should describe how isomer content is controlled."
+      },
+      {
+        "q": "How is epithalon quantitated without aromatic residues?",
+        "a": "There is no tryptophan or tyrosine to absorb at 280 nm, so purity is monitored at 214 nm and net peptide content is normally supported by amino-acid analysis. The COA should state which basis the content value uses."
+      }
+    ]
   },
   {
     "slug": "cjc-1295-with-dac",
@@ -248,11 +734,42 @@
     "category": "GH Axis Peptides",
     "image": "p-cjc-1295-with-dac.webp",
     "summary": "Long-acting GHRH analogue with a drug-affinity complex for studying sustained growth hormone axis stimulation in laboratory research.",
+    "metaDescription": "Long-acting GHRH analogue with a drug-affinity complex for studying sustained growth hormone axis stimulation in laboratory research. Batch COA included.",
     "description": "CJC-1295 with DAC is a 30-amino-acid analogue of growth hormone-releasing hormone modified at the N-terminus for proteolytic resistance and carrying a Drug Affinity Complex, a maleimidopropionyl linker that can conjugate to serum albumin in biological systems. This conjugation markedly extends its circulating presence in experimental animals, making it a preferred tool when researchers need prolonged GHRH-receptor engagement rather than transient stimulation. Applications include studies of growth hormone pulsatility, IGF-1 production over extended time courses, and comparisons of acute versus sustained secretagogue exposure on metabolic endpoints. Synthesis and characterization of the DAC-bearing peptide are demanding: incomplete linker incorporation, maleimide hydrolysis, or albumin-conjugate instability can alter apparent potency. Shandong Shengyuan controls these variables through RP-HPLC purity certification at 99.4% or higher, LC-MS confirmation of the intact conjugate-forming peptide, and stability-directed lyophilization. The material is supplied for research use only and is not intended for human or veterinary use.",
-    "applications": ["Sustained GHRH receptor studies", "GH pulsatility models", "IGF-1 time-course research", "Albumin conjugation studies", "Secretagogue comparison assays"],
+    "applications": [
+      "Sustained GHRH receptor studies",
+      "GH pulsatility models",
+      "IGF-1 time-course research",
+      "Albumin conjugation studies",
+      "Secretagogue comparison assays"
+    ],
     "sequence": null,
-    "storage": "Store at -20\u00b0C in a dry, light-protected container; avoid repeated freeze-thaw cycling of reconstituted material.",
-    "keywords": ["CJC-1295 with DAC", "CJC-1295 DAC peptide", "long-acting GHRH analogue", "drug affinity complex peptide"]
+    "storage": "Store at -20°C in a dry, light-protected container; avoid repeated freeze-thaw cycling of reconstituted material.",
+    "keywords": [
+      "CJC-1295 with DAC",
+      "CJC-1295 DAC peptide",
+      "long-acting GHRH analogue",
+      "drug affinity complex peptide"
+    ],
+    "notFor": "Not the right item if your design needs a transient GHRH signal or a clean washout between exposures; the albumin-binding linker is built for persistence, not for short pulses. It is also unsuitable if you need the unconjugated 29-residue analogue for comparison, or if the lot cannot document linker occupancy, since a batch containing unconjugated peptide will not behave as labeled.",
+    "detail": [
+      "CJC-1295 with DAC is the 30-residue GHRH analogue, 3647.2 Da, carrying a maleimidopropionyl drug-affinity complex at the N-terminus. The chemistry is the specification. The maleimide reacts with thiols, notably cysteine-34 of albumin, and that conjugation is what extends the peptide's presence in experimental systems. It also means the linker is a reactive group, not an inert tag: hydrolysis to maleamic acid adds water mass, and incomplete linker incorporation yields material indistinguishable in name from the intended product but different in mass. Intact mass and its impurity profile therefore carry as much weight as the purity percentage.",
+      "On the COA, look for the mass of the intact conjugate-forming peptide, not just a purity figure; the gap between 3647.2 Da and the unconjugated 3368.0 Da chain is the check that the DAC is present. Ask whether linker-related species were assessed, since hydrolyzed and unincorporated forms can sit close to the main peak. Peptide content matters as well: the vial contains water, counter-ion and residual solvent, and the maleimide is susceptible to moisture during storage. Keep the lyophilized solid sealed at -20°C in the dark and minimize repeated freeze-thaw cycles."
+    ],
+    "faq": [
+      {
+        "q": "What does the DAC group do?",
+        "a": "It is a maleimidopropionyl linker that can conjugate to albumin thiols in biological systems, extending the peptide's circulating presence. In the vial it is simply part of the molecule; conjugation happens in situ, which is why lot-to-lot linker integrity matters."
+      },
+      {
+        "q": "How is CJC-1295 with DAC distinguished from the no-DAC variant?",
+        "a": "By mass. The DAC form is 3647.2 Da and the unconjugated 29-residue analogue is 3368.0 Da; LC-MS of the intact peptide should resolve the two. Both entries share a catalogue CAS number, so identity checks should not rest on CAS alone."
+      },
+      {
+        "q": "What happens if the maleimide hydrolyzes?",
+        "a": "Hydrolysis adds water across the maleimide to give maleamic acid, a species that conjugates poorly and differs from the intact peptide by roughly 18 Da. It is one reason to ask for intact-mass data and to store the lyophilized powder dry."
+      }
+    ]
   },
   {
     "slug": "cjc-1295-no-dac",
@@ -262,12 +779,43 @@
     "purity": "99.7%",
     "category": "GH Axis Peptides",
     "image": "p-cjc-1295-no-dac.webp",
-    "summary": "Modified GRF(1\u201329) peptide for short-acting growth hormone secretagogue studies and GH axis pharmacology research in the laboratory.",
-    "description": "CJC-1295 NO DAC is the non-conjugated form of the CJC-1295 series, a 29-amino-acid growth hormone-releasing hormone analogue sometimes referred to as modified GRF(1\u201329). Engineered substitutions in the native sequence protect against rapid enzymatic breakdown, giving the peptide improved stability relative to native GRF while retaining a comparatively short duration of action. Researchers select it for studies of acute GHRH-receptor signaling, growth hormone release kinetics, and dose-response mapping in pituitary cell assays and small-animal models. It is also used as a control alongside the DAC-conjugated variant to compare the pharmacodynamic consequences of albumin conjugation. Quality considerations include deamidation of asparagine residues during synthesis or storage, oxidation of methionine, and truncation products that alter receptor activation. Shandong Shengyuan verifies every batch by RP-HPLC at 99.7% purity or higher, high-resolution LC-MS, and peptide-content quantification, shipping each lot lyophilized with complete batch documentation. For research use only; not for human or veterinary use.",
-    "applications": ["Acute GHRH signaling assays", "GH release kinetics studies", "Dose-response mapping", "Modified GRF stability research", "Pituitary pharmacology"],
+    "summary": "Modified GRF(1–29) peptide for short-acting growth hormone secretagogue studies and GH axis pharmacology research in the laboratory.",
+    "metaDescription": "Modified GRF(1–29) peptide for short-acting growth hormone secretagogue studies and GH axis pharmacology research in the laboratory. Batch COA included.",
+    "description": "CJC-1295 NO DAC is the non-conjugated form of the CJC-1295 series, a 29-amino-acid growth hormone-releasing hormone analogue sometimes referred to as modified GRF(1–29). Engineered substitutions in the native sequence protect against rapid enzymatic breakdown, giving the peptide improved stability relative to native GRF while retaining a comparatively short duration of action. Researchers select it for studies of acute GHRH-receptor signaling, growth hormone release kinetics, and dose-response mapping in pituitary cell assays and small-animal models. It is also used as a control alongside the DAC-conjugated variant to compare the pharmacodynamic consequences of albumin conjugation. Quality considerations include deamidation of asparagine residues during synthesis or storage, oxidation of methionine, and truncation products that alter receptor activation. Shandong Shengyuan verifies every batch by RP-HPLC at 99.7% purity or higher, high-resolution LC-MS, and peptide-content quantification, shipping each lot lyophilized with complete batch documentation. For research use only; not for human or veterinary use.",
+    "applications": [
+      "Acute GHRH signaling assays",
+      "GH release kinetics studies",
+      "Dose-response mapping",
+      "Modified GRF stability research",
+      "Pituitary pharmacology"
+    ],
     "sequence": null,
-    "storage": "Store lyophilized powder at -20\u00b0C under desiccant and away from light; equilibrate to room temperature before opening to prevent condensation.",
-    "keywords": ["CJC-1295 no DAC", "modified GRF 1-29", "CJC-1295 without DAC", "GHRH analogue research peptide"]
+    "storage": "Store lyophilized powder at -20°C under desiccant and away from light; equilibrate to room temperature before opening to prevent condensation.",
+    "keywords": [
+      "CJC-1295 no DAC",
+      "modified GRF 1-29",
+      "CJC-1295 without DAC",
+      "GHRH analogue research peptide"
+    ],
+    "notFor": "Not the right item if your protocol needs sustained receptor exposure across long collection windows; that is what the DAC-conjugated analogue is for. It is also the wrong control if the two variants come from different lots or are compared at unmatched content rather than matched mass. And it is not a substitute for full-length native GHRH in studies of the 44-residue hormone.",
+    "detail": [
+      "CJC-1295 NO DAC is modified GRF(1–29): 29 residues, 3368.0 Da, with substitutions placed where native GHRH is most exposed to rapid enzymatic breakdown. Those changes buy stability without the albumin-binding linker, so the peptide retains a comparatively short window of activity, useful when you want to resolve acute kinetics rather than a prolonged signal. Two residues dominate the impurity profile. Methionine is oxidation-prone and adds 16 Da; asparagine deamidates through a succinimide intermediate, shifting mass and charge and potentially creating altered-conformation species.",
+      "Truncation products are the third family to watch: missing one or two residues from either end can produce a peptide that still binds but signals differently, and it will appear as a closely eluting impurity. A useful COA therefore combines RP-HPLC purity with high-resolution intact mass, and where available a peptide-content figure, because the dry powder includes counter-ion and moisture. Store the lyophilized solid at -20°C under desiccant, protected from light, and let the vial equilibrate to room temperature before opening so condensation does not introduce water into the batch."
+    ],
+    "faq": [
+      {
+        "q": "What does 'no DAC' mean?",
+        "a": "The peptide carries the modified GRF(1–29) sequence of the CJC-1295 series but without the maleimidopropionyl drug-affinity complex, so it lacks the albumin-binding extension the DAC form relies on. It is the shorter-acting variant of the pair."
+      },
+      {
+        "q": "Why does the sequence include non-natural substitutions?",
+        "a": "Native GHRH is broken down quickly in biological fluids. The substitutions in GRF(1–29) are positioned to slow that enzymatic degradation while retaining GHRH-receptor activation, which makes the analogue more workable for in vitro and short-window studies."
+      },
+      {
+        "q": "Which impurities are most relevant when evaluating a lot?",
+        "a": "Methionine oxidation, asparagine deamidation and truncated chains. Oxidation and deamidation shift mass by small amounts; truncations change length. Together they justify reading the intact-mass data with the chromatogram rather than relying on purity alone."
+      }
+    ]
   },
   {
     "slug": "cjc-1295-no-dac-plus-ipamorelin",
@@ -277,12 +825,43 @@
     "purity": "99.3%",
     "category": "GH Axis Peptides",
     "image": "p-cjc-1295-no-dac-plus-ipamorelin.webp",
-    "summary": "Research blend of modified GRF(1\u201329) and the ghrelin-receptor agonist ipamorelin for combined growth hormone secretagogue studies.",
-    "description": "This blend combines CJC-1295 NO DAC (modified GRF 1\u201329), a GHRH-receptor agonist, with ipamorelin, a ghrelin-receptor (GHS-R1a) agonist. The two peptides stimulate growth hormone release through complementary receptor mechanisms: GHRH-receptor activation primes somatotrophs, while ghrelin-receptor signaling adds a parallel secretagogue input, a combination commonly studied for additive effects on growth hormone output and downstream IGF-1 responses. Researchers use this fixed-ratio blend to simplify formulation logistics in long-term preclinical protocols and to examine synergy between the two pathways. Blend quality requires more than individual peptide purity: accurate stoichiometry, absence of cross-contamination, and physical compatibility after lyophilization all affect reproducibility. Shandong Shengyuan prepares the blend from individually certified components, confirms component identity and ratio by LC-MS, and reports 99.3% combined RP-HPLC purity or higher. The lyophilized product is provided for research use only and is not intended for human or veterinary use.",
-    "applications": ["Combined GHS-R1a and GHRH assays", "GH synergy studies", "Longitudinal IGF-1 research", "Secretagogue pathway crosstalk", "Preclinical GH axis protocols"],
+    "summary": "Research blend of modified GRF(1–29) and the ghrelin-receptor agonist ipamorelin for combined growth hormone secretagogue studies.",
+    "metaDescription": "Research blend of modified GRF(1–29) and the ghrelin-receptor agonist ipamorelin for combined growth hormone secretagogue studies. Batch COA included.",
+    "description": "This blend combines CJC-1295 NO DAC (modified GRF 1–29), a GHRH-receptor agonist, with ipamorelin, a ghrelin-receptor (GHS-R1a) agonist. The two peptides stimulate growth hormone release through complementary receptor mechanisms: GHRH-receptor activation primes somatotrophs, while ghrelin-receptor signaling adds a parallel secretagogue input, a combination commonly studied for additive effects on growth hormone output and downstream IGF-1 responses. Researchers use this fixed-ratio blend to simplify formulation logistics in long-term preclinical protocols and to examine synergy between the two pathways. Blend quality requires more than individual peptide purity: accurate stoichiometry, absence of cross-contamination, and physical compatibility after lyophilization all affect reproducibility. Shandong Shengyuan prepares the blend from individually certified components, confirms component identity and ratio by LC-MS, and reports 99.3% combined RP-HPLC purity or higher. The lyophilized product is provided for research use only and is not intended for human or veterinary use.",
+    "applications": [
+      "Combined GHS-R1a and GHRH assays",
+      "GH synergy studies",
+      "Longitudinal IGF-1 research",
+      "Secretagogue pathway crosstalk",
+      "Preclinical GH axis protocols"
+    ],
     "sequence": null,
-    "storage": "Store the lyophilized blend at -20\u00b0C in a dry, light-protected container; keep sealed between uses to preserve ratio integrity.",
-    "keywords": ["CJC-1295 ipamorelin blend", "modified GRF ipamorelin blend", "GH secretagogue blend", "CJC ipamorelin research"]
+    "storage": "Store the lyophilized blend at -20°C in a dry, light-protected container; keep sealed between uses to preserve ratio integrity.",
+    "keywords": [
+      "CJC-1295 ipamorelin blend",
+      "modified GRF ipamorelin blend",
+      "GH secretagogue blend",
+      "CJC ipamorelin research"
+    ],
+    "notFor": "Not the right item if you need to vary the two components independently, run single-peptide control arms, or test a different ratio; a fixed-ratio blend cannot do any of those. It is also a poor fit if your detection method cannot separate a 29-residue GHRH analogue from a much smaller ghrelin-receptor agonist, or if the lot documentation leaves the component ratio unstated.",
+    "detail": [
+      "Two different chemistries share one vial. The GHRH component is the 29-residue modified GRF(1–29) sequence; ipamorelin is a much smaller ghrelin-receptor agonist with a C-terminal amide and non-proteinogenic residues, including aminoisobutyric acid (Aib) and D-configured aromatic amino acids. The 4079.8 Da figure in the listing corresponds to the combined mass of the two components rather than a single chain, so it cannot be read as one molecular species. Any identity check must look for two intact masses and confirm that each belongs to the expected component, not simply that one peak is present.",
+      "Blend quality is a ratio question before it is a purity question. A combined 99.3% HPLC figure says the UV-active material is largely intact peptide; it does not say the two components are present in the intended proportion, and co-elution or partial overlap can hide imbalance. Ask for the component ratio on the COA and for how it was measured. Ipamorelin's amide and unnatural residues also mean its mass and fragmentation differ from a standard proteolytic digestion map, so the LC-MS method should be suited to both species. Store sealed at -20°C to protect ratio integrity and moisture."
+    ],
+    "faq": [
+      {
+        "q": "What is the MW of this blend?",
+        "a": "The catalogue lists 4079.8 Da, which reflects the combined mass of both peptides rather than one molecule. Confirm each component by its own intact mass by LC-MS; a single value cannot characterize a two-species blend."
+      },
+      {
+        "q": "What ratio are the components supplied in?",
+        "a": "The listing describes a fixed-ratio blend but does not publish individual quantities. Ask for the component ratio on the batch COA and for the method used to determine it, particularly if you plan to compare results across lots."
+      },
+      {
+        "q": "Which receptor pathways does the blend address?",
+        "a": "The GHRH component acts at the GHRH receptor and ipamorelin at the ghrelin receptor, GHS-R1a. The pair is used to study parallel secretagogue input and pathway crosstalk in GH-axis models."
+      }
+    ]
   },
   {
     "slug": "bpc-157",
@@ -294,10 +873,40 @@
     "image": "p-bpc-157.webp",
     "summary": "Synthetic gastric-juice-derived pentadecapeptide widely investigated for tissue-repair, angiogenesis, and gastrointestinal research applications in laboratory models.",
     "description": "BPC-157 is a synthetic pentadecapeptide with the sequence Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val, derived from a protective protein found in gastric juice. It has become one of the most extensively studied short peptides in tissue-repair research, with preclinical publications examining its influence on tendon and ligament healing, angiogenesis, gastrointestinal mucosal integrity, and recovery from experimental tissue injury. The peptide is water-soluble and stable across a wide pH range, properties researchers attribute to its proline-rich, charge-balanced design. Nevertheless, synthesis purity remains decisive: the sequence contains repeated proline and glycine units that favor deletion products, diketopiperazine formation, and chain-extension errors, all of which can contaminate material without obvious visual cues. Shandong Shengyuan manufactures BPC-157 under validated solid-phase conditions and releases each batch after RP-HPLC purity of 99.4% or higher, LC-MS sequence verification, and residual-solvent analysis. Lyophilized powder is supplied for research use only; not for human or veterinary use.",
-    "applications": ["Tendon and ligament healing models", "Angiogenesis research", "Gastrointestinal mucosal studies", "Wound repair assays", "Cytoprotection research"],
+    "applications": [
+      "Tendon and ligament healing models",
+      "Angiogenesis research",
+      "Gastrointestinal mucosal studies",
+      "Wound repair assays",
+      "Cytoprotection research"
+    ],
     "sequence": "Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val",
-    "storage": "Store at -20\u00b0C in a sealed, desiccated vial protected from light; the peptide remains stable across a wide pH range once in solution.",
-    "keywords": ["BPC-157 peptide", "pentadecapeptide BPC-157", "BPC-157 research grade", "gastric juice peptide research"]
+    "storage": "Store at -20°C in a sealed, desiccated vial protected from light; the peptide remains stable across a wide pH range once in solution.",
+    "keywords": [
+      "BPC-157 peptide",
+      "pentadecapeptide BPC-157",
+      "BPC-157 research grade",
+      "gastric juice peptide research"
+    ],
+    "notFor": "Not the right item if you need the native gastric protein from which the sequence was derived, or a larger intact protein for structural work. It is also a poor choice if your assay is sensitive to trifluoroacetate and the lot does not state its counter-ion, or if you require sequence-verified content on a peptide basis; those details must come from the batch documentation.",
+    "detail": [
+      "BPC-157 is a 15-residue pentadecapeptide, Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val, with a formula weight of 1419.6 Da. The sequence explains its analytical behavior. Three consecutive prolines and several glycines make the chain flexible and synthesis-prone to deletion and chain-extension errors, and proline junctions can generate diketopiperazines during cleavage. There is also no aromatic residue anywhere in the sequence, so ultraviolet quantitation at 280 nm is not available; purity is followed at 214 nm and content is usually supported by amino-acid analysis.",
+      "Because the peptide is freely water-soluble and tolerant of a wide pH range, a lot can look clean in solution while carrying deletion, chain-extended or diketopiperazine species. Check that the batch record pairs RP-HPLC purity with intact-mass confirmation near 1419.6 Da, and that peptide content is reported on a peptide basis rather than simply as dry-powder mass; water and counter-ion can account for much of the fill. Also confirm the salt form, acetate or trifluoroacetate, and store the sealed powder at -20°C under desiccant."
+    ],
+    "faq": [
+      {
+        "q": "Where does the BPC-157 sequence come from?",
+        "a": "It is a synthetic 15-residue sequence modeled on a protective fragment identified in gastric juice. The research peptide is manufactured by solid-phase synthesis and purified chromatographically; it is not an extract or isolate from gastric tissue."
+      },
+      {
+        "q": "Why is a proline-rich sequence hard to make?",
+        "a": "Repeated prolines and glycines slow coupling and favor deletion peptides, chain extension and diketopiperazine formation. Those species sit close to the target on HPLC, so sequence confirmation by mass is used alongside purity."
+      },
+      {
+        "q": "What should I verify on a BPC-157 COA?",
+        "a": "Purity by RP-HPLC at 214 nm, intact mass near 1419.6 Da, the counter-ion, and whether content is expressed on a peptide basis. Those fields together describe how much of the vial is the intended peptide."
+      }
+    ]
   },
   {
     "slug": "bbkg80",
@@ -309,10 +918,40 @@
     "image": "p-bbkg80.webp",
     "summary": "Four-peptide research blend combining BPC-157, GHK-Cu, TB-500, and KPV for multi-target studies of tissue repair and inflammatory signaling.",
     "description": "BBKG80 is a defined four-peptide blend composed of BPC-157 (Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val), GHK-Cu (Gly-His-Lys-Cu), TB-500 (LKKTETQEKQAGDAGE), and KPV (Lys-Pro-Val). The combination brings together peptides associated with complementary mechanisms in tissue-repair research: BPC-157 for angiogenic and mucosal-healing studies, GHK-Cu for copper-dependent tissue remodeling, TB-500 for actin-cytoskeleton and cell-migration work, and KPV for studies of inflammatory signaling. Researchers adopt blends like this to reduce handling steps in multi-analyte preclinical protocols and to test whether co-administration produces distinct outcomes from single-peptide administration. Reproducibility depends on verified component ratios, absence of cross-reactivity, and consistent lyophilization across four distinct chemistries. Shandong Shengyuan formulates BBKG80 from individually certified components and reports 99.3% combined purity or higher with LC-MS confirmation of all four species. Provided for research use only; not for human or veterinary use.",
-    "applications": ["Multi-peptide tissue repair protocols", "Angiogenesis and migration studies", "Inflammatory signaling research", "Copper-dependent remodeling assays", "Combinatorial peptide studies"],
+    "applications": [
+      "Multi-peptide tissue repair protocols",
+      "Angiogenesis and migration studies",
+      "Inflammatory signaling research",
+      "Copper-dependent remodeling assays",
+      "Combinatorial peptide studies"
+    ],
     "sequence": "BPC157: Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val | GHK-CU: Gly-His-Lys-Cu | TB500: LKKTETQEKQAGDAGE | KPV: Lys-Pro-Val",
-    "storage": "Store the lyophilized blend at -20\u00b0C in a moisture-barrier, light-protected container; reseal immediately after use to protect the copper component.",
-    "keywords": ["BBKG80 blend", "BPC-157 TB-500 GHK-Cu KPV blend", "four-peptide blend", "peptide blend research"]
+    "storage": "Store the lyophilized blend at -20°C in a moisture-barrier, light-protected container; reseal immediately after use to protect the copper component.",
+    "keywords": [
+      "BBKG80 blend",
+      "BPC-157 TB-500 GHK-Cu KPV blend",
+      "four-peptide blend",
+      "peptide blend research"
+    ],
+    "notFor": "Not the right item if you need to change the ratio of any one component or test each peptide separately; a four-component blend cannot support that design. It is also the wrong choice if your protocol cannot tolerate copper, if a three-peptide version without KPV would answer the question, or if the lot documentation leaves ratios and copper content unstated.",
+    "detail": [
+      "BBKG80 contains four species spanning very different sizes and chemistries: BPC-157 and KPV are short linear peptides, TB-500 is a 16-residue thymosin beta-4 fragment, and GHK-Cu is a copper(II) chelate. That spread is the central analytical problem. The 7460.2 Da listing is a blend-level value, not the mass of a single molecule, so identity must be established component by component: each expected intact mass, and separately a copper assay for GHK-Cu. One chromatogram at one wavelength will not resolve four sequences, and none carries a tryptophan or tyrosine for 280 nm quantitation.",
+      "Ratio and attribution are the next checks. The listing names all four peptides but does not publish individual quantities, so the batch COA should state the component ratio and how it was measured. Mass share matters too: a given weight of KPV or GHK-Cu represents far more molecules than the same weight of the TB-500 fragment. Copper is the other variable; GHK-Cu's copper content must be confirmed on the lot, and its hygroscopic, metallated character complicates co-lyophilization. Confirm four intact masses, copper content and ratio before treating a lot as comparable to a previous one. Store sealed at -20°C."
+    ],
+    "faq": [
+      {
+        "q": "Which peptides are in BBKG80?",
+        "a": "Four: BPC-157, GHK-Cu, TB-500 and KPV. Each is a distinct sequence, and GHK-Cu is a copper chelate rather than a plain linear peptide, so the blend contains both metallated and non-metallated species."
+      },
+      {
+        "q": "What ratio are the four components in?",
+        "a": "The catalogue does not publish individual quantities for BBKG80. Ask for the component ratio and its measurement method on the batch COA, since ratio drives interpretation of any combined-effect experiment more than the combined purity figure does."
+      },
+      {
+        "q": "How is GHK-Cu verified inside a blend?",
+        "a": "By a copper assay in addition to peptide mass data. The other components are linear peptides, so intact-mass confirmation of each sequence plus a copper value for GHK-Cu gives a more complete picture than combined RP-HPLC purity alone."
+      }
+    ]
   },
   {
     "slug": "bpc-157-ghk-cu-tb500-blend",
@@ -323,11 +962,42 @@
     "category": "Healing & Recovery",
     "image": "p-bpc-157-ghk-cu-tb500-blend.webp",
     "summary": "Fixed-ratio research blend of BPC-157, GHK-Cu, and TB-500 for combined tissue-repair and regenerative biology studies.",
+    "metaDescription": "Fixed-ratio research blend of BPC-157, GHK-Cu and TB-500 for combined tissue-repair and regenerative biology studies, with a batch-specific COA.",
     "description": "This fixed-ratio blend supplies BPC-157, GHK-Cu, and TB-500 in a 10:50:10 milligram ratio for researchers examining combinatorial effects in tissue-repair and regenerative biology. Each component contributes a distinct mechanistic angle: BPC-157 is studied for angiogenesis and mucosal healing, GHK-Cu for copper-dependent matrix remodeling and collagen-related signaling, and TB-500 for actin dynamics and cell migration. Blending the three peptides allows laboratories to standardize multi-peptide study arms without per-peptide weighing, reducing variability across experimental cohorts. Because GHK-Cu is a metallated complex while BPC-157 and TB-500 are linear peptides, the formulation must control metal-peptide interactions, moisture uptake, and ratio accuracy during lyophilization. Shandong Shengyuan prepares this blend in a controlled environment, verifies component identities by LC-MS, confirms ratio and 99.3% combined RP-HPLC purity or higher, and documents each batch on its certificate of analysis. For research use only; not intended for human or veterinary use.",
-    "applications": ["Tissue repair research", "Vascular remodeling studies", "Cell migration assays", "Regenerative biology models", "Multi-peptide protocol standardization"],
+    "applications": [
+      "Tissue repair research",
+      "Vascular remodeling studies",
+      "Cell migration assays",
+      "Regenerative biology models",
+      "Multi-peptide protocol standardization"
+    ],
     "sequence": "blend: BPC157, GHK-Cu, TB500",
-    "storage": "Store at -20\u00b0C in a sealed, desiccated container away from light; protect the GHK-Cu component from moisture uptake between uses.",
-    "keywords": ["BPC-157 GHK-Cu TB-500 blend", "triple peptide blend", "tissue repair peptide blend", "peptide combination research"]
+    "storage": "Store at -20°C in a sealed, desiccated container away from light; protect the GHK-Cu component from moisture uptake between uses.",
+    "keywords": [
+      "BPC-157 GHK-Cu TB-500 blend",
+      "triple peptide blend",
+      "tissue repair peptide blend",
+      "peptide combination research"
+    ],
+    "notFor": "Not the right item if you want an equimolar mixture: the label specifies a 10:50:10 milligram ratio, which gives GHK-Cu a much larger molar share than the two bigger peptides. It is also unsuitable if you need to adjust one component independently, or if your assay cannot tolerate copper.",
+    "detail": [
+      "The label gives the ratio directly: 10 mg BPC-157, 50 mg GHK-Cu and 10 mg TB-500, a 1:5:1 mass formulation implying 70 mg of peptide per vial. Because GHK-Cu is the smallest component by far, that mass ratio is not a molar ratio; fifty milligrams of the tripeptide complex represents many more molecules than ten milligrams of the pentadecapeptide or of the TB-500 fragment. When you report or compare blend results, state concentrations on a molar basis and check that the COA reconciles per-component mass with fill weight.",
+      "The mixed chemistry sets the quality checks. GHK-Cu is a hygroscopic metal chelate; BPC-157 and TB-500 are linear peptides with different solubility. Co-lyophilization can produce a cake that looks uniform while the copper complex settles unevenly, so ask how homogeneity and ratio were demonstrated, and look for separate intact masses plus a copper value. The 6787.0 Da listing is a blend-level figure, not a species mass. Also confirm whether the stated milligram amounts are peptide content or total powder weight. Store sealed at -20°C and protect from moisture."
+    ],
+    "faq": [
+      {
+        "q": "What does 10mg+50mg+10mg mean here?",
+        "a": "It is the nominal fill of each component in the vial: 10 mg BPC-157, 50 mg GHK-Cu and 10 mg TB-500, 70 mg in total. It is a mass ratio (1:5:1), not a molar ratio, so GHK-Cu dominates on a molar basis."
+      },
+      {
+        "q": "Why does GHK-Cu dominate this blend on a molar basis?",
+        "a": "Its formula weight, 403.9 Da, is well under a third that of BPC-157 and smaller still than the TB-500 fragment. At 50 mg it contributes far more molecules than the other two components at 10 mg each, which matters when interpreting combined effects."
+      },
+      {
+        "q": "Why is the listed MW 6787.0 Da not a real molecular mass?",
+        "a": "A blend has no single molecular mass. The figure is a blend-level value used for catalogue comparison; identity should be confirmed by finding each component's own mass and a copper value on the batch documentation."
+      }
+    ]
   },
   {
     "slug": "bpc-157-tb500-blend",
@@ -338,11 +1008,42 @@
     "category": "Healing & Recovery",
     "image": "p-bpc-157-tb500-blend.webp",
     "summary": "Two-peptide research blend of BPC-157 and TB-500 for coordinated studies of tissue healing and cytoskeleton-related repair processes.",
+    "metaDescription": "Two-peptide research blend of BPC-157 and TB-500 for coordinated studies of tissue healing and cytoskeleton-related repair processes. Batch COA included.",
     "description": "This two-component blend combines BPC-157 and TB-500 in equal milligram amounts, offering a ready-to-use format for laboratories studying tissue repair across complementary endpoints. BPC-157 is investigated for its effects on angiogenesis, mucosal integrity, and connective-tissue healing, while TB-500, the thymosin beta-4 fragment, is studied for actin-cytoskeleton regulation, cell migration, and wound-closure behavior. Used together, the pair is of interest for protocols that track both vascular remodeling and cellular motility within the same experimental model. Formulation quality is the main technical challenge: the two peptides differ in solubility and hygroscopicity, and co-lyophilization must preserve accurate ratios without aggregation or moisture-driven degradation. Shandong Shengyuan manufactures this blend from individually qualified components, confirms both molecular species by LC-MS, and releases lots at 99.3% combined RP-HPLC purity or higher with batch-specific documentation. Supplied lyophilized for research use only; not for human or veterinary use.",
-    "applications": ["Wound-healing research", "Cytoskeleton and motility studies", "Vascular regeneration models", "Tissue recovery protocols", "Peptide combination studies"],
+    "applications": [
+      "Wound-healing research",
+      "Cytoskeleton and motility studies",
+      "Vascular regeneration models",
+      "Tissue recovery protocols",
+      "Peptide combination studies"
+    ],
     "sequence": "blend: BPC157, TB500",
-    "storage": "Keep lyophilized powder at -20\u00b0C in a dry, light-protected vial; handle under low humidity to preserve the co-lyophilized ratio.",
-    "keywords": ["BPC-157 TB-500 blend", "dual peptide blend", "healing research blend", "BPC TB-500 research"]
+    "storage": "Keep lyophilized powder at -20°C in a dry, light-protected vial; handle under low humidity to preserve the co-lyophilized ratio.",
+    "keywords": [
+      "BPC-157 TB-500 blend",
+      "dual peptide blend",
+      "healing research blend",
+      "BPC TB-500 research"
+    ],
+    "notFor": "Not the right item if you need one peptide without the other, or a ratio other than equal milligrams. It is also a poor fit if your analysis cannot distinguish BPC-157 from the TB-500 fragment by mass, since equal weights do not mean equal molar amounts, or if you require component-level content figures the batch documentation does not provide.",
+    "detail": [
+      "The blend pairs BPC-157, 1419.6 Da, with TB-500, the thymosin beta-4 fragment, in equal milligram amounts. Equal weight is not equal molarity: BPC-157 is the smaller peptide, so five milligrams of each supplies more BPC-157 molecules than TB-500 molecules. That gap matters when a protocol describes the blend as 1:1 without specifying whether the ratio is by mass or by moles. It also affects how each component is quantified, since the two differ in formula weight, solubility and hygroscopicity.",
+      "Co-lyophilization of two linear peptides with different solubility and moisture uptake is the main manufacturing variable. A cake can pass a combined purity check while the two species are unevenly distributed between top and bottom of the vial, or while one component has picked up water, so ask how ratio and homogeneity were confirmed and whether both intact masses were reported. The 6383.1 Da catalogue figure is a blend-level value, not a single molecular mass. Check whether stated content is per component or total, keep the sealed powder dry at -20°C, and handle it under low humidity."
+    ],
+    "faq": [
+      {
+        "q": "Is 'BPC 5mg + TB 5mg' a 1:1 molar blend?",
+        "a": "No. The ratio is 5 mg to 5 mg by mass, and the two peptides have different molecular weights, so the molar amounts are not equal. State the basis you use when describing the blend in methods."
+      },
+      {
+        "q": "What is TB-500 in this blend?",
+        "a": "It is the thymosin beta-4 fragment used in actin-cytoskeleton and cell-migration research. It is a linear peptide distinct from BPC-157, so each should be confirmed by its own intact mass in the batch LC-MS data."
+      },
+      {
+        "q": "Why does the catalogue list 6383.1 Da for the blend?",
+        "a": "A two-peptide blend has no single molecular mass. The value is a blend-level figure for catalogue comparison; identity is established from the individual component masses, not from the combined number."
+      }
+    ]
   },
   {
     "slug": "aod9604",
@@ -352,11 +1053,42 @@
     "purity": "99.3%",
     "category": "GLP-1 & Metabolic Research",
     "image": "p-aod9604.webp",
-    "summary": "Modified human growth hormone fragment (177\u2013191) investigated for lipolytic activity and metabolic pathway research in laboratory models.",
-    "description": "AOD9604 is a synthetic peptide based on the C-terminal 177\u2013191 region of human growth hormone, modified with a tyrosine addition at the N-terminus to improve stability and handling. Its design was guided by the observation that the lipolytic activity of growth hormone can be separated from its growth-promoting activity, and AOD9604 has consequently been studied as a probe for fat-mobilization pathways in adipose tissue. Preclinical research has examined its effects on lipolysis, fatty-acid oxidation, insulin-sensitivity parameters, and body-composition endpoints in diet-induced models of metabolic dysfunction. Structural fidelity is essential for interpreting such work: oxidation of methionine, deamidation, or loss of the terminal tyrosine can alter both stability and apparent activity. Shandong Shengyuan supplies AOD9604 at 99.3% RP-HPLC purity or higher, with LC-MS confirmation of the correct molecular mass and peptide-content analysis to normalize bioassay concentrations. The lyophilized peptide is offered strictly for research use only; not intended for human or veterinary use.",
-    "applications": ["Lipolysis and fat-mobilization research", "Adipocyte metabolism studies", "Fatty-acid oxidation assays", "Insulin sensitivity models", "hGH fragment structure-function research"],
+    "summary": "Modified human growth hormone fragment (177–191) investigated for lipolytic activity and metabolic pathway research in laboratory models.",
+    "metaDescription": "Modified human growth hormone fragment (177–191) studied for lipolytic activity and metabolic pathway research in laboratory models; CAS 221231-10-3.",
+    "description": "AOD9604 is a synthetic peptide based on the C-terminal 177–191 region of human growth hormone, modified with a tyrosine addition at the N-terminus to improve stability and handling. Its design was guided by the observation that the lipolytic activity of growth hormone can be separated from its growth-promoting activity, and AOD9604 has consequently been studied as a probe for fat-mobilization pathways in adipose tissue. Preclinical research has examined its effects on lipolysis, fatty-acid oxidation, insulin-sensitivity parameters, and body-composition endpoints in diet-induced models of metabolic dysfunction. Structural fidelity is essential for interpreting such work: disulfide mispairing, deamidation, or loss of the terminal tyrosine can alter both stability and apparent activity. Shandong Shengyuan supplies AOD9604 at 99.3% RP-HPLC purity or higher, with LC-MS confirmation of the correct molecular mass and peptide-content analysis to normalize bioassay concentrations. The lyophilized peptide is offered strictly for research use only; not intended for human or veterinary use.",
+    "applications": [
+      "Lipolysis and fat-mobilization research",
+      "Adipocyte metabolism studies",
+      "Fatty-acid oxidation assays",
+      "Insulin sensitivity models",
+      "hGH fragment structure-function research"
+    ],
     "sequence": null,
-    "storage": "Store lyophilized AOD9604 at -20\u00b0C in a sealed container with desiccant, protected from light; brief ambient handling during weighing is acceptable.",
-    "keywords": ["AOD9604 peptide", "hGH 177-191 fragment", "AOD9604 research grade", "lipolytic peptide research"]
+    "storage": "Store lyophilized AOD9604 at -20°C in a sealed container with desiccant, protected from light; brief ambient handling during weighing is acceptable.",
+    "keywords": [
+      "AOD9604 peptide",
+      "hGH 177-191 fragment",
+      "AOD9604 research grade",
+      "lipolytic peptide research"
+    ],
+    "notFor": "Not the right item if you need a GLP-1 receptor agonist: despite the catalogue category, AOD9604 is a growth-hormone C-terminal fragment and has no incretin sequence. It is also unsuitable if you need the full-length 22 kDa growth hormone, or if your detection method cannot distinguish reduced from intact disulfide forms.",
+    "detail": [
+      "AOD9604 is the 177–191 region of human growth hormone with a tyrosine added at the N-terminus, 16 residues and 1815.1 Da. The added tyrosine is analytically useful: it supplies the only strong 280 nm chromophore, so UV quantitation depends on its integrity, while the two cysteines form an intramolecular disulfide that defines the peptide's folded form. Reduced, scrambled or disulfide-linked dimeric species have different masses and different behavior, and loss of the terminal tyrosine shifts both mass and absorbance.",
+      "Batch documentation should show intact mass for the disulfide-bonded form, with any reduced species or dimer accounted for, alongside RP-HPLC purity. Glutamine deamidation is a slower background reaction that changes mass and charge and is worth asking about for older lots. Because the terminal tyrosine is the chromophore, a content value based on 280 nm absorbance will read low if that residue is lost; amino-acid analysis avoids that bias. Store the lyophilized solid sealed at -20°C with desiccant and protected from light."
+    ],
+    "faq": [
+      {
+        "q": "Is AOD9604 a GLP-1 agonist?",
+        "a": "No. It is a modified fragment of human growth hormone, residues 177–191 with an N-terminal tyrosine. The catalogue places it in metabolic research, but its sequence has no relation to GLP-1 or its receptor."
+      },
+      {
+        "q": "Why does the N-terminal tyrosine matter analytically?",
+        "a": "It is the only aromatic residue available for 280 nm detection, so it supports UV quantitation but also makes the measurement sensitive to loss of that residue. Mass confirmation and amino-acid analysis give independent support."
+      },
+      {
+        "q": "Does AOD9604 contain a disulfide bond?",
+        "a": "Yes. The two cysteine residues in the 16-residue sequence are disulfide-bonded, so batches should be checked for reduced, scrambled or dimeric forms in addition to purity. Intact mass near 1815.1 Da is the first check."
+      }
+    ]
   }
 ]

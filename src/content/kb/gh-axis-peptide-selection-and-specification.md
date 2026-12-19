@@ -93,6 +93,12 @@ Two failures are common and both are visible without a laboratory. The first is 
 7. Agree the retest period and change-control notification.
 8. Request a sample certificate from a recent batch before placing the order.
 
+## Our position
+
+**Name the receptor before you choose the analogue.** Sermorelin, tesamorelin and CJC-1295 differ in length, N-terminal modification and persistence, not in a single rankable potency, so a "strongest" comparison is a design question in disguise. Fix the receptor and the exposure window and the item mostly selects itself.
+
+**Blends trade attribution for convenience, and that trade is only worth making when the combination is the object of study.** For mechanism work the per-component specification — individual purity, ratio, homogeneity, two sets of results — costs less than an effect you cannot assign. And write DAC or no-DAC on the order: the two differ in mass and handling.
+
 ## Frequently Asked Questions
 
 ### Is tesamorelin stronger than sermorelin?
@@ -126,3 +132,8 @@ Sometimes, but not retroactively in a meaningful sense. The batch was released a
 <p><strong>Next step.</strong> Return to the [GH axis category hub](/gh-axis-peptides/) for the receptor map and the full product range, or send the receptor target, assay system and required quantity through the [contact form](/contact/) for a specification-matched quotation. Custom sequences and salt forms are handled through [custom peptide synthesis](/custom-peptide-synthesis/).
 
 Peptides are supplied for laboratory research only, not for human or veterinary use.
+
+## References
+
+- [ICH Q6B: Specifications — Test Procedures and Acceptance Criteria for Biotechnological/Biological Products](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf) — the specification-field framework used in the selection tables.
+- [ICH Q2(R2): Validation of Analytical Procedures](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf) — the validation framework behind the analytical methods listed.

@@ -1,6 +1,6 @@
 ---
 title: "Batch-Specific COA: Why Traceability Matters"
-description: "A COA without a batch number is a datasheet. What a batch identifier must link to — manufacturing record, release data, retained sample — and how to test it."
+description: "A COA without a batch number is a datasheet. What a batch identifier must link to — manufacturing record, release data, retained sample — and how to check."
 pubDate: 2026-11-05
 draft: false
 pillar: peptide-quality-documentation

@@ -76,3 +76,8 @@ If a certificate offers only a combined figure, ask for the two components. A su
 Amino-acid analysis assumes complete hydrolysis; sequences containing bulky or unusual residues can hydrolyse incompletely and under-report content. UV-based content depends on the accuracy of the extinction coefficient, which is calculated from the sequence and assumes no conformational effects. Neither method is exact, and a content figure is properly read as ±3–5 percentage points rather than as a precise value.
 
 Continue: [What mass spectrometry can and cannot confirm](/knowledge-base/what-mass-spectrometry-can-and-cannot-confirm/) — the third number on the certificate, and the one most often overstated.
+
+## References
+
+- [US Pharmacopeia: Chromatography](https://www.usp.org/chemical-medicines/chromatography) — general chapter resources on HPLC system suitability and purity assessment.
+- [ICH Q2(R2): Validation of Analytical Procedures](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf) — the validation framework referenced for chromatographic methods.

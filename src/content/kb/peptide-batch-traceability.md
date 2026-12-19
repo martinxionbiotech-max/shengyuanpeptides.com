@@ -1,6 +1,6 @@
 ---
 title: "Peptide Batch Traceability: Connecting Product to Records"
-description: "How traceability works in peptide procurement: batch numbers, sample identifiers, test documents, labels and shipping records — checking the chain end to end."
+description: "How traceability works in peptide procurement: batch numbers, sample identifiers, test documents, labels and shipping records — checked end to end."
 pubDate: 2026-10-28
 draft: false
 ---
@@ -80,6 +80,12 @@ On repeat orders, ask about change control between batches: has the manufacturin
 
 Also confirm how long records are retained, and what happens to your traceability trail if the supplier changes its own sourcing. Some buyers write record-retention expectations into the contract; at minimum, the supplier should state its retention period in writing.
 
+## Our position
+
+**A batch number on a label is a starting point; traceability is the ability to walk the chain in both directions.** Ask for all four identifiers on the first order — batch, sample, report, shipment — because a supplier that can only produce a batch number has a label, not a system.
+
+**Repackaging, relabelling and blending are legitimate when documented.** The question is never whether it happened but where the record of it is; the same act without a record severs the vial from its test data. On a repeat order, treat a change of site as a change of product.
+
 ## Frequently Asked Questions
 
 **What is the difference between a batch number and a lot number?**
@@ -101,3 +107,7 @@ Stop and investigate before using the material. A mismatch means the documentati
 Traceability is what turns a folder of certificates into evidence about the material you actually received. The identifiers are simple — batch, sample, report, shipment — and the checkpoints are simple too: before the order, after delivery, and between repeat orders.
 
 A supplier that treats the chain as routine is also the supplier that can investigate a problem when one appears. For the audit methods that verify these records in practice, see [how to audit a peptide supplier](/knowledge-base/how-to-audit-a-peptide-supplier/), and for the pre-order verification steps, the [due diligence checklist](/knowledge-base/peptide-supplier-due-diligence-checklist/).
+
+## References
+
+- [ICH Q7: GMP Guide for Active Pharmaceutical Ingredients](https://database.ich.org/sites/default/files/Q7_Guideline.pdf) — the batch-record expectations traceability is built on.

@@ -74,3 +74,7 @@ If identity matters for your work — and for a receptor-binding study or an imm
 3. For disulfide-containing peptides, a statement of the pairing and the method used to confirm it.
 
 If a supplier cannot produce the first, the rest is unlikely to exist. See also [analytical method limitations](/knowledge-base/analytical-method-limitations-peptide-testing/) for the cases where neither HPLC nor MS will settle the question.
+
+## References
+
+- [ICH Q6B: Specifications — Test Procedures and Acceptance Criteria for Biotechnological/Biological Products](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf) — the identity and characterisation expectations referenced for mass confirmation.

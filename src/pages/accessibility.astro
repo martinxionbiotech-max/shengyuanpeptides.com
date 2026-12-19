@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Accessibility Statement',
+  description: 'Accessibility statement for shengyuanpeptides.com — how we approach WCAG 2.2 AA, known limitations, and how to report a barrier.',
+};
+---
+
+<BaseLayout
+  jsonLd={jsonLd}
+  title="Accessibility Statement | Shengyuan Peptide"
+  description="Accessibility statement for shengyuanpeptides.com: our WCAG 2.2 AA approach, the features in place, known limitations and how to report a barrier."
+>
+  <div class="wrap article-shell">
+    <div class="article-header">
+      <h1>Accessibility Statement</h1>
+      <p class="lede">Last updated: December 2026</p>
+    </div>
+    <article>
+      <h2>Our Commitment</h2>
+      <p>
+        Shandong Shengyuan Peptide Technology Co., Ltd. operates shengyuanpeptides.com as a technical
+        and procurement resource for researchers and buyers. We aim to meet the
+        <a href="https://www.w3.org/TR/WCAG22/" rel="noopener">Web Content Accessibility Guidelines (WCAG) 2.2, Level AA</a>
+        for the site as it stands. This page states what is in place, what is not, and how to reach us
+        if something does not work for you.
+      </p>
+
+      <h2>What Is in Place</h2>
+      <ul>
+        <li>Semantic HTML landmarks (<code>header</code>, <code>main</code>, <code>footer</code>, <code>nav</code>) and a single <code>h1</code> per page.</li>
+        <li>A skip-to-content link, visible keyboard focus outlines, and a text/background palette chosen to meet the WCAG AA 4.5:1 contrast threshold.</li>
+        <li>Meaningful text alternatives on content images; decorative images are not announced.</li>
+        <li>Tables use header cells and scroll inside their own container at small widths rather than widening the page.</li>
+        <li>No content relies on colour alone, no autoplaying media, and no timing-based tasks.</li>
+        <li>Forms are the enquiry links (email / WhatsApp); there is no account or checkout flow on this site.</li>
+      </ul>
+
+      <h2>Known Limitations</h2>
+      <ul>
+        <li>Some dense data tables (specification matrices, COA field tables) are wide; at very small viewports they scroll horizontally inside their container rather than reflow.</li>
+        <li>Third-party destinations we link to (ISO, ICH, USP, WhatsApp, email clients) are outside our control and may have their own accessibility gaps.</li>
+        <li>Product images are photographs of vials and packaging; their alt text describes the item but cannot convey the label text in full. Batch and specification data are always repeated in page text.</li>
+      </ul>
+
+      <h2>How to Report a Barrier</h2>
+      <p>
+        Email <a href="mailto:aaron@shengyuanpeptides.com">aaron@shengyuanpeptides.com</a> with the page URL
+        and a short description of the problem. We aim to acknowledge reports within five business days
+        and to confirm a remediation plan or explain why a limitation stands.
+      </p>
+
+      <h2>Status of This Statement</h2>
+      <p>
+        This is a good-faith self-assessment, not a third-party audit or certification. We review it when
+        the site's template changes materially. Related pages:
+        <a href="/privacy-policy/">Privacy Policy</a> ·
+        <a href="/compliance/">Compliance &amp; Declarations</a> ·
+        <a href="/terms/">Terms &amp; Conditions</a>.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

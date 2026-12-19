@@ -80,3 +80,14 @@ dossier your procurement files need. The responsibility split is laid out in det
 [OEM page](/oem/), and the verification side — how a buyer checks those records — is covered in
 [how to evaluate a peptide supplier](/knowledge-base/how-to-evaluate-a-peptide-supplier/) and
 [peptide batch traceability](/knowledge-base/peptide-batch-traceability/).
+
+## Our position
+
+**The cheapest place to fix a hard sequence is the feasibility review, not the chromatogram.** A 40-residue hydrophobic sequence that returns no comment with its quote has been priced, not reviewed. We would rather quote higher and explain the aggregation risk than accept an order and meet it at purification.
+
+**Purity tier is a cost decision, not a quality decision.** Above 70% crude is the right purchase for some screening work and the wrong one for an assay sensitive to deletion sequences, so name the endpoint the material has to serve before choosing a tier.
+
+## References
+
+- [ICH Q7: GMP Guide for Active Pharmaceutical Ingredients](https://database.ich.org/sites/default/files/Q7_Guideline.pdf) — the manufacturing expectations referenced in the quality-system discussion.
+- [ICH Q2(R2): Validation of Analytical Procedures](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf) — the analytical validation framework behind the release tests.

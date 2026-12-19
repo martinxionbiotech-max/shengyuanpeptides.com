@@ -1,6 +1,6 @@
 ---
 title: "Batch-Specific COA: Fields Buyers Should Check"
-description: "A field-by-field guide to batch-specific certificates of analysis: identity, purity, peptide content, water, counterions and traceability."
+description: "A field-by-field guide to batch-specific certificates of analysis: identity, purity, peptide content, water, counterions and traceability tests."
 pubDate: 2026-11-09
 draft: false
 ---
@@ -145,6 +145,12 @@ An independent result on an unidentified sample does not verify the batch you re
 
 If a field is missing, do not fill it in with an assumption. Ask for the record or treat the batch as incomplete for the intended use.
 
+## Our position
+
+**A COA that cannot be tied to a batch number is a product description, not a record.** We check the batch identifier first, because every other field — mass, water, content, release decision — only matters if the document belongs to the material in front of you.
+
+**Method detail is the second gate, with one exception.** A 99% figure quoted without column, wavelength or integration basis cannot be compared with another supplier's 97%. But where the specification already fixes the method and the batch is a repeat order, a summary gradient is enough; the raw chromatogram is what we would ask for on a first or custom batch.
+
 ## Frequently Asked Questions
 
 **Can a COA be batch-specific without a batch number?**
@@ -170,3 +176,8 @@ No. A batch certificate is a product record. Certification is a separate claim w
 ## Next Step
 
 Review the [quality and batch traceability guide](/quality/) for the full release framework, or see the [COA page](/coa/) for the fields recorded on a certificate. For a specific batch, send the batch number and specification through the [contact form](/contact/).
+
+## References
+
+- [ICH Q6B: Specifications — Test Procedures and Acceptance Criteria for Biotechnological/Biological Products](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf) — the specification and characterisation expectations behind the COA field list.
+- [ICH Q2(R2): Validation of Analytical Procedures](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf) — the method-validation framework referenced for chromatographic results.

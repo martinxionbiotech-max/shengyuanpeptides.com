@@ -1,6 +1,6 @@
 ---
 title: "Evaluating a Peptide Supplier: What to Check First"
-description: "A B2B framework for evaluating peptide suppliers: business identity, quality systems, batch documentation, traceability, independent testing and continuity."
+description: "A B2B framework for evaluating peptide suppliers: business identity, quality systems, batch documentation, traceability, testing and continuity."
 pubDate: 2026-10-28
 draft: false
 pillar: peptide-supplier-evaluation
@@ -159,6 +159,12 @@ Supplier evaluation continues after the first order. A practical process has fou
 4. **Periodic review** — reassess performance, significant changes, complaints, recurring deviations, and the need for further testing or audits.
 
 The frequency and depth of reassessment should be proportionate to risk: a supplier of critical materials for regulated manufacturing requires substantially more oversight than one providing a noncritical research reagent. Keep records of decisions, supporting evidence, outstanding questions, and conditions attached to approval, so the qualification is explainable and repeatable when procurement staff change or a quality issue arises.
+
+## Our position
+
+**A supplier is qualified by records it can produce on demand, not by the folder it sends with the quotation.** We treat a certificate as shorthand whose scope has to be read: ISO 9001 covers a management system, a batch CoA covers one lot, and neither answers the other's question. Ask who manufactures, who tests and who releases the batch before weighting price.
+
+**A total scorecard score should never outvote a mandatory failure.** An unresolved identity mismatch or an unverifiable certificate disqualifies a supplier however well commercial terms score, so set mandatory requirements before the assessment begins and requalify on change rather than on the calendar.
 
 ## Frequently Asked Questions
 

@@ -54,9 +54,9 @@ def main():
         s = f.read_text(errors='ignore')
         title = re.search(r'<title[^>]*>(.*?)</title>', s, flags=re.S | re.I)
         title = html.unescape(re.sub(r'\s+', ' ', title.group(1)).strip()) if title else ''
-        desc = re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']*)', s, flags=re.I)
+        desc = re.search(r'<meta[^>]+name=["\']description["\'][^>]+content="([^"]*)"', s, flags=re.I)
         if not desc:
-            desc = re.search(r'<meta[^>]+content=["\']([^"\']*)["\'][^>]+name=["\']description["\']', s, flags=re.I)
+            desc = re.search(r'<meta[^>]+content="([^"]*)"[^>]+name=["\']description["\']', s, flags=re.I)
         desc = html.unescape(desc.group(1)) if desc else ''
         h1 = re.findall(r'<h1[^>]*>(.*?)</h1>', s, flags=re.S | re.I)
         h1 = strip_tags(h1[0]) if h1 else ''

@@ -1,6 +1,6 @@
 ---
 title: "How to Evaluate a Supplier's Manufacturing Claims"
-description: "Reactor scale, purification capacity, lyophilisation and QC equipment — which claims can be tested remotely, and which are borrowed from someone else's factory."
+description: "Reactor scale, purification capacity, lyophilisation and QC equipment — which claims can be tested remotely, and which are borrowed from another factory."
 pubDate: 2026-11-06
 draft: false
 pillar: peptide-supplier-evaluation
@@ -101,3 +101,8 @@ If you want to ask five things and stop:
 Five questions, one email. The pattern of answers is the evaluation.
 
 Next: [common documentation gaps in B2B procurement](/knowledge-base/b2b-procurement-documentation-gaps/) — where these threads break in practice.
+
+## References
+
+- [ICH Q7: GMP Guide for Active Pharmaceutical Ingredients](https://database.ich.org/sites/default/files/Q7_Guideline.pdf) — the API manufacturing practice that supplier claims are measured against.
+- [21 CFR Part 211 — Current Good Manufacturing Practice for Finished Pharmaceuticals](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211) — the GMP framework referenced when a claim is about finished-product manufacture.

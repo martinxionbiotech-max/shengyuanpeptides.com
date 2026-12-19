@@ -90,3 +90,8 @@ It also cannot substitute for your own testing on material that matters. The doc
 - [HPLC purity vs peptide content](/knowledge-base/hplc-purity-vs-peptide-content/)
 - [Batch-specific COA and traceability](/knowledge-base/batch-specific-coa-traceability/)
 - [Back to the pillar](/knowledge-base/peptide-quality-documentation/)
+
+## References
+
+- [ISO 9001 — Quality management](https://www.iso.org/iso-9001-quality-management.html) — the scope statement behind an ISO 9001 certificate.
+- [ISO/IEC 17025 — Testing and calibration laboratories](https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html) — the accreditation scope behind an ISO/IEC 17025 report.

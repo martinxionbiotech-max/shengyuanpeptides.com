@@ -120,6 +120,12 @@ If something does not match, do not relabel or repack the material to make it fi
 
 A deviation should also trigger a root-cause question: was the artwork wrong, was print verification skipped, or was the wrong carton used? The answer determines whether the fix is a new proof, a new check or a supplier change.
 
+## Our position
+
+**Most packaging disputes are unassigned decisions, not printing errors.** If a choice can change what the customer receives — vial, closure, fill basis, label wording — it belongs in the specification and under a named function in the quality agreement before artwork is approved.
+
+**Do not relabel a mismatched shipment to make it fit.** Record the deviation, quarantine the units and let the manufacturer investigate: relabelling in your warehouse severs the vial from its batch record. The one exception is a controlled relabel agreed in writing with the manufacturer and recorded against the batch.
+
 ## Frequently Asked Questions
 
 ### Who owns the label content in an OEM program?
@@ -145,3 +151,8 @@ Quarantine the affected units, record the deviation and ask the manufacturer to 
 ## Next Step
 
 Review the packaging section of the [OEM manufacturing guide](/oem/) alongside the [batch-specific COA field guide](/knowledge-base/batch-specific-coa-fields-buyers-should-check/). For a specific program, prepare the specification, the label fields and the destination list before requesting a packaging quotation. The [contact page](/contact/) is the place to start that review.
+
+## References
+
+- [21 CFR Part 211 — Current Good Manufacturing Practice for Finished Pharmaceuticals](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211) — the labelling and packaging controls referenced when agreeing responsibility.
+- [ICH Q7: GMP Guide for Active Pharmaceutical Ingredients](https://database.ich.org/sites/default/files/Q7_Guideline.pdf) — the manufacturer-side documentation expectations behind the split.

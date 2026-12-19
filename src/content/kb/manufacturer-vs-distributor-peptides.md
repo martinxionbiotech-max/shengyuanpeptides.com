@@ -86,3 +86,7 @@ If the supplier is a distributor and that suits your purchase, ask two additiona
 If they cannot answer the second, the practical position is that you have no recourse beyond replacement from stock — which is worth knowing before you pay, not after.
 
 Next: [questions to ask before an RFQ](/knowledge-base/questions-before-peptide-rfq/) turns this into a message you can send today.
+
+## References
+
+- [ICH Q7: GMP Guide for Active Pharmaceutical Ingredients](https://database.ich.org/sites/default/files/Q7_Guideline.pdf) — what a manufacturer's quality system is expected to cover, beyond trading.

@@ -1,6 +1,6 @@
 ---
 title: "Peptide Supplier Evaluation and B2B Procurement"
-description: "How to tell a manufacturer from a reseller, run an RFQ that forces disclosure, and compare quotes that were never meant to be comparable."
+description: "How to tell a manufacturer from a reseller, run an RFQ that forces disclosure, and compare quotations that were never meant to be comparable."
 pubDate: 2026-11-06
 draft: false
 pillar: peptide-supplier-evaluation

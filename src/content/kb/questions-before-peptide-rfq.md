@@ -99,3 +99,8 @@ A supplier who answers eight of twelve precisely, and explains the other four, i
 These questions are direct, and some suppliers will read them as distrust. That is a cost worth paying: a supplier who responds defensively to a capability question is signalling that the question is unwelcome, which is itself informative. The ones who answer in detail tend to be the ones who have the details.
 
 Next: [how to compare quotations](/knowledge-base/comparing-peptide-quotations/) — what to do with the numbers once they arrive.
+
+## References
+
+- [ICC Incoterms 2020 rules](https://iccwbo.org/business-solutions/incoterms-rules/) — the Incoterms questions to settle before a quotation is comparable.
+- [ICH Q6B: Specifications — Test Procedures and Acceptance Criteria for Biotechnological/Biological Products](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf) — the specification fields an RFQ should ask the supplier to state.

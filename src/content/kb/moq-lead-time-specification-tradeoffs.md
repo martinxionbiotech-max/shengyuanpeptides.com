@@ -83,3 +83,7 @@ The cheapest improvements are content and endotoxin — both low cost, both freq
 **If the quote seems to satisfy all three constraints, ask which one was relaxed.** The honest supplier will tell you. The dishonest one will let you find out at delivery, when the COA says "typical".
 
 Next: [supplier qualification documentation](/knowledge-base/supplier-qualification-documentation/) — the business-side documents that should exist before any of this is negotiated.
+
+## References
+
+- [ICC Incoterms 2020 rules](https://iccwbo.org/business-solutions/incoterms-rules/) — the delivery terms used when comparing freight and duty responsibility.

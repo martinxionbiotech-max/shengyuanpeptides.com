@@ -1,6 +1,6 @@
 ---
 title: "Supplier Qualification Documentation for Peptide Procurement"
-description: "The business-side document set — entity, licences, certification scope, quality agreement — what each proves, and the checks that catch borrowed credentials."
+description: "The business document set — entity, licences, certification scope, quality agreement — what each proves, and the checks that catch borrowed credentials."
 pubDate: 2026-11-06
 draft: false
 pillar: peptide-supplier-evaluation

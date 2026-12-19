@@ -1,6 +1,6 @@
 ---
 title: "Peptide Supplier Due Diligence: A Buyer's Checklist"
-description: "A working due diligence checklist: business identity, quality documentation, COA verification, batch traceability, independent testing and pre-order approval."
+description: "A due diligence checklist: business identity, quality documentation, COA verification, batch traceability, independent testing and pre-order approval."
 pubDate: 2026-10-28
 draft: false
 ---
@@ -198,6 +198,12 @@ Run this condensed checklist before approving a supplier for an initial purchase
 
 Mark each item only after reviewing the relevant evidence. This checklist is a working aid, not a certification.
 
+## Our position
+
+**Run due diligence in the order the evidence depends on: entity, then scope, then batch, then material.** A certificate you cannot tie to a legal entity and a scope is not yet evidence, and a CoA you cannot tie to a vial is a datasheet. Most failed approvals were sound on documents and wrong on the link between them.
+
+**A checklist is a working aid, not a certification.** It earns its place when each box is marked against a record you actually read, and when an unresolved critical gap stops the approval rather than lowering the score. Where the gap is not mandatory, document the decision and proceed.
+
 ## Frequently Asked Questions
 
 **What documents should I request before buying peptides?**
@@ -220,3 +226,8 @@ Use a risk-based review schedule and reassess after significant changes: manufac
 Effective due diligence is a structured process of verification: business identity checks, quality documentation review, batch traceability, testing verification, and commercial reliability assessment. No single certificate, CoA, laboratory report, or supplier statement answers every procurement question — the goal is to determine whether the available evidence supports the specific claims and requirements relevant to the purchase.
 
 Before placing an order: verify the supplier, verify the evidence, and verify the connection between the evidence and the material being supplied. For the full framework behind these steps, see our guide on [how to evaluate a peptide supplier](/knowledge-base/how-to-evaluate-a-peptide-supplier/).
+
+## References
+
+- [ISO 9001 — Quality management](https://www.iso.org/iso-9001-quality-management.html) — the scope statement behind an ISO 9001 certificate.
+- [ICH Q7: GMP Guide for Active Pharmaceutical Ingredients](https://database.ich.org/sites/default/files/Q7_Guideline.pdf) — the manufacturing-side documentation expectations behind the checklist.

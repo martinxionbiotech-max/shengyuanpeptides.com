@@ -81,6 +81,12 @@ If any of the five checks fails, document the gap and decide whether additional 
 
 On our own platform, release data is tied to the batch rather than floating free: the [batch certificate](/coa/) is issued against the batch number on the label and records purity, peptide content and identity, and we state plainly when a record is internal quality-release data and when independent verification is available on request. The same separation between internal release and independent confirmation is the standard you should apply to any supplier's records.
 
+## Our position
+
+**A third-party report proves something about one sample, not about your order.** The five checks — laboratory, authenticity, sample identity, method, scope — are worth running in that order, because a genuine report on an unidentified sample fails at check three and no amount of accreditation rescues it.
+
+**Supplier-submitted samples are the weakest provenance, and that is a limitation, not a disqualification.** When the report is your only external evidence, ask for independent collection from a defined lot; where the supplier can be audited directly, a submitted sample plus batch records may be proportionate.
+
 ## Frequently Asked Questions
 
 **Is a third-party test report always necessary?**
@@ -103,3 +109,8 @@ No. Purity is one analytical characteristic. Sterility, endotoxin, activity, and
 Independent testing earns its value only when the report survives verification: a real laboratory, a confirmed document, a sample tied to your batch, methods matched to your requirements, and conclusions read within their scope. Five checks, run as routine, turn a third-party report from marketing decoration into procurement evidence.
 
 For the broader selection framework, see [how to evaluate a peptide supplier](/knowledge-base/how-to-evaluate-a-peptide-supplier/), and for the verification of the supplier's own records, [peptide batch traceability](/knowledge-base/peptide-batch-traceability/).
+
+## References
+
+- [ISO/IEC 17025 — Testing and calibration laboratories](https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html) — the accreditation scope referred to in the verification checklist.
+- [ICH Q2(R2): Validation of Analytical Procedures](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf) — the method-validation framework a report should reference.

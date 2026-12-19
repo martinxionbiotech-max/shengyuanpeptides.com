@@ -46,7 +46,7 @@ This is the sequence we use when a buyer sends us another supplier's documentati
 If the COA has no batch identifier, it is a product datasheet. If the batch number on the COA does not match the label, the documents describe a different lot than the one shipped. This single check eliminates a large share of what circulates in this market.
 
 **2. Does the purity figure name its method?**
-"≥98% (HPLC)" is incomplete without column chemistry, gradient, wavelength, flow rate and integration threshold. ICH Q2(R2) treats these as part of the procedure being validated, not as optional context ([ICH Q2(R2), 2023](https://database.ich.org/sites/default/files/ICH_Q2(R2)_Guideline_2023_1130.pdf)).
+"≥98% (HPLC)" is incomplete without column chemistry, gradient, wavelength, flow rate and integration threshold. ICH Q2(R2) treats these as part of the procedure being validated, not as optional context ([ICH Q2(R2), 2023](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf)).
 
 **3. Is peptide content reported separately from purity?**
 Area-percent purity and net peptide content are different quantities, and a vial can be 98% pure and 78% peptide. If only one number is given, you cannot calculate how much peptide you are weighing. More on this in [HPLC purity vs peptide content](/knowledge-base/hplc-purity-vs-peptide-content/).

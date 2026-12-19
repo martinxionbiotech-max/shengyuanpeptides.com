@@ -1,6 +1,6 @@
 ---
 title: "How to Compare Peptide Supplier Quotations"
-description: "Five variables to normalise before comparing price, a worked comparison, and the hidden costs that make the cheapest quote expensive."
+description: "A price is not a quote. Five variables to normalise before comparing, a worked example, and the hidden costs that make the cheapest quote expensive."
 pubDate: 2026-11-06
 draft: false
 pillar: peptide-supplier-evaluation
@@ -97,3 +97,7 @@ Sort by column 2, then read columns 3–6 before deciding. The cheapest normalis
 **A quote with no validity period should be treated as marketing.** It will change when it suits the supplier, and the change will arrive after you have planned around the number.
 
 Next: [MOQ, lead time and specification trade-offs](/knowledge-base/moq-lead-time-specification-tradeoffs/) — why you can usually have two of the three.
+
+## References
+
+- [ICC Incoterms 2020 rules](https://iccwbo.org/business-solutions/incoterms-rules/) — the Incoterms definitions used in the landed-cost comparison (EXW, FOB, DDP).
