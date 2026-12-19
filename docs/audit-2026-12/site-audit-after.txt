@@ -47,7 +47,7 @@
 
 == content depth by section ==
   knowledge-base     n=33   median  1335  min  691  max  3276
-  products           n=25   median   829  min  749  max   864
+  products           n=25   median   827  min  757  max   864
   (root)             n=1    median   866  min  866  max   866
   research-use-disclaimer n=1    median   459  min  459  max   459
   healing-and-recovery n=1    median  3455  min 3455  max  3455

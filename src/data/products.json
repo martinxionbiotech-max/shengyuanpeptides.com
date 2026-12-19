@@ -145,7 +145,7 @@
     "image": "p-tb-500.webp",
     "summary": "Synthetic thymosin beta-4 fragment for studying actin dynamics, cell migration, and tissue-repair processes in laboratory research.",
     "metaDescription": "Synthetic thymosin beta-4 fragment for studying actin dynamics, cell migration and tissue-repair processes in laboratory research; CAS 77591-33-4.",
-    "description": "TB-500 is a synthetic peptide corresponding to the actin-binding region of thymosin beta-4, built on the 16-amino-acid sequence LKKTETQEKQAGDAGE. This fragment retains the key actin-sequestering motif of the parent protein, making it a convenient probe for cytoskeletal research. Investigators study it in assays of actin polymerization, endothelial and fibroblast migration, angiogenesis-related cell behavior, and wound-closure models, where actin remodeling is a central readout. Because the peptide is short and rich in charged and polar residues, its biological activity is sensitive to oxidation, aggregation, and salt-form variability; low-purity material may contain deletion peptides that bind actin weakly or produce inconsistent dose-response curves. Shandong Shengyuan mitigates this with strict lyophilization controls, RP-HPLC purity testing to 99.3% or higher, accurate peptide-content and trifluoroacetate quantification, and LC-MS mass confirmation for every production lot. The product is provided as lyophilized powder for research use only and is not for human or veterinary application.",
+    "description": "TB-500 is a synthetic peptide corresponding to the full 43-amino-acid sequence of thymosin beta-4 (Ac-SDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEQEKQAGES). The peptide carries the complete actin-binding sequence of the parent protein rather than a shortened fragment, making it the standard reference material for cytoskeletal research. Investigators study it in assays of actin polymerization, endothelial and fibroblast migration, angiogenesis-related cell behavior, and wound-closure models, where actin remodeling is a central readout. Because the peptide is 43 residues long, its activity is sensitive to oxidation, aggregation, and salt-form variability; low-purity material may contain deletion peptides that bind actin weakly or produce inconsistent dose-response curves. Shandong Shengyuan mitigates this with strict lyophilization controls, RP-HPLC purity testing to 99.3% or higher, accurate peptide-content and trifluoroacetate quantification, and LC-MS mass confirmation for every production lot. The product is provided as lyophilized powder for research use only and is not for human or veterinary application.",
     "applications": [
       "Actin polymerization assays",
       "Cell migration and wound-closure models",
@@ -153,7 +153,7 @@
       "Cytoskeletal dynamics studies",
       "Tissue repair preclinical models"
     ],
-    "sequence": "LKKTETQEKQAGDAGE",
+    "sequence": "Ac-SDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEQEKQAGES",
     "storage": "Store at -20°C in a sealed, desiccated container away from light; minimize freeze-thaw cycles of any reconstituted solution.",
     "keywords": [
       "TB-500 peptide",
@@ -161,23 +161,23 @@
       "TB-500 research grade",
       "actin-binding peptide"
     ],
-    "notFor": "Not the right item if you need full-length thymosin beta-4 rather than its actin-binding region: this is the 16-residue fragment LKKTETQEKQAGDAGE, not the intact protein. It is a poor fit if your readout is sensitive to counter-ion choice, because this short, highly charged sequence carries variable trifluoroacetate and salt content. Choose the full protein if that is your comparison.",
+    "notFor": "Not the right item if you need a defined short fragment of the actin-binding site (for example Ac-LKKTETQ) rather than the intact 43-residue protein, or if you want a peptide without methionine. It is also a poor fit if your readout is sensitive to counter-ion choice, because the sequence is highly charged and carries variable trifluoroacetate and salt content.",
     "detail": [
-      "TB-500 is the 16-residue actin-binding region of thymosin beta-4, LKKTETQEKQAGDAGE. Count the composition and its behavior follows: three lysines, three glutamates and an aspartate give it a net negative charge at neutral pH, which keeps it soluble but makes it sensitive to counter-ion content; two glutamines are the deamidation sites to watch, each adding about one dalton; and there is no methionine, cysteine or tryptophan, so oxidation is not the degradation route here. Deletion peptides from incomplete coupling are the remaining concern.",
-      "Purity is reported at 99.3% by RP-HPLC, and for a short highly charged sequence that number sits beside two others that matter as much: peptide content and trifluoroacetate. TFA is the counter-ion left from the chromatographic purification and can occupy a meaningful fraction of the powder mass when the peptide itself is small. Weigh from the content value, and read the COA for three items: the LC-MS mass confirmation, the TFA quantification, and the water content. Salt-form variability is the usual cause of unexplained solubility differences. Supplied lyophilized for research use only."
+      "TB-500 is the full 43-residue sequence of thymosin beta-4, Ac-SDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEQEKQAGES, 4,963.5 Da. Count the composition and its behavior follows: nine lysines and eight glutamates with three aspartates give it a net negative charge at neutral pH, which keeps it soluble but makes it sensitive to counter-ion content; the single methionine near the N-terminus is the oxidation site to watch (+16 Da), and the three glutamines are deamidation sites; there are no cysteine or tryptophan residues. Deletion peptides from incomplete coupling of a 43-residue chain are the remaining concern.",
+      "Purity is reported at 99.3% by RP-HPLC, and for a 43-residue sequence that number sits beside two others that matter as much: peptide content and trifluoroacetate. TFA is the counter-ion left from the chromatographic purification and can occupy a meaningful fraction of the powder mass. Weigh from the content value, and read the COA for three items: the LC-MS mass confirmation, the TFA quantification, and the water content. Salt-form variability is the usual cause of unexplained solubility differences. Supplied lyophilized for research use only."
     ],
     "faq": [
       {
         "q": "Is TB-500 the same as thymosin beta-4?",
-        "a": "It is a 16-residue fragment corresponding to the actin-binding region of thymosin beta-4, sequence LKKTETQEKQAGDAGE, not the full protein. If your assay needs the intact protein, this is the wrong catalogue item; if you need the actin-sequestering motif, the fragment is the simpler tool."
+        "a": "It is the same 43-amino-acid sequence: synthetic thymosin beta-4, Ac-SDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEQEKQAGES, 4,963.5 Da. Shorter catalog items that show only the actin-binding fragment are different molecules — check the sequence field before comparing quotes."
       },
       {
         "q": "Which impurities should the COA show for this sequence?",
-        "a": "Deletion peptides from incomplete coupling, deamidated forms at the two glutamine positions, and the trifluoroacetate content. With no methionine, cysteine or tryptophan in the sequence, oxidized species are not the expected impurity class here."
+        "a": "Deletion peptides from incomplete coupling of the 43-residue chain, oxidised forms at the single methionine (+16 Da), deamidated forms at the glutamine positions, and the trifluoroacetate content. With no cysteine or tryptophan in the sequence, disulfide and tryptophan oxidation are not the expected impurity classes here."
       },
       {
         "q": "Why does TFA content matter more for this peptide?",
-        "a": "Because the chain is only 16 residues and highly charged, the counter-ion is a larger share of the weighed powder than it would be for a long peptide. Two lots at the same nominal mass can deliver different peptide amounts if TFA and water differ."
+        "a": "Because the sequence is highly charged, the counter-ion is a larger share of the weighed powder than it would be for a neutral peptide. Two lots at the same nominal mass can deliver different peptide amounts if TFA and water differ."
       }
     ]
   },
@@ -326,7 +326,7 @@
     "category": "Melanocortin Peptides",
     "image": "p-pt-141.webp",
     "summary": "Cyclic melanocortin receptor agonist peptide used to study MC4R signaling and melanocortin-related behavioral pathways in laboratory models.",
-    "description": "PT-141 (bremelanotide) is a cyclic heptapeptide melanocortin agonist built on an Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2 scaffold, a modification of the alpha-MSH sequence designed for receptor subtype selectivity and stability. Its cyclic, lactam-bridged structure confers resistance to aminopeptidases and favors interaction with melanocortin receptors, particularly MC4R. Researchers employ PT-141 in receptor-binding studies, cAMP signaling assays, structure-activity comparisons across melanocortin subtypes, and behavioral models of melanocortin circuit function in experimental animals. The constrained ring structure makes synthesis demanding: incorrect cyclization, epimerization at histidine or phenylalanine, or incomplete acetylation and amidation can each produce close-mass impurities that co-elute under standard conditions. Shandong Shengyuan therefore applies orthogonal purity analysis, including RP-HPLC at 99.3% or higher and high-resolution LC-MS, to confirm both covalent structure and stereochemical integrity. Supplied lyophilized for research use only; not intended for human or veterinary use.",
+    "description": "PT-141 (bremelanotide) is a cyclic heptapeptide melanocortin agonist built on an Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-OH scaffold — the C-terminal free acid that distinguishes it from Melanotan II — a modification of the alpha-MSH sequence designed for receptor subtype selectivity and stability. Its cyclic, lactam-bridged structure confers resistance to aminopeptidases and favors interaction with melanocortin receptors, particularly MC4R. Researchers employ PT-141 in receptor-binding studies, cAMP signaling assays, structure-activity comparisons across melanocortin subtypes, and behavioral models of melanocortin circuit function in experimental animals. The constrained ring structure makes synthesis demanding: incorrect cyclization, epimerization at histidine or phenylalanine, or incomplete acetylation can each produce close-mass impurities that co-elute under standard conditions. Shandong Shengyuan therefore applies orthogonal purity analysis, including RP-HPLC at 99.3% or higher and high-resolution LC-MS, to confirm both covalent structure and stereochemical integrity. Supplied lyophilized for research use only; not intended for human or veterinary use.",
     "applications": [
       "MC4R binding and cAMP assays",
       "Melanocortin receptor subtype profiling",
@@ -334,7 +334,7 @@
       "Melanocortin circuit studies",
       "Behavioral neuroscience research"
     ],
-    "sequence": "Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2",
+    "sequence": "Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-OH",
     "storage": "Store the lyophilized peptide at -20°C, shielded from light; handle under low-humidity conditions and reseal promptly.",
     "keywords": [
       "PT-141 peptide",
@@ -342,10 +342,10 @@
       "melanocortin MC4R agonist",
       "PT-141 research grade"
     ],
-    "notFor": "Not the right item if you need a linear alpha-MSH sequence or an open-ring analogue: the lactam bridge is the defining feature, and opening it changes the receptor profile. It is also unsuitable if you need a free C-terminus or an unacetylated N-terminus, since this scaffold is Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2. And if you need a peptide free of D-residues, look elsewhere.",
+    "notFor": "Not the right item if you need a linear alpha-MSH sequence or an open-ring analogue: the lactam bridge is the defining feature, and opening it changes the receptor profile. It is also not the right choice if you want the C-terminal amide (Melanotan II): this is the free-acid form, one dalton heavier. And if you need a peptide free of D-residues, look elsewhere.",
     "detail": [
-      "PT-141, bremelanotide, is a cyclic heptapeptide, Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-NH2 at 1,025.2 Da. The ring is a lactam between the aspartate side chain and the lysine epsilon-amine, and the N-terminus is acetylated. Three impurities sit close enough to the parent to be missed: the open-ring hydrolysis product, about 18 Da heavier; the free acid if C-terminal amidation is incomplete, about 1 Da heavier; and unacetylated peptide, about 42 Da lighter. Epimerization at histidine or phenylalanine changes no mass at all.",
-      "Purity is 99.3% by RP-HPLC. Because the impurities above differ by small mass increments and can co-elute on a standard gradient, the chromatogram alone cannot establish identity; the LC-MS result should show the observed mass against 1,025.2 Da. Also read the peptide content, since a cyclic peptide supplied as its salt carries water and trifluoroacetate. For assay work, confirm the lot reports both mass and impurity profile, and regard an HPLC percentage without those two as incomplete. Supplied lyophilized for research use only."
+      "PT-141, bremelanotide, is a cyclic heptapeptide, Ac-Nle-cyclo(Asp-His-D-Phe-Arg-Trp-Lys)-OH at 1,025.2 Da. It carries a free carboxylic acid at the C-terminus, the structural difference from Melanotan II, which has an amide at the same position and is 1,024.2 Da. The ring is a lactam between the aspartate side chain and the lysine epsilon-amine, and the N-terminus is acetylated. Three impurities sit close enough to the parent to be missed: the open-ring hydrolysis product, about 18 Da heavier; the C-terminal amide (Melanotan II), about 1 Da lighter; and unacetylated peptide, about 42 Da lighter. Epimerization at histidine or phenylalanine changes no mass at all.",
+      "Purity is 99.3% by RP-HPLC. Because the impurities above differ by small mass increments and can co-elute on a standard gradient, the chromatogram alone cannot establish identity; the LC-MS result should show the observed mass against 1,025.2 Da and confirm the free acid rather than the amide. Also read the peptide content, since a cyclic peptide supplied as its salt carries water and trifluoroacetate. For assay work, confirm the lot reports both mass and impurity profile, and regard an HPLC percentage without those two as incomplete. Supplied lyophilized for research use only."
     ],
     "faq": [
       {
@@ -354,7 +354,7 @@
       },
       {
         "q": "Does PT-141 have a free carboxyl group?",
-        "a": "No. The aspartate side chain is tied up in the lactam ring, the C-terminus is amidated and the N-terminus is acetylated. If your assay assumes a free acid, the mass would differ by about one dalton and the charge profile would change."
+        "a": "Yes. Bremelanotide ends in a free carboxylic acid at the C-terminus (-OH); Melanotan II is the same ring with an amide there (-NH2), one dalton lighter. If your assay assumes the amide, the mass differs by about one dalton and the reference standard is the wrong molecule."
       },
       {
         "q": "Which stereochemical risk matters most?",
@@ -728,7 +728,7 @@
   {
     "slug": "cjc-1295-with-dac",
     "name": "CJC-1295 with DAC",
-    "cas": "863288-34-0",
+    "cas": "446262-90-4",
     "mw": "3647.2 Da",
     "purity": "99.4%",
     "category": "GH Axis Peptides",
@@ -912,12 +912,12 @@
     "slug": "bbkg80",
     "name": "BBKG80",
     "cas": "N/A",
-    "mw": "7460.2 Da",
+    "mw": "7129.4 Da",
     "purity": "99.3%",
     "category": "Healing & Recovery",
     "image": "p-bbkg80.webp",
     "summary": "Four-peptide research blend combining BPC-157, GHK-Cu, TB-500, and KPV for multi-target studies of tissue repair and inflammatory signaling.",
-    "description": "BBKG80 is a defined four-peptide blend composed of BPC-157 (Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val), GHK-Cu (Gly-His-Lys-Cu), TB-500 (LKKTETQEKQAGDAGE), and KPV (Lys-Pro-Val). The combination brings together peptides associated with complementary mechanisms in tissue-repair research: BPC-157 for angiogenic and mucosal-healing studies, GHK-Cu for copper-dependent tissue remodeling, TB-500 for actin-cytoskeleton and cell-migration work, and KPV for studies of inflammatory signaling. Researchers adopt blends like this to reduce handling steps in multi-analyte preclinical protocols and to test whether co-administration produces distinct outcomes from single-peptide administration. Reproducibility depends on verified component ratios, absence of cross-reactivity, and consistent lyophilization across four distinct chemistries. Shandong Shengyuan formulates BBKG80 from individually certified components and reports 99.3% combined purity or higher with LC-MS confirmation of all four species. Provided for research use only; not for human or veterinary use.",
+    "description": "BBKG80 is a defined four-peptide blend composed of BPC-157 (Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val), GHK-Cu (Gly-His-Lys-Cu), TB-500 (Ac-SDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEQEKQAGES), and KPV (Lys-Pro-Val). The combination brings together peptides associated with complementary mechanisms in tissue-repair research: BPC-157 for angiogenic and mucosal-healing studies, GHK-Cu for copper-dependent tissue remodeling, TB-500 for actin-cytoskeleton and cell-migration work, and KPV for studies of inflammatory signaling. Researchers adopt blends like this to reduce handling steps in multi-analyte preclinical protocols and to test whether co-administration produces distinct outcomes from single-peptide administration. Reproducibility depends on verified component ratios, absence of cross-reactivity, and consistent lyophilization across four distinct chemistries. Shandong Shengyuan formulates BBKG80 from individually certified components and reports 99.3% combined purity or higher with LC-MS confirmation of all four species. Provided for research use only; not for human or veterinary use.",
     "applications": [
       "Multi-peptide tissue repair protocols",
       "Angiogenesis and migration studies",
@@ -925,7 +925,7 @@
       "Copper-dependent remodeling assays",
       "Combinatorial peptide studies"
     ],
-    "sequence": "BPC157: Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val | GHK-CU: Gly-His-Lys-Cu | TB500: LKKTETQEKQAGDAGE | KPV: Lys-Pro-Val",
+    "sequence": "BPC157: Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val | GHK-CU: Gly-His-Lys-Cu | TB500: Ac-SDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEQEKQAGES | KPV: Lys-Pro-Val",
     "storage": "Store the lyophilized blend at -20°C in a moisture-barrier, light-protected container; reseal immediately after use to protect the copper component.",
     "keywords": [
       "BBKG80 blend",
@@ -935,7 +935,7 @@
     ],
     "notFor": "Not the right item if you need to change the ratio of any one component or test each peptide separately; a four-component blend cannot support that design. It is also the wrong choice if your protocol cannot tolerate copper, if a three-peptide version without KPV would answer the question, or if the lot documentation leaves ratios and copper content unstated.",
     "detail": [
-      "BBKG80 contains four species spanning very different sizes and chemistries: BPC-157 and KPV are short linear peptides, TB-500 is a 16-residue thymosin beta-4 fragment, and GHK-Cu is a copper(II) chelate. That spread is the central analytical problem. The 7460.2 Da listing is a blend-level value, not the mass of a single molecule, so identity must be established component by component: each expected intact mass, and separately a copper assay for GHK-Cu. One chromatogram at one wavelength will not resolve four sequences, and none carries a tryptophan or tyrosine for 280 nm quantitation.",
+      "BBKG80 contains four species spanning very different sizes and chemistries: BPC-157 and KPV are short linear peptides, TB-500 is the 43-residue thymosin beta-4 sequence, and GHK-Cu is a copper(II) chelate. That spread is the central analytical problem. The 7,129.4 Da listing is the sum of the four component masses, not the mass of a single molecule, so identity must be established component by component: each expected intact mass, and separately a copper assay for GHK-Cu. One chromatogram at one wavelength will not resolve four sequences, and none carries a tryptophan or tyrosine for 280 nm quantitation.",
       "Ratio and attribution are the next checks. The listing names all four peptides but does not publish individual quantities, so the batch COA should state the component ratio and how it was measured. Mass share matters too: a given weight of KPV or GHK-Cu represents far more molecules than the same weight of the TB-500 fragment. Copper is the other variable; GHK-Cu's copper content must be confirmed on the lot, and its hygroscopic, metallated character complicates co-lyophilization. Confirm four intact masses, copper content and ratio before treating a lot as comparable to a previous one. Store sealed at -20°C."
     ],
     "faq": [
