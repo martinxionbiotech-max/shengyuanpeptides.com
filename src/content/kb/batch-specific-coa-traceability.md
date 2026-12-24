@@ -78,3 +78,7 @@ Ask what triggers a specification revision, and whether revisions are notified. 
 ## Limits
 
 Research-grade suppliers are not required to operate under GMP, and many do not maintain batch records to ICH Q7 standards. This page describes what a credible link looks like, not a regulatory requirement for research materials — and it is not a substitute for an audit if your application requires one.
+
+## References
+
+- [ICH Q7: Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients](https://www.ich.org/page/quality-guidelines) — the batch-record and retention expectations referenced for batch genealogy.

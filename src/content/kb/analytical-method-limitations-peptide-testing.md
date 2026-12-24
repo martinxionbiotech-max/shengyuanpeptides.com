@@ -61,3 +61,7 @@ Four numbers, one material. None of them is a lie; each answers a slightly diffe
 ## Limits
 
 This page describes routine RP-HPLC and ESI/MALDI practice. It does not cover orthogonal methods (CE, IEX, SEC), which resolve different classes of impurity and are sometimes the only way to see aggregation or charge variants. Where a supplier offers only one method, the limitation is not the method — it is the absence of a second one.
+
+## References
+
+- [ICH Q2(R2): Validation of Analytical Procedures](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf) — the validation framework behind the precision, specificity and detector-response limits discussed above.

@@ -222,3 +222,10 @@ Use a risk-based schedule and trigger an early review after a change of manufact
 Start with the entity sheet and the batch certificate, because both are cheap to obtain and both expose problems early. Then use the [supplier audit checklist](/knowledge-base/supplier-audit-checklist/) to plan the evidence request, and the [quality pillar](/quality/) to review the analytical package.
 
 For a specific batch, compare the certificate with the specification and ask for the underlying record where the risk justifies it. The [COA page](/coa/) lists the fields recorded for Shengyuan batches, and the [contact page](/contact/) is the route for a document review.
+
+## References
+
+- [National Enterprise Credit Information Publicity System](https://www.gsxt.gov.cn/index.html) — the official Chinese enterprise register for checking a supplier's legal entity.
+- [ISO 9001:2015: Quality management systems](https://www.iso.org/standard/62085.html) — the quality-management standard referenced when a supplier claims certification.
+- [ISO/IEC 17025:2017: General requirements for the competence of testing and calibration laboratories](https://www.iso.org/standard/66912.html) — the standard a testing laboratory should hold for its report to be relied on.
+- [Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/) — the trade terms that decide where risk passes in an order.

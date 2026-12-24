@@ -114,3 +114,10 @@ The pattern: each document certifies a *system*, and buyers read them as if they
 This pillar describes commercial due diligence for research-grade peptide procurement. It does not cover regulatory qualification for pharmaceutical supply, which requires a supplier audit against GMP and a quality agreement — a different process with a different evidence standard.
 
 Peptides discussed on this site are research materials, not for human or veterinary use.
+
+## References
+
+- [Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/) — the trade terms that decide where risk passes in an order.
+- [ISO 9001:2015: Quality management systems](https://www.iso.org/standard/62085.html) — the standard referenced when a supplier claims a certified quality system.
+- [ISO/IEC 17025:2017: General requirements for the competence of testing and calibration laboratories](https://www.iso.org/standard/66912.html) — the standard a testing laboratory should hold for its report to be relied on.
+- [ICH Q7: Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients](https://www.ich.org/page/quality-guidelines) — the API manufacturing practice guideline referenced for batch records.

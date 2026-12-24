@@ -57,6 +57,34 @@ const jsonLd = {
         for your choices. The version you are reading reflects the current state of the website.
       </p>
 
+      <h2>Cookies, Local Storage and Pixels — What Each Means</h2>
+      <p>
+        A <strong>cookie</strong> is a small text file a site asks your browser to store and send back
+        with later requests. <strong>Local storage</strong> is a browser-side store that a script can
+        read without sending it to the server. A <strong>tracking pixel</strong> is a remote image or
+        script that reports the page view to a third party. We use none of these for analytics,
+        advertising or profiling, and we do not run a consent-management tool, because there is
+        nothing optional to consent to.
+      </p>
+
+      <h2>Hosting and Server Logs</h2>
+      <p>
+        The site is served by a CDN (Cloudflare Pages). Like any web host, it receives the standard
+        request data: IP address, timestamp, requested URL, user agent and referrer. Those logs are
+        used for security, abuse prevention and aggregate traffic counts, not to build a profile of
+        individual visitors. When we checked the live site, responses carried no
+        <code>Set-Cookie</code> header.
+      </p>
+
+      <h2>How to Verify This Yourself</h2>
+      <p>
+        Open any page, view the page source, and search for <code>gtag</code>,
+        <code>googletagmanager</code>, <code>fbq</code>, <code>hotjar</code> or <code>analytics</code> —
+        you will not find them. In your browser's developer tools, open the Network tab, select a
+        document request and read the response headers: there is no <code>Set-Cookie</code> line, and
+        the page loads no third-party scripts.
+      </p>
+
       <h2>Related Policies</h2>
       <p>
         How we handle the information you send us is covered in the

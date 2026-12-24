@@ -82,3 +82,8 @@ Five clauses. Without them, the relationship runs on email goodwill, which works
 5. File all of it with a review date — certificates expire, and expired certificates are the most common audit finding.
 
 Next: [evaluating manufacturing claims](/knowledge-base/evaluating-manufacturing-claims/) — the capability half of qualification.
+
+## References
+
+- [ISO 9001:2015: Quality management systems](https://www.iso.org/standard/62085.html) — the quality-management standard referenced when a supplier claims certification.
+- [ISO/IEC 17025:2017: General requirements for the competence of testing and calibration laboratories](https://www.iso.org/standard/66912.html) — the standard a testing laboratory should hold for its report to be relied on.

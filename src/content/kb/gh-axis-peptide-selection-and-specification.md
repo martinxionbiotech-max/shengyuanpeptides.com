@@ -129,7 +129,7 @@ Only if the combination is the object of study. A blend removes the ability to a
 
 Sometimes, but not retroactively in a meaningful sense. The batch was released against the original specification; a new acceptance criterion requires re-evaluation and, where relevant, additional testing. Agree the specification before the batch is scheduled.
 
-<p><strong>Next step.</strong> Return to the [GH axis category hub](/gh-axis-peptides/) for the receptor map and the full product range, or send the receptor target, assay system and required quantity through the [contact form](/contact/) for a specification-matched quotation. Custom sequences and salt forms are handled through [custom peptide synthesis](/custom-peptide-synthesis/).
+<p><strong>Next step.</strong> If your work is on repair endpoints rather than the GH axis, the [healing and recovery selection guide](/knowledge-base/healing-recovery-peptide-selection-and-specification/) applies the same decision path to BPC-157, TB-500, GHK-Cu and KPV. Return to the [GH axis category hub](/gh-axis-peptides/) for the receptor map and the full product range, or send the receptor target, assay system and required quantity through the [contact form](/contact/) for a specification-matched quotation. Custom sequences and salt forms are handled through [custom peptide synthesis](/custom-peptide-synthesis/).
 
 Peptides are supplied for laboratory research only, not for human or veterinary use.
 

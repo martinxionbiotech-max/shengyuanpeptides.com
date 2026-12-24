@@ -108,3 +108,8 @@ Eight pages, each taking one part of the path above and going deeper:
 This pillar describes documentation practice for research-grade synthetic peptides. It is not a regulatory submission guide, and it does not address pharmaceutical GMP manufacture, which carries additional requirements under ICH Q7 and the relevant pharmacopoeial monographs. Where this page cites a standard, the standard governs; where it cites our judgement, it is labelled as such.
 
 Peptides discussed on this site are research materials — not for human or veterinary use, and not for diagnostic or therapeutic applications.
+
+## References
+
+- [ICH Q2(R2): Validation of Analytical Procedures](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf) — the method-validation framework behind the data a certificate reports.
+- [ISO/IEC 17025:2017: General requirements for the competence of testing and calibration laboratories](https://www.iso.org/standard/66912.html) — the standard a testing laboratory should hold for its report to be relied on.

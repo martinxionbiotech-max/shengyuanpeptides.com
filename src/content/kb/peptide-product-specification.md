@@ -53,7 +53,7 @@ A single specification applied to a whole catalogue is a sign that the specifica
 - A sequence with many basic residues carries more TFA and therefore lower content at the same purity.
 - Tryptophan-containing peptides oxidise; specifications that do not mention oxidation will not detect it until the assay fails.
 
-A credible supplier has a specification per product family, and can explain why the criteria differ.
+A credible supplier has a specification per product family, and can explain why the criteria differ. Two catalogue entries show how the same fields apply at different lengths: [Epithalon](/products/epithalon/) (four residues) and [Selank](/products/selank/) (seven residues) — read their specification tables side by side.
 
 ## What a specification should not contain
 
@@ -76,3 +76,7 @@ A credible supplier has a specification per product family, and can explain why 
 ## Limits
 
 This page describes specifications for research-grade material. Pharmaceutical specifications carry additional requirements — compendial monographs, ICH Q6B in full, and validated methods under ICH Q2(R2) — and a research specification is not a substitute for them, nor evidence that the material would meet them.
+
+## References
+
+- [ICH Q6B: Specifications — Test Procedures and Acceptance Criteria for Biotechnological/Biological Products](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf) — the specification-setting framework cited above.

@@ -126,7 +126,7 @@ Ask for them before accepting the batch. Without column, gradient, wavelength an
 
 ## Next Step
 
-Return to the [healing and recovery category hub](/healing-and-recovery/) for the research themes, product range and batch documentation, or send the readout, model and required quantity through the [contact form](/contact/) for a specification-matched quotation. Custom sequences, salt forms and blend ratios are handled through [custom peptide synthesis](/custom-peptide-synthesis/).
+For a GH-axis question instead, the [GH axis selection guide](/knowledge-base/gh-axis-peptide-selection-and-specification/) uses the same receptor-first sequence. Return to the [healing and recovery category hub](/healing-and-recovery/) for the research themes, product range and batch documentation, or send the readout, model and required quantity through the [contact form](/contact/) for a specification-matched quotation. Custom sequences, salt forms and blend ratios are handled through [custom peptide synthesis](/custom-peptide-synthesis/).
 
 Peptides are supplied for laboratory research only, not for human or veterinary use.
 

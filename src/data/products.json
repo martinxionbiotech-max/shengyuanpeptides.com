@@ -143,8 +143,8 @@
     "purity": "99.3%",
     "category": "Healing & Recovery",
     "image": "p-tb-500.webp",
-    "summary": "Synthetic thymosin beta-4 fragment for studying actin dynamics, cell migration, and tissue-repair processes in laboratory research.",
-    "metaDescription": "Synthetic thymosin beta-4 fragment for studying actin dynamics, cell migration and tissue-repair processes in laboratory research; CAS 77591-33-4.",
+    "summary": "Synthetic full-length thymosin beta-4 (43 amino acids) for studying actin dynamics, cell migration, and tissue-repair processes in laboratory research.",
+    "metaDescription": "Synthetic thymosin beta-4, the full 43-amino-acid sequence, for studying actin dynamics, cell migration and tissue-repair processes; CAS 77591-33-4.",
     "description": "TB-500 is a synthetic peptide corresponding to the full 43-amino-acid sequence of thymosin beta-4 (Ac-SDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEQEKQAGES). The peptide carries the complete actin-binding sequence of the parent protein rather than a shortened fragment, making it the standard reference material for cytoskeletal research. Investigators study it in assays of actin polymerization, endothelial and fibroblast migration, angiogenesis-related cell behavior, and wound-closure models, where actin remodeling is a central readout. Because the peptide is 43 residues long, its activity is sensitive to oxidation, aggregation, and salt-form variability; low-purity material may contain deletion peptides that bind actin weakly or produce inconsistent dose-response curves. Shandong Shengyuan mitigates this with strict lyophilization controls, RP-HPLC purity testing to 99.3% or higher, accurate peptide-content and trifluoroacetate quantification, and LC-MS mass confirmation for every production lot. The product is provided as lyophilized powder for research use only and is not for human or veterinary application.",
     "applications": [
       "Actin polymerization assays",
@@ -157,7 +157,7 @@
     "storage": "Store at -20°C in a sealed, desiccated container away from light; minimize freeze-thaw cycles of any reconstituted solution.",
     "keywords": [
       "TB-500 peptide",
-      "thymosin beta-4 fragment",
+      "thymosin beta-4 sequence",
       "TB-500 research grade",
       "actin-binding peptide"
     ],
@@ -936,7 +936,7 @@
     "notFor": "Not the right item if you need to change the ratio of any one component or test each peptide separately; a four-component blend cannot support that design. It is also the wrong choice if your protocol cannot tolerate copper, if a three-peptide version without KPV would answer the question, or if the lot documentation leaves ratios and copper content unstated.",
     "detail": [
       "BBKG80 contains four species spanning very different sizes and chemistries: BPC-157 and KPV are short linear peptides, TB-500 is the 43-residue thymosin beta-4 sequence, and GHK-Cu is a copper(II) chelate. That spread is the central analytical problem. The 7,129.4 Da listing is the sum of the four component masses, not the mass of a single molecule, so identity must be established component by component: each expected intact mass, and separately a copper assay for GHK-Cu. One chromatogram at one wavelength will not resolve four sequences, and none carries a tryptophan or tyrosine for 280 nm quantitation.",
-      "Ratio and attribution are the next checks. The listing names all four peptides but does not publish individual quantities, so the batch COA should state the component ratio and how it was measured. Mass share matters too: a given weight of KPV or GHK-Cu represents far more molecules than the same weight of the TB-500 fragment. Copper is the other variable; GHK-Cu's copper content must be confirmed on the lot, and its hygroscopic, metallated character complicates co-lyophilization. Confirm four intact masses, copper content and ratio before treating a lot as comparable to a previous one. Store sealed at -20°C."
+      "Ratio and attribution are the next checks. The listing names all four peptides but does not publish individual quantities, so the batch COA should state the component ratio and how it was measured. Mass share matters too: a given weight of KPV or GHK-Cu represents far more molecules than the same weight of the 43-residue TB-500. Copper is the other variable; GHK-Cu's copper content must be confirmed on the lot, and its hygroscopic, metallated character complicates co-lyophilization. Confirm four intact masses, copper content and ratio before treating a lot as comparable to a previous one. Store sealed at -20°C."
     ],
     "faq": [
       {
@@ -981,7 +981,7 @@
     ],
     "notFor": "Not the right item if you want an equimolar mixture: the label specifies a 10:50:10 milligram ratio, which gives GHK-Cu a much larger molar share than the two bigger peptides. It is also unsuitable if you need to adjust one component independently, or if your assay cannot tolerate copper.",
     "detail": [
-      "The label gives the ratio directly: 10 mg BPC-157, 50 mg GHK-Cu and 10 mg TB-500, a 1:5:1 mass formulation implying 70 mg of peptide per vial. Because GHK-Cu is the smallest component by far, that mass ratio is not a molar ratio; fifty milligrams of the tripeptide complex represents many more molecules than ten milligrams of the pentadecapeptide or of the TB-500 fragment. When you report or compare blend results, state concentrations on a molar basis and check that the COA reconciles per-component mass with fill weight.",
+      "The label gives the ratio directly: 10 mg BPC-157, 50 mg GHK-Cu and 10 mg TB-500, a 1:5:1 mass formulation implying 70 mg of peptide per vial. Because GHK-Cu is the smallest component by far, that mass ratio is not a molar ratio; fifty milligrams of the tripeptide complex represents many more molecules than ten milligrams of the pentadecapeptide or of the 43-residue TB-500. When you report or compare blend results, state concentrations on a molar basis and check that the COA reconciles per-component mass with fill weight.",
       "The mixed chemistry sets the quality checks. GHK-Cu is a hygroscopic metal chelate; BPC-157 and TB-500 are linear peptides with different solubility. Co-lyophilization can produce a cake that looks uniform while the copper complex settles unevenly, so ask how homogeneity and ratio were demonstrated, and look for separate intact masses plus a copper value. The 6787.0 Da listing is a blend-level figure, not a species mass. Also confirm whether the stated milligram amounts are peptide content or total powder weight. Store sealed at -20°C and protect from moisture."
     ],
     "faq": [
@@ -991,7 +991,7 @@
       },
       {
         "q": "Why does GHK-Cu dominate this blend on a molar basis?",
-        "a": "Its formula weight, 403.9 Da, is well under a third that of BPC-157 and smaller still than the TB-500 fragment. At 50 mg it contributes far more molecules than the other two components at 10 mg each, which matters when interpreting combined effects."
+        "a": "Its formula weight, 403.9 Da, is well under a third that of BPC-157 and smaller still than the 43-residue TB-500. At 50 mg it contributes far more molecules than the other two components at 10 mg each, which matters when interpreting combined effects."
       },
       {
         "q": "Why is the listed MW 6787.0 Da not a real molecular mass?",
@@ -1009,7 +1009,7 @@
     "image": "p-bpc-157-tb500-blend.webp",
     "summary": "Two-peptide research blend of BPC-157 and TB-500 for coordinated studies of tissue healing and cytoskeleton-related repair processes.",
     "metaDescription": "Two-peptide research blend of BPC-157 and TB-500 for coordinated studies of tissue healing and cytoskeleton-related repair processes. Batch COA included.",
-    "description": "This two-component blend combines BPC-157 and TB-500 in equal milligram amounts, offering a ready-to-use format for laboratories studying tissue repair across complementary endpoints. BPC-157 is investigated for its effects on angiogenesis, mucosal integrity, and connective-tissue healing, while TB-500, the thymosin beta-4 fragment, is studied for actin-cytoskeleton regulation, cell migration, and wound-closure behavior. Used together, the pair is of interest for protocols that track both vascular remodeling and cellular motility within the same experimental model. Formulation quality is the main technical challenge: the two peptides differ in solubility and hygroscopicity, and co-lyophilization must preserve accurate ratios without aggregation or moisture-driven degradation. Shandong Shengyuan manufactures this blend from individually qualified components, confirms both molecular species by LC-MS, and releases lots at 99.3% combined RP-HPLC purity or higher with batch-specific documentation. Supplied lyophilized for research use only; not for human or veterinary use.",
+    "description": "This two-component blend combines BPC-157 and TB-500 in equal milligram amounts, offering a ready-to-use format for laboratories studying tissue repair across complementary endpoints. BPC-157 is investigated for its effects on angiogenesis, mucosal integrity, and connective-tissue healing, while TB-500, the thymosin beta-4 sequence, is studied for actin-cytoskeleton regulation, cell migration, and wound-closure behavior. Used together, the pair is of interest for protocols that track both vascular remodeling and cellular motility within the same experimental model. Formulation quality is the main technical challenge: the two peptides differ in solubility and hygroscopicity, and co-lyophilization must preserve accurate ratios without aggregation or moisture-driven degradation. Shandong Shengyuan manufactures this blend from individually qualified components, confirms both molecular species by LC-MS, and releases lots at 99.3% combined RP-HPLC purity or higher with batch-specific documentation. Supplied lyophilized for research use only; not for human or veterinary use.",
     "applications": [
       "Wound-healing research",
       "Cytoskeleton and motility studies",
@@ -1025,9 +1025,9 @@
       "healing research blend",
       "BPC TB-500 research"
     ],
-    "notFor": "Not the right item if you need one peptide without the other, or a ratio other than equal milligrams. It is also a poor fit if your analysis cannot distinguish BPC-157 from the TB-500 fragment by mass, since equal weights do not mean equal molar amounts, or if you require component-level content figures the batch documentation does not provide.",
+    "notFor": "Not the right item if you need one peptide without the other, or a ratio other than equal milligrams. It is also a poor fit if your analysis cannot distinguish BPC-157 from the 43-residue TB-500 by mass, since equal weights do not mean equal molar amounts, or if you require component-level content figures the batch documentation does not provide.",
     "detail": [
-      "The blend pairs BPC-157, 1419.6 Da, with TB-500, the thymosin beta-4 fragment, in equal milligram amounts. Equal weight is not equal molarity: BPC-157 is the smaller peptide, so five milligrams of each supplies more BPC-157 molecules than TB-500 molecules. That gap matters when a protocol describes the blend as 1:1 without specifying whether the ratio is by mass or by moles. It also affects how each component is quantified, since the two differ in formula weight, solubility and hygroscopicity.",
+      "The blend pairs BPC-157, 1419.6 Da, with TB-500, the thymosin beta-4 sequence, in equal milligram amounts. Equal weight is not equal molarity: BPC-157 is the smaller peptide, so five milligrams of each supplies more BPC-157 molecules than TB-500 molecules. That gap matters when a protocol describes the blend as 1:1 without specifying whether the ratio is by mass or by moles. It also affects how each component is quantified, since the two differ in formula weight, solubility and hygroscopicity.",
       "Co-lyophilization of two linear peptides with different solubility and moisture uptake is the main manufacturing variable. A cake can pass a combined purity check while the two species are unevenly distributed between top and bottom of the vial, or while one component has picked up water, so ask how ratio and homogeneity were confirmed and whether both intact masses were reported. The 6383.1 Da catalogue figure is a blend-level value, not a single molecular mass. Check whether stated content is per component or total, keep the sealed powder dry at -20°C, and handle it under low humidity."
     ],
     "faq": [
@@ -1037,7 +1037,7 @@
       },
       {
         "q": "What is TB-500 in this blend?",
-        "a": "It is the thymosin beta-4 fragment used in actin-cytoskeleton and cell-migration research. It is a linear peptide distinct from BPC-157, so each should be confirmed by its own intact mass in the batch LC-MS data."
+        "a": "It is the thymosin beta-4 sequence used in actin-cytoskeleton and cell-migration research. It is a linear peptide distinct from BPC-157, so each should be confirmed by its own intact mass in the batch LC-MS data."
       },
       {
         "q": "Why does the catalogue list 6383.1 Da for the blend?",
